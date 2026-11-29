@@ -243,12 +243,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.7,
     },
-    {
-      url: `${baseUrl}/services/membership-sites`,
-      lastModified: currentDate,
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
+    // {
+    //   url: `${baseUrl}/services/membership-sites`,
+    //   lastModified: currentDate,
+    //   changeFrequency: 'monthly',
+    //   priority: 0.7,
+    // },
     {
       url: `${baseUrl}/services/training`,
       lastModified: currentDate,
@@ -360,6 +360,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Blog Posts
   const blogPosts: MetadataRoute.Sitemap = [
+    {
+      url: `${baseUrl}/blog/missed-call-recovery-system`,
+      lastModified: new Date('2026-11-28'),
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    },
     {
       url: `${baseUrl}/blog/how-much-does-it-cost-to-hire-a-gohighlevel-expert`,
       lastModified: new Date('2026-11-26'),

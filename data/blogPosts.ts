@@ -14,6 +14,17 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
       {
+            icon: 'PhoneMissed',
+            tag: 'Workflow',
+            title: 'What Should a Complete Missed Call Recovery System Include?',
+            excerpt: 'A complete missed call recovery system does more than send one text. See its 10 components and what GoHighLevel handles natively versus with setup.',
+            slug: 'missed-call-recovery-system',
+            date: 'November 28, 2026',
+            readTime: '28 min read',
+            featured: true,
+            image: '/blog/missed-call-recovery-system.png',
+      },
+      {
             icon: 'DollarSign',
             tag: 'Pricing',
             title: 'How Much Does It Cost to Hire a GoHighLevel Expert in 2027?',
