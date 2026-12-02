@@ -161,17 +161,17 @@ export default function HiringCustomGHLCRMBuilderClient() {
 
   const standardVsCustom = [
     {
-      level: '1. Standard configuration.',
+      level: 'Standard configuration.',
       body:
         ' The builder sets up native HighLevel features, such as custom fields, pipelines, calendars, forms, conversations and workflows, to fit your business. This is where most of the value lies, and it is genuinely tailored work when it is based on your process.',
     },
     {
-      level: '2. A snapshot or template, then adjusted.',
+      level: 'A snapshot or template, then adjusted.',
       body:
         ' The builder installs a pre-built package of assets (pipelines, workflows, funnels and so on) and edits it for you. This can save time, but only if the template is close to how you operate.',
     },
     {
-      level: '3. Custom development.',
+      level: 'Custom development.',
       body:
         " The builder goes beyond native features, using HighLevel's API, webhooks, custom objects, marketplace apps or external services to handle data or logic the platform cannot handle out of the box.",
     },
