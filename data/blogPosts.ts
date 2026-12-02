@@ -14,6 +14,17 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
       {
+            icon: 'Users',
+            tag: 'Hire Guide',
+            title: 'Best White-Label GoHighLevel Support Providers for Agencies (2026 Comparison)',
+            excerpt: 'Compare white-label GoHighLevel support providers: support desks, fulfilment partners and VAs. Published channels, hours, pricing and how to choose safely.',
+            slug: 'white-label-gohighlevel-support-providers',
+            date: 'December 2, 2026',
+            readTime: '22 min read',
+            featured: true,
+            image: '/blog/white-label-gohighlevel-support-providers.png',
+      },
+      {
             icon: 'Search',
             tag: 'Hire Guide',
             title: 'What to Look for When Hiring Someone to Build a Custom GoHighLevel CRM for Your Service Business',
