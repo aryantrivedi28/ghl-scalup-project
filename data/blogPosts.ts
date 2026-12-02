@@ -14,6 +14,17 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
       {
+            icon: 'Search',
+            tag: 'Hire Guide',
+            title: 'What to Look for When Hiring Someone to Build a Custom GoHighLevel CRM for Your Service Business',
+            excerpt: 'Hiring someone to build a custom GoHighLevel CRM? Learn what a proper service-business build includes, what to ask, red flags and what you should own.',
+            slug: 'hiring-custom-gohighlevel-crm-builder',
+            date: 'December 1, 2026',
+            readTime: '18 min read',
+            featured: true,
+            image: '/blog/hiring-custom-gohighlevel-crm-builder.png',
+      },
+      {
             icon: 'PhoneMissed',
             tag: 'Workflow',
             title: 'What Should a Complete Missed Call Recovery System Include?',

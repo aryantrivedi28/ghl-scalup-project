@@ -360,6 +360,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Blog Posts
   const blogPosts: MetadataRoute.Sitemap = [
+        {
+      url: `${baseUrl}/blog/hiring-custom-gohighlevel-crm-builder`,
+      lastModified: new Date('2026-12-01'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
     {
       url: `${baseUrl}/blog/missed-call-recovery-system`,
       lastModified: new Date('2026-11-28'),
@@ -1145,6 +1151,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.3,
     },
   ]
+
+  
 
   return [
     ...mainPages,
