@@ -648,7 +648,7 @@ export default function WhiteLabelGHLSupportProvidersClient() {
             </p>
             <div className="my-8 rounded-2xl overflow-hidden shadow-xl">
               <Image
-                src="/blog/white-label-gohighlevel-support-model.png"
+                src="/blog/white-label-gohighlevel-support-providers.png"
                 alt="How white-label GoHighLevel support sits between HighLevel, the agency and its clients"
                 width={1200}
                 height={675}
