@@ -14,6 +14,17 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
       {
+            icon: 'Search',
+            tag: 'Hire Guide',
+            title: 'Can Someone Take Over and Finish My GoHighLevel Setup?',
+            excerpt: 'Yes, an expert can usually finish a half-built GoHighLevel setup. Learn how ownership, access, transfers and audits work before you hand it over.',
+            slug: 'take-over-unfinished-gohighlevel-setup',
+            date: 'December 2, 2026',
+            readTime: '20 min read',
+            featured: true,
+            image: '/blog/take-over-unfinished-gohighlevel-setup.png',
+      },
+      {
             icon: 'Users',
             tag: 'Hire Guide',
             title: 'Best White-Label GoHighLevel Support Providers for Agencies (2026 Comparison)',
