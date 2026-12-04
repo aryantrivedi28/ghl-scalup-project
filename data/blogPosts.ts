@@ -13,24 +13,24 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
-        {
-    icon: 'Camera',
-    tag: 'Tutorial',
-    title: 'How to Test a GoHighLevel Snapshot in a New Sub-Account Before a Client Uses It',
-    excerpt: 'Loaded a GoHighLevel snapshot? Test workflows, forms, calendars, email, SMS and integrations in a new sub-account before your client goes live. Checklist inside.',
-    slug: 'test-gohighlevel-snapshot-before-client-launch',
-    date: 'December 3, 2026',
-    readTime: '22 min read',
-    featured: true,
-    image: '/blog/test-gohighlevel-snapshot-before-client-launch.png',
-  },
+      {
+            icon: 'Camera',
+            tag: 'Tutorial',
+            title: 'How to Test a GoHighLevel Snapshot in a New Sub-Account Before a Client Uses It',
+            excerpt: 'Loaded a GoHighLevel snapshot? Test workflows, forms, calendars, email, SMS and integrations in a new sub-account before your client goes live. Checklist inside.',
+            slug: 'test-gohighlevel-snapshot-before-client-launch',
+            date: 'December 4, 2026',
+            readTime: '22 min read',
+            featured: true,
+            image: '/blog/test-gohighlevel-snapshot-before-client-launch.png',
+      },
       {
             icon: 'Search',
             tag: 'Hire Guide',
             title: 'Can Someone Take Over and Finish My GoHighLevel Setup?',
             excerpt: 'Yes, an expert can usually finish a half-built GoHighLevel setup. Learn how ownership, access, transfers and audits work before you hand it over.',
             slug: 'take-over-unfinished-gohighlevel-setup',
-            date: 'December 2, 2026',
+            date: 'December 3, 2026',
             readTime: '20 min read',
             featured: true,
             image: '/blog/take-over-unfinished-gohighlevel-setup.png',
