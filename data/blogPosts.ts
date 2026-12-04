@@ -13,6 +13,17 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+        {
+    icon: 'Camera',
+    tag: 'Tutorial',
+    title: 'How to Test a GoHighLevel Snapshot in a New Sub-Account Before a Client Uses It',
+    excerpt: 'Loaded a GoHighLevel snapshot? Test workflows, forms, calendars, email, SMS and integrations in a new sub-account before your client goes live. Checklist inside.',
+    slug: 'test-gohighlevel-snapshot-before-client-launch',
+    date: 'December 3, 2026',
+    readTime: '22 min read',
+    featured: true,
+    image: '/blog/test-gohighlevel-snapshot-before-client-launch.png',
+  },
       {
             icon: 'Search',
             tag: 'Hire Guide',
