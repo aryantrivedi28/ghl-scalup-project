@@ -508,16 +508,6 @@ export default function TestSnapshotBeforeLaunchClient() {
                 </tbody>
               </table>
             </div>
-            <div className="my-6 rounded-2xl overflow-hidden shadow-xl">
-              <Image
-                src="/blog/gohighlevel-load-snapshot-conflict-override-skip.png"
-                alt="GoHighLevel Load Snapshot screen showing Override and Skip options for conflicting assets"
-                width={1200}
-                height={675}
-                className="w-full h-auto object-cover"
-                sizes="(max-width: 768px) 100vw, 800px"
-              />
-            </div>
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-6">
               Sources: Load Snapshots Into Existing Sub-Account (27 September 2026) and Create a New Sub-Account Using Snapshot. If you must eventually load into an existing account, review the conflict list line by line before you type confirm, and expect to tidy up manually where both the old and new versions of similar assets now sit side by side.
             </p>
@@ -554,19 +544,6 @@ export default function TestSnapshotBeforeLaunchClient() {
               <li>Loads older than 48 hours can&rsquo;t be retried. Create a new load instead.</li>
               <li>If the snapshot was refreshed after the original load, start a new load so the current version is applied.</li>
             </ul>
-            <div className="my-6 rounded-2xl overflow-hidden shadow-xl">
-              <Image
-                src="/blog/gohighlevel-snapshot-load-history-retry.png"
-                alt="GoHighLevel snapshot Load History showing load status and Retry Failed options"
-                width={1200}
-                height={675}
-                className="w-full h-auto object-cover"
-                sizes="(max-width: 768px) 100vw, 800px"
-              />
-            </div>
-            <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-6">
-              Record the load date, the snapshot version and the final status in your QA record before you move on.
-            </p>
 
             <h2 id="fill-in" className="text-2xl md:text-3xl font-bold text-[#1C2E4A] mt-10 mb-4">
               Fill in what the snapshot can&rsquo;t carry before you test
@@ -796,16 +773,6 @@ export default function TestSnapshotBeforeLaunchClient() {
                   ))}
                 </tbody>
               </table>
-            </div>
-            <div className="my-6 rounded-2xl overflow-hidden shadow-xl">
-              <Image
-                src="/blog/snapshot-test-journey-form-to-appointment.png"
-                alt="Flow diagram of a GoHighLevel snapshot test journey from form submission to booked appointment and internal notification"
-                width={1200}
-                height={675}
-                className="w-full h-auto object-cover"
-                sizes="(max-width: 768px) 100vw, 800px"
-              />
             </div>
 
             <h2 id="faq" className="text-2xl md:text-3xl font-bold text-[#1C2E4A] mt-10 mb-6">
