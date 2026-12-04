@@ -246,7 +246,7 @@ export default function TestSnapshotBeforeLaunchClient() {
             </div>
             <div>
               <div className="text-sm font-medium text-white">Radhika Agrawal</div>
-              <div className="text-xs text-white/50">VP Growth and Marketing, GHL Scale Up &middot; <span className="italic">Last updated: 3 December 2026</span></div>
+              <div className="text-xs text-white/50">VP Growth and Marketing, GHL Scale Up &middot; <span className="italic">Last updated: 4 December 2026</span></div>
             </div>
           </div>
 
