@@ -19,8 +19,8 @@ export const metadata: Metadata = {
       'GoHighLevel Voice AI pricing explained: per-minute AI rates, LC Phone charges, AI Employee plans and setup costs, with budgets from 100 to 5,000 minutes.',
     type: 'article',
     url: CANONICAL,
-    publishedTime: '2026-12-03T00:00:00Z',
-    modifiedTime: '2026-12-03T00:00:00Z',
+    publishedTime: '2026-12-05T00:00:00Z',
+    modifiedTime: '2026-12-05T00:00:00Z',
     authors: ['Radhika Agrawal'],
     tags: ['GoHighLevel', 'Voice AI', 'Pricing', 'AI', '2026'],
     images: [
@@ -100,8 +100,8 @@ export default function GHLVoiceAIPricingPage() {
             description:
               'GoHighLevel Voice AI pricing explained: per-minute AI rates, LC Phone charges, AI Employee plans and setup costs, with budgets from 100 to 5,000 minutes.',
             image: OG_IMAGE,
-            datePublished: '2026-12-03',
-            dateModified: '2026-12-03',
+            datePublished: '2026-12-05',
+            dateModified: '2026-12-05',
             author: {
               '@type': 'Person',
               name: 'Radhika Agrawal',

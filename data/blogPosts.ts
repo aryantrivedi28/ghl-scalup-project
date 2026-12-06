@@ -19,7 +19,7 @@ export const blogPosts: BlogPost[] = [
             title: 'How Much Does GoHighLevel Voice AI Cost? Per-Minute Pricing and Real Setup Costs',
             excerpt: 'GoHighLevel Voice AI pricing explained: per-minute AI rates, LC Phone charges, AI Employee plans and setup costs, with budgets from 100 to 5,000 minutes.',
             slug: 'gohighlevel-voice-ai-pricing',
-            date: 'December 3, 2026',
+            date: 'December 5, 2026',
             readTime: '24 min read',
             featured: true,
             image: '/blog/gohighlevel-voice-ai-pricing.png',
