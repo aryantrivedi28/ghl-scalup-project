@@ -14,6 +14,17 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
       {
+            icon: 'Users',
+            tag: 'Hire Guide',
+            title: 'GoHighLevel Consultant, Developer or VA: Who Should You Hire?',
+            excerpt: 'Not sure whether you need a GoHighLevel consultant, developer or VA? Compare what each does, typical costs and which fits your project and budget.',
+            slug: 'gohighlevel-consultant-vs-developer-vs-va',
+            date: 'December 7, 2026',
+            readTime: '22 min read',
+            featured: true,
+            image: '/blog/gohighlevel-consultant-vs-developer-vs-va.png',
+      },
+      {
             icon: 'PhoneCall',
             tag: 'AI',
             title: 'How Much Does GoHighLevel Voice AI Cost? Per-Minute Pricing and Real Setup Costs',
