@@ -14,6 +14,17 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
       {
+            icon: 'Target',
+            tag: 'Troubleshooting',
+            title: 'Facebook Lead Ads Not Showing in GoHighLevel? How to Trace a Test Lead',
+            excerpt: "Facebook leads missing in GoHighLevel? Send a test lead with Meta's Lead Ads Testing Tool and trace it through Lead Access, mapping, contacts and workflows.",
+            slug: 'facebook-lead-ads-not-showing-in-gohighlevel',
+            date: 'December 8, 2026',
+            readTime: '22 min read',
+            featured: true,
+            image: '/blog/facebook-lead-ads-not-showing-in-gohighlevel.png',
+      },
+      {
             icon: 'Users',
             tag: 'Hire Guide',
             title: 'GoHighLevel Consultant, Developer or VA: Who Should You Hire?',
