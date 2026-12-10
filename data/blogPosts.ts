@@ -14,6 +14,17 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
       {
+            icon: 'ArrowLeftRight',
+            tag: 'Migration',
+            title: 'How Much Does a GoHighLevel Migration Cost? What Changes the Quote',
+            excerpt: 'What a GoHighLevel migration really costs, why published quotes run from $99 to $5,000+, and how data, workflows and integrations change the price.',
+            slug: 'gohighlevel-migration-cost',
+            date: 'December 10, 2026',
+            readTime: '25 min read',
+            featured: true,
+            image: '/blog/gohighlevel-migration-three-jobs.png',
+      },
+      {
             icon: 'Target',
             tag: 'Troubleshooting',
             title: 'Facebook Lead Ads Not Showing in GoHighLevel? How to Trace a Test Lead',
