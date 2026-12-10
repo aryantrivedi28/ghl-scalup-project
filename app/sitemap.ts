@@ -118,44 +118,56 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ]
 
-  const ghlCasestudy: MetadataRoute.Sitemap = [
-    {
-      url: `${baseUrl}/case-studies/real-estate-agent-rebuild`,
-      lastModified: currentDate,
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/case-studies/gohighlevel-parent-saas-multi-crm-automation-energy-platform`,
-      lastModified: currentDate,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/case-studies/gohighlevel-website-setup-automation-fix`,
-      lastModified: currentDate,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/case-studies/gohighlevel-ai-automation-customer-management-marketing-agency`,
-      lastModified: currentDate,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/case-studies/gohighlevel-multi-location-automation-property-website-real-estate`,
-      lastModified: currentDate,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/case-studies/gohighlevel-affiliate-management-automation-media-company`,
-      lastModified: currentDate,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-  ]
+const ghlCasestudy: MetadataRoute.Sitemap = [
+  {
+    url: `${baseUrl}/case-studies/real-estate-agent-rebuild`,
+    lastModified: currentDate,
+    changeFrequency: 'monthly',
+    priority: 0.7,
+  },
+  {
+    url: `${baseUrl}/case-studies/gohighlevel-account-migration-collective-travel-design`,
+    lastModified: currentDate,
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  },
+  {
+    url: `${baseUrl}/case-studies/gohighlevel-parent-saas-multi-crm-automation-energy-platform`,
+    lastModified: currentDate,
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  },
+  {
+    url: `${baseUrl}/case-studies/gohighlevel-website-setup-automation-fix`,
+    lastModified: currentDate,
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  },
+  {
+    url: `${baseUrl}/case-studies/gohighlevel-ai-automation-customer-management-marketing-agency`,
+    lastModified: currentDate,
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  },
+  {
+    url: `${baseUrl}/case-studies/gohighlevel-implementation-marketing-agency`,
+    lastModified: currentDate,
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  },
+  {
+    url: `${baseUrl}/case-studies/gohighlevel-multi-location-automation-property-website-real-estate`,
+    lastModified: currentDate,
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  },
+  {
+    url: `${baseUrl}/case-studies/gohighlevel-affiliate-management-automation-media-company`,
+    lastModified: currentDate,
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  },
+]
 
   // GHL Services
   const ghlServices: MetadataRoute.Sitemap = [

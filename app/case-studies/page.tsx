@@ -15,6 +15,22 @@ export const metadata = {
 
 // All 6 hardcoded case studies with correct image paths
 const caseStudies = [
+  // {
+  //   _id: 'gohighlevel-implementation-marketing-agency',
+  //   title: 'Marketing Agency: Full GoHighLevel Implementation, Voice AI & Reusable Snapshot',
+  //   slug: { current: 'gohighlevel-implementation-marketing-agency' },
+  //   category: 'Marketing Agency',
+  //   excerpt: 'A Canadian marketing agency\'s GoHighLevel account was built from the ground up — four sales workflows, a Voice AI inbound agent, A2P messaging approval on first submission, and a reusable snapshot for every new client.',
+  //   image: {
+  //     asset: {
+  //       url: '/case-study/marketing-agency-gohighlevel-og.jpeg'
+  //     }
+  //   },
+  //   challenge: 'Sales follow-up lived in spreadsheets, call notes were scattered across inboxes, inbound calls outside office hours went to voicemail, and every new client required a fresh GoHighLevel build from scratch — work that didn\'t scale.',
+  //   solution: 'GHL Scale Up built the account in layers: sales pipeline and lead capture, four automated workflows (new lead response, nurture, appointment booking, reactivation), a Voice AI agent for inbound calls, A2P 10DLC registration approved on first submission, and a reusable snapshot for one-day client deployments.',
+  //   featured: true,
+  //   publishedAt: '2026-12-11'
+  // },
   {
     _id: 'gohighlevel-account-migration-collective-travel-design',
     title: 'Collective Travel Design: Full GoHighLevel Account Migration',
