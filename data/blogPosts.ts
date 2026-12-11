@@ -14,6 +14,17 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
       {
+            icon: 'Search',
+            tag: 'Hire Guide',
+            title: 'What Does a GoHighLevel Audit Include, and Who Needs One?',
+            excerpt: 'What a GoHighLevel account audit checks, from workflows and pipelines to email, A2P, integrations and permissions, plus who needs one and what you should get.',
+            slug: 'gohighlevel-account-audit',
+            date: 'December 11, 2026',
+            readTime: '25 min read',
+            featured: true,
+            image: '/blog/gohighlevel-account-audit-checklist.png',
+      },
+      {
             icon: 'ArrowLeftRight',
             tag: 'Migration',
             title: 'How Much Does a GoHighLevel Migration Cost? What Changes the Quote',
