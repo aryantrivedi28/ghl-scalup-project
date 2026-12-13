@@ -14,6 +14,17 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
       {
+            icon: 'Settings',
+            tag: 'SaaS Mode',
+            title: 'Which GoHighLevel Plan Do You Need for SaaS Mode? Unlimited ($297) vs Founder/SaaS Pro ($497)',
+            excerpt: "SaaS Mode needs HighLevel's $497 Founder plan (formerly Agency Pro/SaaS Pro). See what $297 Unlimited can and can't do, real usage costs and which plan fits.",
+            slug: 'gohighlevel-plan-for-saas-mode',
+            date: 'December 12, 2026',
+            readTime: '25 min read',
+            featured: true,
+            image: '/blog/gohighlevel-unlimited-vs-founder-saas-mode.png',
+      },
+      {
             icon: 'Search',
             tag: 'Hire Guide',
             title: 'What Does a GoHighLevel Audit Include, and Who Needs One?',
