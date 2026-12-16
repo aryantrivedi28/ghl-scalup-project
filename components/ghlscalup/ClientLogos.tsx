@@ -23,6 +23,8 @@ const CLIENT_LOGOS = [
   { name: 'Chiro House', src: '/logos/chirohouse.webp' },
   { name: 'RiverEnergia', src: '/logos/riverenergia.png' },
   { name: 'SBTC', src: '/logos/sbtc.webp' },
+  { name: 'Major Marketing', src: '/logos/major-marketing.jpeg' },
+
   // Add as many as you like — the marquee duplicates them automatically.
 ];
 
