@@ -13,6 +13,28 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+        {
+    icon: 'Bot',
+    tag: 'AI',
+    title: 'GoHighLevel Voice AI vs Vapi vs Retell: Which Should Your Agency Use?',
+    excerpt: 'Compare GoHighLevel Voice AI, Vapi and Retell on CRM integration, client management and real costs at 500 to 10,000 minutes. Pick the right fit for your agency.',
+    slug: 'gohighlevel-voice-ai-vs-vapi-vs-retell',
+    date: 'December 15, 2026',
+    readTime: '30 min read',
+    featured: true,
+    image: '/blog/gohighlevel-voice-ai-vs-vapi-vs-retell.png',
+  },
+      {
+            icon: 'CalendarClock',
+            tag: 'Tutorial',
+            title: 'How to Run a Test Booking in GoHighLevel and Check Reminders Reach the Right Contact',
+            excerpt: 'Run a safe test booking in GoHighLevel, confirm the appointment is on the right contact, and prove each reminder was sent, accepted and received.',
+            slug: 'test-gohighlevel-appointment-reminders',
+            date: 'December 14, 2026',
+            readTime: '22 min read',
+            featured: true,
+            image: '/blog/test-gohighlevel-appointment-reminders-checklist.png',
+      },
       {
             icon: 'Settings',
             tag: 'SaaS Mode',

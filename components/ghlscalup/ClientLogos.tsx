@@ -21,6 +21,8 @@ const CLIENT_LOGOS = [
   { name: 'Jenson Usa', src: '/logos/jensonusa.png' },
   { name: 'Deborah King', src: '/logos/deborahking.png' },
   { name: 'Chiro House', src: '/logos/chirohouse.webp' },
+  { name: 'RiverEnergia', src: '/logos/riverenergia.png' },
+  { name: 'SBTC', src: '/logos/sbtc.webp' },
   // Add as many as you like — the marquee duplicates them automatically.
 ];
 

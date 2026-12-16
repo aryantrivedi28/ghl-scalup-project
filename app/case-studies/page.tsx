@@ -17,6 +17,25 @@ export const metadata = {
 
 // All hardcoded case studies with correct image paths
 const caseStudies = [
+    {
+    _id: 'gohighlevel-team-training',
+    title: 'From GoHighLevel Beginners to a Trained Agency Team: Major Marketing',
+    slug: { current: 'gohighlevel-team-training' },
+    category: 'Training',
+    excerpt:
+      'How GHL Scale Up trained the Major Marketing team across Canada, Pakistan and India with a structured 10-week GoHighLevel Agency Mastery programme covering CRM, workflows, AI, websites, compliance and SEO.',
+    image: {
+      asset: {
+        url: '/case-study/major-marketing/gohighlevel-team-training.png',
+      },
+    },
+    challenge:
+      'Muhammad Shahid wanted to build a sustainable white-label marketing agency on GoHighLevel. He had about a month of independent learning from online videos, a team with different technical backgrounds across two countries, and no structured learning roadmap yet.',
+    solution:
+      'GHL Scale Up delivered a 10-week, 5-stage GoHighLevel Agency Mastery training programme with 20 planned live sessions, hands-on demonstrations inside GoHighLevel, doubt-clearing Q&A, session recordings, and a capstone build.',
+    featured: true,
+    publishedAt: '2026-12-16',
+  },
   {
     _id: 'kajabi-to-gohighlevel-migration-nail-it',
     title:
