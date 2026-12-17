@@ -25,6 +25,39 @@ const nextConfig = {
         destination: "/services/training",
         permanent: true,
       },
+      {
+        source: '/blog/a2p-fees-explained',
+        destination: '/blog/a2p-10dlc-fees-explained',
+        permanent: true,
+      },
+      {
+        source: '/blog/gohighlevel-canadian-numbers',
+        destination: '/blog/a2p-10dlc-canadian-numbers',
+        permanent: true,
+      },
+      // Issue #10
+      {
+        source: '/blog/toll-free-vs-a2p',
+        destination: '/blog/toll-free-vs-a2p-10dlc-gohighlevel',
+        permanent: true,
+      },
+      // Issue #11
+      {
+        source: '/blog/agency-a2p-registration',
+        destination: '/blog/a2p-registration-for-agencies',
+        permanent: true,
+      },
+      {
+        source: '/gohighlevel-saas-mode',
+        destination: '/services/gohighlevel-saas-mode',
+        permanent: true,
+      },
+      // Issue #13 — external backlink, fix first
+      {
+        source: '/services/agency-setup',
+        destination: '/ghl-agency-setup-service',
+        permanent: true,
+      },
     ];
   },
 };

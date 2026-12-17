@@ -814,7 +814,7 @@ export default function GoHighLevelSaaSModeClient() {
           </div>
           <p className="text-sm text-[#1A2236] leading-relaxed">
             A2P fees confuse most SaaS agencies. Full breakdown of what you pay and what you rebill: 
-            <Link href="/blog/a2p-fees-explained" className="text-[#0E9BF0] hover:underline ml-1">A2P Fees Explained →</Link>
+            <Link href="/blog/a2p-10dlc-fees-explained" className="text-[#0E9BF0] hover:underline ml-1">A2P Fees Explained →</Link>
           </p>
           <p className="text-sm text-[#1A2236] leading-relaxed mt-1">
             FULL PLAN PRICING: Every GoHighLevel plan, usage fee, and AI cost explained: 
@@ -1171,7 +1171,7 @@ export default function GoHighLevelSaaSModeClient() {
           </div>
           <p className="text-sm text-[#1A2236] leading-relaxed">
             Choosing the right number type for your client mix: 
-            <Link href="/blog/toll-free-vs-a2p" className="text-[#0E9BF0] hover:underline ml-1">Toll-Free vs A2P →</Link>
+            <Link href="/blog/toll-free-vs-a2p-10dlc-gohighlevel" className="text-[#0E9BF0] hover:underline ml-1">Toll-Free vs A2P →</Link>
           </p>
         </div>
 
@@ -1337,7 +1337,7 @@ export default function GoHighLevelSaaSModeClient() {
           </div>
           <p className="text-sm text-[#1A2236] leading-relaxed mt-2">
             SERVING CANADIAN CLIENTS? 
-            <Link href="/blog/gohighlevel-canadian-numbers" className="text-[#0E9BF0] hover:underline ml-1">GoHighLevel Canadian Numbers →</Link>
+            <Link href="/blog/a2p-10dlc-canadian-numbers" className="text-[#0E9BF0] hover:underline ml-1">GoHighLevel Canadian Numbers →</Link>
           </p>
         </div>
 

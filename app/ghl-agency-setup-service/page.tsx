@@ -1,22 +1,44 @@
-// app/services/agency-setup/page.tsx
-
+import type { Metadata } from 'next';
 import ClientPage from './client';
 
-export const metadata = {
-  title: 'GoHighLevel Agency Setup Service Live in 5 to 7 Days',
-  description: 'New GoHighLevel agency account set up from scratch. CRM, pipelines, automations, and email domain. Live in 5 to 7 business days. Book a free call.',
+const SITE_URL = 'https://www.ghlscaleup.com';
+const PAGE_PATH = '/ghl-agency-setup-service';
+const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
+
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  title: 'GoHighLevel Agency Setup Service | Live in 2 to 3 Weeks',
+  description:
+    'New GoHighLevel agency account set up from scratch. CRM, pipelines, automations, and email domain configured. Fixed price from $100. Live in 2 to 3 weeks. Book a free call.',
   alternates: {
-    canonical: 'https://www.ghlscaleup.com/services/agency-setup',
+    canonical: PAGE_URL,
+  },
+  robots: {
+    index: true,
+    follow: true,
   },
   openGraph: {
-    title: 'GoHighLevel Agency Setup Service Live in 5 to 7 Days',
-    description: 'New GoHighLevel agency account set up from scratch. CRM, pipelines, automations, and email domain. Live in 5 to 7 business days. Book a free call.',
-    url: 'https://www.ghlscaleup.com/services/agency-setup',
+    title: 'GoHighLevel Agency Setup Service | Live in 2 to 3 Weeks',
+    description:
+      'New GoHighLevel agency account set up from scratch. CRM, pipelines, automations, and email domain configured. Fixed price from $100. Live in 2 to 3 weeks.',
+    url: PAGE_URL,
     type: 'website',
+    siteName: 'GHL Scale Up',
+    images: [
+      {
+        url: `${SITE_URL}/images/og/ghl-agency-setup-service.jpg`,
+        width: 1200,
+        height: 630,
+        alt: 'GoHighLevel Agency Setup Service by GHL Scale Up',
+      },
+    ],
   },
   twitter: {
-    title: 'GoHighLevel Agency Setup Service Live in 5 to 7 Days',
-    description: 'New GoHighLevel agency account set up from scratch. CRM, pipelines, automations, and email domain. Live in 5 to 7 business days. Book a free call.',
+    card: 'summary_large_image',
+    title: 'GoHighLevel Agency Setup Service | Live in 2 to 3 Weeks',
+    description:
+      'New GoHighLevel agency account set up from scratch. CRM, pipelines, automations, and email domain configured. Fixed price from $100.',
+    images: [`${SITE_URL}/images/og/ghl-agency-setup-service.jpg`],
   },
 };
 

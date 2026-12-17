@@ -514,7 +514,7 @@ export default function GetFirst10GHLSAASClientsClient() {
                 <span className="text-sm font-bold text-[#0E9BF0]">FEATURED READ</span>
               </div>
               <p className="text-sm text-[#1A2236] leading-relaxed">
-                For the full 2026 breakdown of how GoHighLevel SaaS Mode works, pricing, and setup steps, see our cornerstone guide: <Link href="/gohighlevel-saas-mode" className="text-[#0E9BF0] hover:underline">GoHighLevel SaaS Mode: The Complete 2026 Guide →</Link>
+                For the full 2026 breakdown of how GoHighLevel SaaS Mode works, pricing, and setup steps, see our cornerstone guide: <Link href="/services/gohighlevel-saas-mode" className="text-[#0E9BF0] hover:underline">GoHighLevel SaaS Mode: The Complete 2026 Guide →</Link>
               </p>
             </div>
 
@@ -1015,7 +1015,7 @@ export default function GetFirst10GHLSAASClientsClient() {
             <div className="mt-8 pt-6 border-t border-[#DDE1E9]">
               <h3 className="text-base font-bold text-[#1A2236] mb-4">Related Resources</h3>
               <div className="flex flex-wrap gap-3">
-                <Link href="/gohighlevel-saas-mode" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Mode: The Complete 2026 Guide →</Link>
+                <Link href="/services/gohighlevel-saas-mode" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Mode: The Complete 2026 Guide →</Link>
                 <Link href="/services/saas-setup" className="text-sm text-[#0E9BF0] hover:underline">GHL SaaS Setup Service →</Link>
                 <Link href="/blog/gohighlevel-vs-keap-2026-comparison" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel vs Keap: Honest 2026 Comparison →</Link>
                 <Link href="/blog/ghl-white-label-saas-guide" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel White Label SaaS Guide →</Link>

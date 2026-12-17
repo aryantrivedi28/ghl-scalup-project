@@ -116,6 +116,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.7,
     },
+    {
+      url: `${baseUrl}/work-with-us`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly',
+      priority: 0.6,
+    },
   ]
 
   const ghlCasestudy: MetadataRoute.Sitemap = [
@@ -686,7 +692,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/blog/gohighlevel-automation`,
-      lastModified: new Date('2026-09-31'),
+      lastModified: new Date('2026-09-30'),
       changeFrequency: 'monthly',
       priority: 0.9,
     },

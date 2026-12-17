@@ -13,7 +13,6 @@ import {
       Target,
       Clock,
       Globe,
-      Mail as MailIcon,
       CheckCircle,
       Briefcase,
       Award,
@@ -31,77 +30,66 @@ import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
 import CtaBand from '@/components/sections/CtaBand'
 import Link from 'next/link'
-import { generateFaqSchema } from '@/lib/faqSchema'
 
 // Service Schema Component
 const ServiceSchema = () => {
       const schema = {
-            "@context": "https://schema.org",
-            "@type": "Service",
-            "name": "GoHighLevel Virtual Assistant Service",
-            "alternateName": "GHL Virtual Assistant",
-            "description": "Dedicated GoHighLevel virtual assistant who manages your GHL account daily including CRM pipelines, workflow automation, email/SMS campaigns, unified inbox, sub-account setup, and funnel management. Reduce manual workload by 70% with a specialist GHL VA.",
-            "provider": {
-                  "@type": "LocalBusiness",
-                  "name": "GHL Scale Up",
-                  "url": "https://www.ghlscaleup.com",
-                  "logo": "https://www.ghlscaleup.com/web-app-manifest-192x192.png",
-                  "sameAs": [
-                        "https://www.linkedin.com/company/ghl-scale-up",
-                        "https://x.com/GHLScaleUp"
-                  ]
+            '@context': 'https://schema.org',
+            '@type': 'Service',
+            '@id': 'https://www.ghlscaleup.com/services/virtual-assistant#service',
+            url: 'https://www.ghlscaleup.com/services/virtual-assistant',
+            name: 'GoHighLevel Virtual Assistant Service',
+            alternateName: 'GHL Virtual Assistant',
+            description:
+                  'Dedicated GoHighLevel virtual assistant who manages your GHL account daily including CRM pipelines, workflow automation, email/SMS campaigns, unified inbox, sub-account setup, and funnel management.',
+            provider: {
+                  '@type': 'Organization',
+                  '@id': 'https://www.ghlscaleup.com/#organization',
+                  name: 'GHL Scale Up',
+                  url: 'https://www.ghlscaleup.com',
+                  logo: 'https://www.ghlscaleup.com/web-app-manifest-192x192.png',
+                  sameAs: [
+                        'https://www.linkedin.com/company/ghl-scale-up',
+                        'https://x.com/GHLScaleUp',
+                  ],
             },
-            "serviceType": "Virtual Assistant Services",
-            "areaServed": {
-                  "@type": "Country",
-                  "name": "United States"
+            serviceType: 'Virtual Assistant Services',
+            areaServed: {
+                  '@type': 'Country',
+                  name: 'United States',
             },
-            "hasOfferCatalog": {
-                  "@type": "OfferCatalog",
-                  "name": "GHL VA Plans",
-                  "itemListElement": [
+            hasOfferCatalog: {
+                  '@type': 'OfferCatalog',
+                  name: 'GHL VA Plans',
+                  itemListElement: [
                         {
-                              "@type": "Offer",
-                              "itemOffered": {
-                                    "@type": "Service",
-                                    "name": "Starter GHL VA"
-                              },
-                              "price": "800",
-                              "priceCurrency": "USD",
-                              "description": "20 hours per month of dedicated GHL VA support"
+                              '@type': 'Offer',
+                              itemOffered: { '@type': 'Service', name: 'Starter GHL VA' },
+                              price: '800',
+                              priceCurrency: 'USD',
+                              description: '20 hours per month of dedicated GHL VA support',
                         },
                         {
-                              "@type": "Offer",
-                              "itemOffered": {
-                                    "@type": "Service",
-                                    "name": "Growth GHL VA"
-                              },
-                              "price": "1500",
-                              "priceCurrency": "USD",
-                              "description": "40 hours per month with full GHL management"
+                              '@type': 'Offer',
+                              itemOffered: { '@type': 'Service', name: 'Growth GHL VA' },
+                              price: '1500',
+                              priceCurrency: 'USD',
+                              description: '40 hours per month with full GHL management',
                         },
                         {
-                              "@type": "Offer",
-                              "itemOffered": {
-                                    "@type": "Service",
-                                    "name": "Full-Time GHL VA"
-                              },
-                              "price": "2500",
-                              "priceCurrency": "USD",
-                              "description": "160 hours per month dedicated full-time VA"
-                        }
-                  ]
+                              '@type': 'Offer',
+                              itemOffered: { '@type': 'Service', name: 'Full-Time GHL VA' },
+                              price: '2500',
+                              priceCurrency: 'USD',
+                              description: '160 hours per month dedicated full-time VA',
+                        },
+                  ],
             },
-            "audience": {
-                  "@type": "BusinessAudience",
-                  "audienceType": "Marketing Agencies, SaaS Founders, Service Businesses"
+            audience: {
+                  '@type': 'BusinessAudience',
+                  audienceType: 'Marketing Agencies, SaaS Founders, Service Businesses',
             },
-            "offers": {
-                  "@type": "Offer",
-                  "price": "0",
-                  "priceCurrency": "USD",
-                  "description": "Free consultation call"
-            }
+            // Removed offers.price: "0" — contradicts actual pricing
       };
 
       return (
@@ -141,7 +129,6 @@ const faqs: FAQItem[] = [
       },
 ]
 
-generateFaqSchema(faqs);
 
 function FAQItemComponent({ faq, isOpen, onToggle }: { faq: FAQItem; isOpen: boolean; onToggle: () => void }) {
       const contentRef = useRef<HTMLDivElement>(null)
@@ -203,6 +190,30 @@ function FAQItemComponent({ faq, isOpen, onToggle }: { faq: FAQItem; isOpen: boo
                   </div>
             </div>
       )
+}
+
+
+
+function WebPageSchema() {
+      const schema = {
+            '@context': 'https://schema.org',
+            '@type': 'WebPage',
+            '@id': 'https://www.ghlscaleup.com/services/virtual-assistant#webpage',
+            url: 'https://www.ghlscaleup.com/services/virtual-assistant',
+            name: 'GoHighLevel Virtual Assistant Service',
+            description:
+                  'Dedicated GHL VA manages your GoHighLevel account daily. Plans from $800/mo.',
+            isPartOf: { '@id': 'https://www.ghlscaleup.com/#website' },
+            about: { '@id': 'https://www.ghlscaleup.com/services/virtual-assistant#service' },
+            inLanguage: 'en-US',
+      };
+
+      return (
+            <script
+                  type="application/ld+json"
+                  dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+            />
+      );
 }
 
 export default function GHLVirtualAssistantPage() {
@@ -309,10 +320,29 @@ export default function GHLVirtualAssistantPage() {
             { stat: '6 Countries', label: 'International GHL Experience', desc: 'We have managed GoHighLevel accounts for agencies and businesses across the US, UK, UAE, Australia, Singapore, and India. We understand how different markets use GHL differently.' },
       ]
 
+
+      const faqSchema = {
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: faqs.map((faq) => ({
+                  '@type': 'Question',
+                  name: faq.q,
+                  acceptedAnswer: {
+                        '@type': 'Answer',
+                        text: faq.a,
+                  },
+            })),
+      };
+
       return (
             <>
                   {/* Add Service Schema to Head */}
                   <ServiceSchema />
+                  <WebPageSchema />
+                  <script
+                        type="application/ld+json"
+                        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+                  />
 
                   {/* Hero Section */}
                   <section className="relative overflow-hidden bg-space-blue pt-32 pb-20 lg:pt-[100px] lg:pb-22">

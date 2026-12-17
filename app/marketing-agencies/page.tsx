@@ -1,4 +1,4 @@
-// pages/resources/marketing-agencies/40-clients-on-gohighlevel.tsx
+// pages/resources/marketing-agencies/page.tsx
 import type { NextPage } from 'next';
 import Head from 'next/head';
 
@@ -18,7 +18,7 @@ const SuccessStoryPage: NextPage = () => {
         <meta name="author" content="GHL Scale Up" />
         <link
           rel="canonical"
-          href="https://www.ghlscaleup.com/resources/marketing-agencies/40-clients-on-gohighlevel"
+          href="https://www.ghlscaleup.com/marketing-agencies"
         />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
         <meta property="og:type" content="article" />
@@ -33,7 +33,7 @@ const SuccessStoryPage: NextPage = () => {
         />
         <meta
           property="og:url"
-          content="https://www.ghlscaleup.com/resources/marketing-agencies/40-clients-on-gohighlevel"
+          content="https://www.ghlscaleup.com/marketing-agencies"
         />
         <meta property="og:image" content="https://www.ghlscaleup.com/apple-touch-icon.png" />
         <meta name="twitter:card" content="summary_large_image" />
@@ -47,7 +47,7 @@ const SuccessStoryPage: NextPage = () => {
           href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400&display=swap"
           rel="stylesheet"
         />
-        
+
         {/* JSON-LD Structured Data */}
         <script
           type="application/ld+json"
@@ -68,7 +68,7 @@ const SuccessStoryPage: NextPage = () => {
               dateModified: '2026-07-17',
               mainEntityOfPage: {
                 '@type': 'WebPage',
-                '@id': 'https://www.ghlscaleup.com/resources/marketing-agencies/40-clients-on-gohighlevel',
+                '@id': 'https://www.ghlscaleup.com/marketing-agencies',
               },
               articleSection: 'Resource Hub Marketing Agencies',
               keywords:
@@ -91,20 +91,21 @@ const SuccessStoryPage: NextPage = () => {
                 { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ghlscaleup.com/' },
                 {
                   '@type': 'ListItem',
-                  position: 2,
+                  position: 1,
                   name: 'Resources',
-                  item: 'https://www.ghlscaleup.com/resources',
+                  item: 'https://www.ghlscaleup.com',
+                },
+                {
+                  '@type': 'ListItem',
+                  position: 2,
+                  name: 'Marketing Agencies',
+                  item: 'https://www.ghlscaleup.com/marketing-agencies',
                 },
                 {
                   '@type': 'ListItem',
                   position: 3,
-                  name: 'Marketing Agencies',
-                  item: 'https://www.ghlscaleup.com/resources/marketing-agencies',
-                },
-                {
-                  '@type': 'ListItem',
-                  position: 4,
                   name: '40 Clients on GoHighLevel',
+                  item: 'https://www.ghlscaleup.com/marketing-agencies',
                 },
               ],
             }),
@@ -160,7 +161,7 @@ const SuccessStoryPage: NextPage = () => {
         <header className="relative overflow-hidden pt-12 sm:pt-16 md:pt-20 pb-8 sm:pb-10 md:pb-12">
           {/* Background Glow */}
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_-20%,rgba(14,155,240,0.12)_0%,transparent_65%),radial-gradient(ellipse_60%_50%_at_90%_10%,rgba(37,201,125,0.06)_0%,transparent_60%)] pointer-events-none" />
-          
+
           <div className="max-w-4xl mx-auto px-4 sm:px-6 md:px-8 relative">
             {/* Breadcrumb - Mobile Optimized */}
             {/* <nav className="text-[10px] sm:text-xs text-[#8A9BB0] tracking-wider mb-4 sm:mb-5 md:mb-6 relative flex flex-wrap items-center gap-1">

@@ -100,6 +100,32 @@ function FAQAccordion() {
   );
 }
 
+
+
+
+function WebPageSchema() {
+  const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': 'https://www.ghlscaleup.com/ghl-agency-setup-service#webpage',
+    url: 'https://www.ghlscaleup.com/ghl-agency-setup-service',
+    name: 'GoHighLevel Agency Setup Service',
+    description:
+      'New GoHighLevel agency account set up from scratch. CRM, pipelines, automations, and email domain configured. Fixed price from $100. Live in 2 to 3 weeks.',
+    isPartOf: { '@id': 'https://www.ghlscaleup.com/#website' },
+    about: { '@id': 'https://www.ghlscaleup.com/ghl-agency-setup-service#service' },
+    breadcrumb: { '@id': 'https://www.ghlscaleup.com/ghl-agency-setup-service#breadcrumb' },
+    inLanguage: 'en-US',
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+    />
+  );
+}
+
 export default function ClientPage() {
   useFaqSchema(faqs);
 
@@ -127,17 +153,17 @@ export default function ClientPage() {
       <OrganizationSchema />
       <ServiceSchema
         name="GoHighLevel Agency Account Setup Service"
-        description="New GoHighLevel agency account set up from scratch. CRM, pipelines, automations, and email domain. Live in 5 to 7 business days. Book a free call."
+        description="New GoHighLevel agency account set up from scratch. CRM, pipelines, automations, and email domain configured. Fixed price from $100. Live in 2 to 3 weeks."
         url="https://www.ghlscaleup.com/ghl-agency-setup-service"
-        serviceType={['GoHighLevel Agency Setup', 'GHL Account Configuration', 'Sub-Account Independence', 'GoHighLevel CRM Setup']}
-      />
+        serviceType={['GoHighLevel Agency Setup', 'GHL Account Configuration', 'Sub-Account Independence', 'GoHighLevel CRM Setup']} />
       <BreadcrumbSchema
         items={[
-          { name: 'Home', url: 'https://www.ghlscaleup.com/' },
+          { name: 'Home', url: 'https://www.ghlscaleup.com' },
           { name: 'GHL Services', url: 'https://www.ghlscaleup.com/services' },
           { name: 'GoHighLevel Agency Setup', url: 'https://www.ghlscaleup.com/ghl-agency-setup-service' },
         ]}
       />
+      <WebPageSchema />
       <SpeakableSchema cssSelector={['.bluf-block', '.faq-a']} />
 
       {/* Breadcrumb */}
