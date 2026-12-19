@@ -527,7 +527,7 @@ export default function GoHighLevelForHomeServicesClient() {
               </p>
               <p className="text-sm text-[#1A2236] leading-relaxed mb-2">
                 → Booking calendar setup: 
-                <Link href="/services/booking-setup" className="text-[#0E9BF0] hover:underline ml-1">GoHighLevel booking and calendar setup service →</Link>
+                <Link href="/services/calendar-booking" className="text-[#0E9BF0] hover:underline ml-1">GoHighLevel booking and calendar setup service →</Link>
               </p>
               <p className="text-sm text-[#1A2236] leading-relaxed">
                 → Review automation: 

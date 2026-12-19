@@ -68,6 +68,17 @@ const nextConfig = {
         destination: '/',
         permanent: true,
       },
+      {
+        source: '/virtual-assistant',
+        destination: '/services/virtual-assistant',
+        permanent: true,
+      },
+      // Issue #15
+      {
+        source: '/services/booking-setup',
+        destination: '/services/calendar-booking',
+        permanent: true,
+      },
     ];
   },
 };
