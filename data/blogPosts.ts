@@ -14,6 +14,28 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
         {
+    icon: 'ArrowLeftRight',
+    tag: 'Migration',
+    title: 'How to Verify Migrated Deals Landed in the Right GoHighLevel Pipeline Stages',
+    excerpt: "After a GoHighLevel pipeline migration, check every deal's pipeline, stage, value, owner and status, find duplicates, and fix mapping errors safely.",
+    slug: 'verify-migrated-deals-gohighlevel-pipeline-stages',
+    date: 'December 17, 2026',
+    readTime: '28 min read',
+    featured: true,
+    image: '/blog/verify-migrated-deals-gohighlevel-pipeline-stages.png',
+  },
+        {
+    icon: 'Users',
+    tag: 'Hire Guide',
+    title: 'GoHighLevel Client Onboarding: Hire a VA, Pay Per Onboarding or Use a White-Label Team?',
+    excerpt: 'Compare a GoHighLevel VA, pay-per-onboarding specialists and white-label teams on real cost per client, owner time and capacity at 2, 5, 10 and 20 clients a month.',
+    slug: 'gohighlevel-client-onboarding-va-vs-white-label',
+    date: 'December 16, 2026',
+    readTime: '32 min read',
+    featured: true,
+    image: '/blog/gohighlevel-client-onboarding-va-vs-pay-per-onboarding-vs-white-label.png',
+  },
+        {
     icon: 'Bot',
     tag: 'AI',
     title: 'GoHighLevel Voice AI vs Vapi vs Retell: Which Should Your Agency Use?',
