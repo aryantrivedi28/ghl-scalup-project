@@ -58,6 +58,16 @@ const nextConfig = {
         destination: '/ghl-agency-setup-service',
         permanent: true,
       },
+      {
+        source: '/ghl-saas-hunt',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/marketing-agencies',
+        destination: '/',
+        permanent: true,
+      },
     ];
   },
 };
