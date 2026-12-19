@@ -31,13 +31,17 @@ export default function CaseStudies({ caseStudies }: CaseStudiesProps) {
     return null;
   }
 
-  // Get only 3 case studies (prioritize featured ones)
-  const displayStudies = caseStudies
+  // Get only 3 case studies — NEWEST FIRST.
+  // Featured is only used as a tiebreaker if two studies share the same date.
+  const displayStudies = [...caseStudies]
     .sort((a, b) => {
-      // Sort by featured first, then by date
+      const dateA = a.publishedAt ? new Date(a.publishedAt).getTime() : 0;
+      const dateB = b.publishedAt ? new Date(b.publishedAt).getTime() : 0;
+      if (dateB !== dateA) return dateB - dateA; // newest first
+      // tiebreaker: featured on top
       if (a.featured && !b.featured) return -1;
       if (!a.featured && b.featured) return 1;
-      return new Date(b.publishedAt || '').getTime() - new Date(a.publishedAt || '').getTime();
+      return 0;
     })
     .slice(0, 3);
 
