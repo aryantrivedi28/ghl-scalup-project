@@ -14,6 +14,17 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
         {
+    icon: 'Camera',
+    tag: 'Snapshot',
+    title: 'Should You Buy a GoHighLevel Snapshot or Pay for a Custom One?',
+    excerpt: 'Should you buy a GoHighLevel snapshot, pay for a custom one or customise a bought one? Compare real prices, licences, updates and first-year costs.',
+    slug: 'buy-vs-custom-gohighlevel-snapshot',
+    date: 'December 19, 2026',
+    readTime: '28 min read',
+    featured: true,
+    image: '/blog/buy-vs-custom-gohighlevel-snapshot.png',
+  },
+        {
     icon: 'ArrowLeftRight',
     tag: 'Migration',
     title: 'How to Verify Migrated Deals Landed in the Right GoHighLevel Pipeline Stages',
