@@ -800,7 +800,7 @@ export default function GoHighLevelCalendarBookingClient() {
                 <Link href="/services/calendar-booking" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Calendar & Booking Setup Service →</Link>
                 <Link href="/services/gohighlevel-saas-mode" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Mode: The Complete 2026 Guide →</Link>
                 <Link href="/blog/gohighlevel-vs-keap-2026-comparison" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel vs Keap: Which CRM Should You Choose in 2026? →</Link>
-                <Link href="/blog/agency-a2p-registration" className="text-sm text-[#0E9BF0] hover:underline">Agency A2P Registration Guide →</Link>
+                <Link href="/blog/a2p-registration-for-agencies" className="text-sm text-[#0E9BF0] hover:underline">Agency A2P Registration Guide →</Link>
                 <Link href="/blog/get-first-10-gohighlevel-saas-clients" className="text-sm text-[#0E9BF0] hover:underline">How to Get Your First 10 GoHighLevel SaaS Clients →</Link>
                 <Link href="/case-studies" className="text-sm text-[#0E9BF0] hover:underline">Real GoHighLevel Case Studies →</Link>
               </div>

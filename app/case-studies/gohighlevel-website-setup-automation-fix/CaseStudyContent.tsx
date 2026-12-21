@@ -972,11 +972,6 @@ function RelatedCaseStudies() {
       href: '/case-studies/gohighlevel-parent-saas-multi-crm-automation-energy-platform',
       tag: 'Parent SaaS',
     },
-    {
-      title: 'GoHighLevel Deliverability & A2P 10DLC Fix',
-      href: '/case-studies/deliverability-a2p-fix',
-      tag: 'Deliverability',
-    },
   ];
 
   return (

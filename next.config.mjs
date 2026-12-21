@@ -26,57 +26,72 @@ const nextConfig = {
         permanent: true,
       },
       {
-        source: '/blog/a2p-fees-explained',
-        destination: '/blog/a2p-10dlc-fees-explained',
+        source: "/blog/a2p-fees-explained",
+        destination: "/blog/a2p-10dlc-fees-explained",
         permanent: true,
       },
       {
-        source: '/blog/gohighlevel-canadian-numbers',
-        destination: '/blog/a2p-10dlc-canadian-numbers',
+        source: "/blog/gohighlevel-canadian-numbers",
+        destination: "/blog/a2p-10dlc-canadian-numbers",
         permanent: true,
       },
       // Issue #10
       {
-        source: '/blog/toll-free-vs-a2p',
-        destination: '/blog/toll-free-vs-a2p-10dlc-gohighlevel',
+        source: "/blog/toll-free-vs-a2p",
+        destination: "/blog/toll-free-vs-a2p-10dlc-gohighlevel",
         permanent: true,
       },
       // Issue #11
       {
-        source: '/blog/agency-a2p-registration',
-        destination: '/blog/a2p-registration-for-agencies',
+        source: "/blog/agency-a2p-registration",
+        destination: "/blog/a2p-registration-for-agencies",
         permanent: true,
       },
       {
-        source: '/gohighlevel-saas-mode',
-        destination: '/services/gohighlevel-saas-mode',
+        source: "/gohighlevel-saas-mode",
+        destination: "/services/gohighlevel-saas-mode",
         permanent: true,
       },
       // Issue #13 — external backlink, fix first
       {
-        source: '/services/agency-setup',
-        destination: '/ghl-agency-setup-service',
+        source: "/services/agency-setup",
+        destination: "/ghl-agency-setup-service",
         permanent: true,
       },
       {
-        source: '/ghl-saas-hunt',
-        destination: '/',
+        source: "/ghl-saas-hunt",
+        destination: "/",
         permanent: true,
       },
       {
-        source: '/marketing-agencies',
-        destination: '/',
+        source: "/marketing-agencies",
+        destination: "/",
         permanent: true,
       },
       {
-        source: '/virtual-assistant',
-        destination: '/services/virtual-assistant',
+        source: "/virtual-assistant",
+        destination: "/services/virtual-assistant",
         permanent: true,
       },
       // Issue #15
       {
-        source: '/services/booking-setup',
-        destination: '/services/calendar-booking',
+        source: "/services/booking-setup",
+        destination: "/services/calendar-booking",
+        permanent: true,
+      },
+      {
+        source: "/salesforce-to-gohighlevel",
+        destination: "/blog/salesforce-to-gohighlevel-migration",
+        permanent: true,
+      },
+      {
+        source: "/zoho-to-gohighlevel",
+        destination: "/blog/zoho-to-gohighlevel-migration",
+        permanent: true,
+      },
+      {
+        source: "/keap-to-gohighlevel",
+        destination: "/blog/keap-to-gohighlevel-migration",
         permanent: true,
       },
     ];

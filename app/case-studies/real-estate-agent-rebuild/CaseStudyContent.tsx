@@ -47,7 +47,6 @@ export default function CaseStudyContent() {
       <ClutchReviewsSection />
       <CTAFour />
       <WhyThisMattersSection />
-      <RelatedCaseStudies />
       <FAQSection />
       <CTASection />
     </article>
@@ -1136,67 +1135,6 @@ function WhyThisMattersSection() {
   );
 }
 
-/* ============================================================
-   RELATED CASE STUDIES Internal linking for SEO
-   ============================================================ */
-function RelatedCaseStudies() {
-  const related = [
-    {
-      title: 'GoHighLevel for Agencies: Multi-Account Rebuild',
-      href: '/case-studies/agency-multi-account-rebuild',
-      tag: 'Agency',
-    },
-    {
-      title: 'AI Voice Agents for Home Services: Booking Automation',
-      href: '/case-studies/home-services-ai-voice',
-      tag: 'Home Services',
-    },
-    {
-      title: 'GoHighLevel Deliverability & A2P 10DLC Fix',
-      href: '/case-studies/deliverability-a2p-fix',
-      tag: 'Deliverability',
-    },
-  ];
-
-  return (
-    <section
-      id="related"
-      aria-labelledby="related-heading"
-      className="py-16 md:py-20 bg-[#F8F9FB]"
-    >
-      <div className="container mx-auto px-4">
-        <div className="max-w-5xl mx-auto">
-          <h2
-            id="related-heading"
-            className="text-2xl md:text-3xl font-bold text-[#1A2236] text-center mb-6 md:mb-10"
-          >
-            Related Case Studies
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
-            {related.map((item, i) => (
-              <Link
-                key={i}
-                href={item.href}
-                className="group bg-white p-5 rounded-xl border border-[#DDE1E9] hover:border-[#0E9BF0]/40 hover:shadow-lg transition-all"
-              >
-                <span className="inline-block bg-[#0E9BF0]/10 text-[#0E9BF0] text-[10px] font-semibold px-2 py-1 rounded-full mb-3">
-                  {item.tag}
-                </span>
-                <h3 className="text-base md:text-lg font-semibold text-[#1A2236] group-hover:text-[#0E9BF0] transition-colors mb-2">
-                  {item.title}
-                </h3>
-                <span className="inline-flex items-center gap-1 text-sm text-[#0E9BF0] font-medium">
-                  Read case study
-                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
-                </span>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-}
 
 /* ============================================================
    FAQ
