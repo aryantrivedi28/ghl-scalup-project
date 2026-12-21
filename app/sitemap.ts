@@ -751,12 +751,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/blog/how-to-get-first-gohighlevel-saas-clients`,
-      lastModified: new Date('2026-07-25'),
-      changeFrequency: 'monthly',
-      priority: 0.9,  // P0 blog - high priority
-    },
-    {
       url: `${baseUrl}/blog/mailchimp-to-gohighlevel-migration`,
       lastModified: new Date('2026-07-22'),
       changeFrequency: 'monthly',
@@ -1136,6 +1130,98 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date('2026-03-15'),
       changeFrequency: 'monthly',
       priority: 0.6,
+    },
+
+        // Issue #21 — 15 live blog posts missing from sitemap
+    {
+      url: `${baseUrl}/blog/buy-vs-custom-gohighlevel-snapshot`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/blog/facebook-lead-ads-not-showing-in-gohighlevel`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/blog/gohighlevel-account-audit`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/blog/gohighlevel-client-onboarding-va-vs-white-label`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/blog/gohighlevel-consultant-vs-developer-vs-va`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/blog/gohighlevel-migration-cost`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/blog/gohighlevel-plan-for-saas-mode`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/blog/gohighlevel-voice-ai-pricing`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/blog/gohighlevel-voice-ai-vs-vapi-vs-retell`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/blog/sell-gohighlevel-to-local-businesses`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/blog/take-over-unfinished-gohighlevel-setup`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/blog/test-gohighlevel-appointment-reminders`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/blog/test-gohighlevel-snapshot-before-client-launch`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/blog/verify-migrated-deals-gohighlevel-pipeline-stages`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/blog/white-label-gohighlevel-support-providers`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly',
+      priority: 0.7,
     },
   ];
 

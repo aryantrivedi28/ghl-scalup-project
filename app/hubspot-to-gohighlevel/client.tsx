@@ -24,8 +24,6 @@ import {
   Home,
 } from 'lucide-react';
 
-// Import existing FAQ schema hook
-import { generateFaqSchema } from '@/lib/faqSchema';
 
 // FAQ data for the page
 const faqs = [
@@ -90,7 +88,6 @@ function FAQAccordion() {
 }
 
 export default function HubspotMigrationClient() {
-  generateFaqSchema(faqs);
 
   const transferData = [
     { element: 'Contacts (all fields)', transfers: true, rebuild: 'Custom field mapping reviewed before import' },
@@ -116,20 +113,40 @@ export default function HubspotMigrationClient() {
     { title: 'Team Training, Cutover, and HubSpot Deactivation', description: 'Your team receives a live onboarding session covering everything they need to manage GHL day to day. When training is complete and your team is confident, traffic is switched to GHL and your HubSpot subscription is wound down. We tell you exactly when it is safe to cancel HubSpot typically within one week of going live.', tag: 'Week 4–5' },
   ];
 
+
+
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.a,
+      },
+    })),
+  };
+
   return (
     <>
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
       {/* Breadcrumb */}
-      <div className="bg-[#F4F7FA] border-b border-[#E8EDF4] py-3">
+      <nav aria-label="Breadcrumb" className="bg-[#F4F7FA] border-b border-[#E8EDF4] py-3">
         <div className="max-w-[1200px] mx-auto px-4 md:px-8">
-          <div className="flex items-center gap-2 text-[13px] text-[#8A9BB0] flex-wrap">
-            <Link href="/" className="text-[#0E9BF0] hover:text-[#1C2E4A] transition">Home</Link>
-            <span className="text-[#E8EDF4]">›</span>
-            <Link href="/services/migration" className="text-[#0E9BF0] hover:text-[#1C2E4A] transition">GHL Migration Services</Link>
-            <span className="text-[#E8EDF4]">›</span>
-            <span>HubSpot to GoHighLevel</span>
-          </div>
+          <ol className="flex items-center gap-2 text-[13px] text-[#8A9BB0] flex-wrap">
+            <li><Link href="/" className="text-[#0E9BF0] hover:text-[#1C2E4A] transition">Home</Link></li>
+            <li aria-hidden="true">›</li>
+            <li><Link href="/services/migration" className="text-[#0E9BF0] hover:text-[#1C2E4A] transition">GHL Migration Services</Link></li>
+            <li aria-hidden="true">›</li>
+            <li className="text-[#1C2E4A] font-medium">HubSpot to GoHighLevel</li>
+          </ol>
         </div>
-      </div>
+      </nav>
 
       {/* Hero Section */}
       <section className="bg-gradient-to-b from-[#1C2E4A] to-[#111E30] text-white py-16 md:py-20 relative overflow-hidden">
@@ -381,7 +398,7 @@ export default function HubspotMigrationClient() {
             <Link href="/activecampaign-to-gohighlevel" className="bg-white border border-[#E8EDF4] rounded-lg px-4 py-2 text-[13px] font-semibold text-[#1C2E4A] flex items-center gap-1.5 hover:border-[#0E9BF0] hover:text-[#0E9BF0] transition-all">ActiveCampaign to GoHighLevel →</Link>
             <Link href="/kajabi-to-gohighlevel" className="bg-white border border-[#E8EDF4] rounded-lg px-4 py-2 text-[13px] font-semibold text-[#1C2E4A] flex items-center gap-1.5 hover:border-[#0E9BF0] hover:text-[#0E9BF0] transition-all">Kajabi to GoHighLevel →</Link>
             <Link href="/blog/zoho-to-gohighlevel-migration" className="bg-white border border-[#E8EDF4] rounded-lg px-4 py-2 text-[13px] font-semibold text-[#1C2E4A] flex items-center gap-1.5 hover:border-[#0E9BF0] hover:text-[#0E9BF0] transition-all">Zoho to GoHighLevel →</Link>
-            <Link href="/blog/salesforce-to-gohighlevel" className="bg-white border border-[#E8EDF4] rounded-lg px-4 py-2 text-[13px] font-semibold text-[#1C2E4A] flex items-center gap-1.5 hover:border-[#0E9BF0] hover:text-[#0E9BF0] transition-all">Salesforce to GoHighLevel →</Link>
+            <Link href="/blog/salesforce-to-gohighlevel-migration" className="bg-white border border-[#E8EDF4] rounded-lg px-4 py-2 text-[13px] font-semibold text-[#1C2E4A] flex items-center gap-1.5 hover:border-[#0E9BF0] hover:text-[#0E9BF0] transition-all">Salesforce to GoHighLevel →</Link>
             <Link href="/mailchimp-to-gohighlevel" className="bg-white border border-[#E8EDF4] rounded-lg px-4 py-2 text-[13px] font-semibold text-[#1C2E4A] flex items-center gap-1.5 hover:border-[#0E9BF0] hover:text-[#0E9BF0] transition-all">Mailchimp to GoHighLevel →</Link>
           </div>
           <p className="text-center mt-5 text-[14px] text-[#8A9BB0]">See all supported platforms on our <Link href="/services/migration" className="text-[#0E9BF0] font-semibold hover:underline">GHL Migration Services hub page</Link>.</p>

@@ -47,8 +47,29 @@ export default function ClientPage() {
     },
   ];
 
+    const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.a,
+      },
+    })),
+  };
+
   return (
     <>
+
+     {/* FAQ Schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+
+
       {/* Breadcrumb */}
       <nav className="bg-[#F4F7FA] border-b border-[#E8EDF4] py-3" aria-label="Breadcrumb">
         <div className="max-w-[1140px] mx-auto px-7 md:px-8">
@@ -80,8 +101,8 @@ export default function ClientPage() {
                 We migrate your Mailchimp contacts, audiences, tags, and automations into GoHighLevel with full unsubscribe compliance processed before any email is sent. We de-duplicate contacts across multiple Mailchimp Audiences, rebuild every Customer Journey in GHL workflows, and manage a structured domain warm-up to protect deliverability. No compliance risk. No data loss. Fixed price.
               </p>
               <div className="flex gap-3.5 flex-wrap mb-8">
-                <Link href="/contact" className="bg-[#F8D000] text-[#0B1421] px-8 py-[14px] rounded-xl text-[15px] font-semibold inline-flex items-center gap-2 hover:bg-[#FFE44D] hover:-translate-y-[2px] hover:shadow-[0_8px_24px_rgba(248,208,0,0.3)] transition-all">
-                  Book a Free Migration Assessment → <span className="text-lg">→</span>
+                <Link href="/book-a-call" className="bg-[#F8D000] text-[#0B1421] px-8 py-[14px] rounded-xl text-[15px] font-semibold inline-flex items-center gap-2 hover:bg-[#FFE44D] hover:-translate-y-[2px] hover:shadow-[0_8px_24px_rgba(248,208,0,0.3)] transition-all">
+                  Book a Free Migration Assessment <span className="text-lg">→</span>
                 </Link>
                 <Link href="#compliance" className="bg-transparent text-white px-8 py-[14px] rounded-xl text-[15px] font-medium border border-white/30 hover:border-white/50 hover:bg-white/5 transition-all">
                   See How We Handle Unsubscribes
