@@ -33,7 +33,6 @@ import {
   BarChart3,
   XCircle
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
 
 export default function WhatIsGoHighLevelClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -120,7 +119,6 @@ export default function WhatIsGoHighLevelClient() {
     },
   ];
 
-  useFaqSchema(faqs);
 
   const tocItems = [
     { id: 'what-is-gohighlevel', title: '1. What GoHighLevel Actually Is' },
