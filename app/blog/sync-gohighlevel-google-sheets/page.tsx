@@ -219,7 +219,22 @@ export default function SyncGHLGoogleSheetsPage() {
         }}
       />
 
-      <SyncGHLGoogleSheetsClient />
+      <SyncGHLGoogleSheetsClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "Sync GoHighLevel Data with Google Sheets: Setup Guide", "item": "https://www.ghlscaleup.com/blog/sync-gohighlevel-google-sheets" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

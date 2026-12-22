@@ -222,7 +222,22 @@ export default function WhereToHireGHLExpertsPage() {
         }}
       />
 
-      <WhereToHireGHLExpertsClient />
+      <WhereToHireGHLExpertsClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "Where to Hire GoHighLevel Experts (+ How to Vet Them)", "item": "https://www.ghlscaleup.com/blog/where-to-hire-gohighlevel-experts" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

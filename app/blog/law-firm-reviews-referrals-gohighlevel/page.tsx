@@ -215,7 +215,22 @@ export default function LawFirmReviewsReferralsPage() {
         }}
       />
 
-      <LawFirmReviewsReferralsClient />
+      <LawFirmReviewsReferralsClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "Law Firm Reviews & Referrals With GoHighLevel: Setup Guide", "item": "https://www.ghlscaleup.com/blog/law-firm-reviews-referrals-gohighlevel" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

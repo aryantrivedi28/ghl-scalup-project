@@ -143,7 +143,22 @@ export default function IsGoHighLevelSAASLegitPage() {
           })
         }}
       />
-      <IsGoHighLevelSAASLegitClient />
+      <IsGoHighLevelSAASLegitClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "Is a GoHighLevel SaaS Business Legit? An Honest 2026 Answer | GHL Scale Up", "item": "https://www.ghlscaleup.com/blog/is-gohighlevel-saas-business-legit" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

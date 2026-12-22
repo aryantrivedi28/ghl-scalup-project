@@ -196,7 +196,22 @@ export default function GoHighLevelEmailMarketingPage() {
         }}
       />
 
-      <GoHighLevelEmailMarketingClient />
+      <GoHighLevelEmailMarketingClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "GoHighLevel Email Marketing: Features, Limits & Fit", "item": "https://www.ghlscaleup.com/blog/gohighlevel-email-marketing" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

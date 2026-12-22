@@ -65,7 +65,22 @@ export default function GetFirst10GHLSAASClientsPage() {
           })
         }}
       />
-      <GetFirst10GHLSAASClientsClient />
+      <GetFirst10GHLSAASClientsClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "How to Get Your First 10 GoHighLevel SaaS Clients (2026) | GHL Scale Up", "item": "https://www.ghlscaleup.com/blog/get-first-10-gohighlevel-saas-clients" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

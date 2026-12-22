@@ -135,7 +135,22 @@ export default function SellGHLToLocalBusinessesPage() {
           })
         }}
       />
-      <SellGHLToLocalBusinessesClient />
+      <SellGHLToLocalBusinessesClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "How to Sell GoHighLevel to Local Businesses (Without Sounding Like You\", "item": "https://www.ghlscaleup.com/blog/sell-gohighlevel-to-local-businesses" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

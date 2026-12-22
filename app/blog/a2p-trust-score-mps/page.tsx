@@ -222,7 +222,22 @@ export default function A2PTrustScoreMPSPage() {
         }}
       />
 
-      <A2PTrustScoreMPSClient />
+      <A2PTrustScoreMPSClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "A2P Trust Score and MPS Explained for GoHighLevel Users", "item": "https://www.ghlscaleup.com/blog/a2p-trust-score-mps" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

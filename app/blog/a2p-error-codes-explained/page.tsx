@@ -156,7 +156,22 @@ export default function A2PErrorCodesExplainedPage() {
           })
         }}
       />
-      <A2PErrorCodesExplainedClient />
+      <A2PErrorCodesExplainedClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "A2P Error Codes in GoHighLevel: Meaning and Fixes", "item": "https://www.ghlscaleup.com/blog/a2p-error-codes-explained" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

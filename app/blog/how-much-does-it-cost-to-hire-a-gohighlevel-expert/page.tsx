@@ -213,7 +213,22 @@ export default function CostToHireExpertPage() {
         }}
       />
 
-      <CostToHireExpertClient />
+      <CostToHireExpertClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "GoHighLevel Expert Cost in 2027: Pricing, Scope and Quotes", "item": "https://www.ghlscaleup.com/blog/how-much-does-it-cost-to-hire-a-gohighlevel-expert" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

@@ -127,7 +127,22 @@ export default function A2P10DLCFeesExplainedPage() {
           })
         }}
       />
-      <A2P10DLCFeesExplainedClient />
+      <A2P10DLCFeesExplainedClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "A2P 10DLC Fees in GoHighLevel: 2026 Cost Breakdown", "item": "https://www.ghlscaleup.com/blog/a2p-10dlc-fees-explained" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

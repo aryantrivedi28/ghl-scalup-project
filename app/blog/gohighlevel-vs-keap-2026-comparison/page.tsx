@@ -181,7 +181,22 @@ export default function GoHighLevelVsKeapPage() {
           })
         }}
       />
-      <GoHighLevelVsKeapClient />
+      <GoHighLevelVsKeapClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "GoHighLevel vs Keap: Which CRM Should You Choose?", "item": "https://www.ghlscaleup.com/blog/gohighlevel-vs-keap-2026-comparison" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

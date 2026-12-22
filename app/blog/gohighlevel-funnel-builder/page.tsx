@@ -65,7 +65,22 @@ export default function GoHighLevelFunnelBuilderPage() {
           })
         }}
       />
-      <GoHighLevelFunnelBuilderClient />
+      <GoHighLevelFunnelBuilderClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "GoHighLevel Funnel Builder: Complete Feature Guide (2026) | GHL Scale Up", "item": "https://www.ghlscaleup.com/blog/gohighlevel-funnel-builder" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

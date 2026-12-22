@@ -255,7 +255,22 @@ export default function EmailCampaignPerformancePage() {
         }}
       />
 
-      <EmailCampaignPerformanceClient />
+      <EmailCampaignPerformanceClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "GoHighLevel Email Campaign Performance: Track and Improve", "item": "https://www.ghlscaleup.com/blog/gohighlevel-email-campaign-performance" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

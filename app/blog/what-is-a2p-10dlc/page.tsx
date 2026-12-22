@@ -83,7 +83,22 @@ export default function WhatIsA2P10DLCPage() {
           })
         }}
       />
-      <WhatIsA2P10DLCCLient />
+      <WhatIsA2P10DLCCLient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "What Is A2P 10DLC? Complete Guide for GoHighLevel Users (2026) | GHL Scale Up", "item": "https://www.ghlscaleup.com/blog/what-is-a2p-10dlc" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

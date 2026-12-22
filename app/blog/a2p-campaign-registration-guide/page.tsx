@@ -141,7 +141,22 @@ export default function A2PCampaignRegistrationGuidePage() {
           })
         }}
       />
-      <A2PCampaignRegistrationGuideClient />
+      <A2PCampaignRegistrationGuideClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "A2P Campaign Registration in GoHighLevel: Step by Step", "item": "https://www.ghlscaleup.com/blog/a2p-campaign-registration-guide" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

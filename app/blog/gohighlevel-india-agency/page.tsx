@@ -65,7 +65,22 @@ export default function GoHighLevelIndiaAgencyPage() {
           })
         }}
       />
-      <GoHighLevelIndiaAgencyClient />
+      <GoHighLevelIndiaAgencyClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "How Indian Agencies Are Building Recurring Revenue on GoHighLevel (2026) | GHL Scale Up", "item": "https://www.ghlscaleup.com/blog/gohighlevel-india-agency" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

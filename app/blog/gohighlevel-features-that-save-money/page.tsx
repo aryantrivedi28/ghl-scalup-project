@@ -214,7 +214,22 @@ export default function FeaturesSaveMoneyPage() {
         }}
       />
 
-      <FeaturesSaveMoneyClient />
+      <FeaturesSaveMoneyClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "GoHighLevel Features That Save Money: Top 7 (2026)", "item": "https://www.ghlscaleup.com/blog/gohighlevel-features-that-save-money" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

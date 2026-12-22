@@ -89,7 +89,22 @@ export default function HowToTransferGHLSubAccountPage() {
           })
         }}
       />
-      <HowToTransferGHLSubAccountClient />
+      <HowToTransferGHLSubAccountClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "How to Transfer a GoHighLevel Sub-Account to Another Agency (2026) | GHL Scale Up", "item": "https://www.ghlscaleup.com/blog/how-to-transfer-ghl-sub-account" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

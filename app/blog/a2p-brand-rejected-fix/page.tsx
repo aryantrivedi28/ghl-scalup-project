@@ -157,7 +157,22 @@ export default function A2PBrandRejectedFixPage() {
           })
         }}
       />
-      <A2PBrandRejectedFixClient />
+      <A2PBrandRejectedFixClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "A2P Brand Rejected in GoHighLevel: Causes and How to Fix", "item": "https://www.ghlscaleup.com/blog/a2p-brand-rejected-fix" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

@@ -208,7 +208,22 @@ export default function A2P10DLCCanadianNumbersPage() {
         }}
       />
 
-      <A2P10DLCCanadianNumbersClient />
+      <A2P10DLCCanadianNumbersClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "A2P 10DLC for Canadian Numbers in GoHighLevel: 2026 Rules", "item": "https://www.ghlscaleup.com/blog/a2p-10dlc-canadian-numbers" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

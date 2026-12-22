@@ -65,7 +65,22 @@ export default function WhatHappensGHLSubAccountAgencyClosesPage() {
           })
         }}
       />
-      <WhatHappensGHLSubAccountAgencyClosesClient />
+      <WhatHappensGHLSubAccountAgencyClosesClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "What Happens to Your GHL Sub-Account If Agency Closes?", "item": "https://www.ghlscaleup.com/blog/what-happens-ghl-sub-account-agency-closes" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

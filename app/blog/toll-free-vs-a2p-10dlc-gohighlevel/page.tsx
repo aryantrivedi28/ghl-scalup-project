@@ -223,7 +223,22 @@ export default function TollFreeVsA2P10DLCPage() {
         }}
       />
 
-      <TollFreeVsA2P10DLCClient />
+      <TollFreeVsA2P10DLCClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "Toll-Free vs A2P 10DLC in GoHighLevel: How to Choose", "item": "https://www.ghlscaleup.com/blog/toll-free-vs-a2p-10dlc-gohighlevel" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

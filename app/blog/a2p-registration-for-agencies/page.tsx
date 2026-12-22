@@ -161,7 +161,22 @@ export default function A2PRegistrationForAgenciesPage() {
           })
         }}
       />
-      <A2PRegistrationForAgenciesClient />
+      <A2PRegistrationForAgenciesClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "A2P Registration for GoHighLevel Agencies: Multi Client Guide", "item": "https://www.ghlscaleup.com/blog/a2p-registration-for-agencies" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

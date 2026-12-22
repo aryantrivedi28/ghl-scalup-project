@@ -224,7 +224,22 @@ export default function LawFirmLeadFollowUpPage() {
         }}
       />
 
-      <LawFirmLeadFollowUpClient />
+      <LawFirmLeadFollowUpClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "Law Firm Lead Follow-Up With GoHighLevel: Step-by-Step", "item": "https://www.ghlscaleup.com/blog/law-firm-lead-follow-up-gohighlevel" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

@@ -135,7 +135,22 @@ export default function GHLMigrationMistakesPage() {
           })
         }}
       />
-      <GHLMigrationMistakesClient />
+      <GHLMigrationMistakesClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "GoHighLevel Migration Mistakes: 8 Risks to Avoid", "item": "https://www.ghlscaleup.com/blog/ghl-migration-mistakes" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }

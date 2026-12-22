@@ -64,7 +64,22 @@ export default function GoHighLevelVsHubSpotPage() {
           })
         }}
       />
-      <GoHighLevelVsHubSpotClient />
+      <GoHighLevelVsHubSpotClient />      {/* Breadcrumb schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghlscaleup.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.ghlscaleup.com/blog" },
+              { "@type": "ListItem", "position": 3, "name": "GoHighLevel vs HubSpot: Which Platform Is Right for You?", "item": "https://www.ghlscaleup.com/blog/gohighlevel-vs-hubspot" }
+            ]
+          }).replace(/</g, '\\u003c')
+        }}
+      />
+
     </>
   );
 }
