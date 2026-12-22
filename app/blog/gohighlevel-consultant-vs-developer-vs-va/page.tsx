@@ -1,5 +1,4 @@
 import { Metadata } from 'next';
-import Script from 'next/script';
 import GHLRolesComparisonClient from './client';
 
 const SLUG = 'gohighlevel-consultant-vs-developer-vs-va';
@@ -84,8 +83,7 @@ const FAQS = [
 export default function GHLRolesComparisonPage() {
   return (
     <>
-      <Script
-        id="blogposting-schema"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
@@ -129,7 +127,7 @@ export default function GHLRolesComparisonPage() {
         }}
       />
 
-      <Script
+      <script
         id="breadcrumb-schema"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -145,7 +143,7 @@ export default function GHLRolesComparisonPage() {
         }}
       />
 
-      <Script
+      <script
         id="faq-schema"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
