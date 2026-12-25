@@ -52,7 +52,7 @@ const Footer = () => {
               <li className="mb-2.5"><Link href="/services/workflow-automation" className="text-white/45 text-[0.82rem] font-light hover:text-[#0E9BF0] transition-colors">AI Workflow Automation</Link></li>
               <li className="mb-2.5"><Link href="/services/funnel-development" className="text-white/45 text-[0.82rem] font-light hover:text-[#0E9BF0] transition-colors">Funnel Development</Link></li>
               <li className="mb-2.5"><Link href="/services/campaign-automation" className="text-white/45 text-[0.82rem] font-light hover:text-[#0E9BF0] transition-colors">Campaign Automation</Link></li>
-              <li className="mb-2.5"><Link href="/services/saas-setup" className="text-white/45 text-[0.82rem] font-light hover:text-[#0E9BF0] transition-colors">White-Label SaaS</Link></li>
+              <li className="mb-2.5"><Link href="/services/gohighlevel-saas-mode" className="text-white/45 text-[0.82rem] font-light hover:text-[#0E9BF0] transition-colors">White-Label SaaS</Link></li>
               <li className="mb-2.5"><Link href="/services/migration" className="text-white/45 text-[0.82rem] font-light hover:text-[#0E9BF0] transition-colors">GHL Migration</Link></li>
               <li className="mb-2.5"><Link href="/services/reporting" className="text-white/45 text-[0.82rem] font-light hover:text-[#0E9BF0] transition-colors">Reporting Dashboards</Link></li>
             </ul>

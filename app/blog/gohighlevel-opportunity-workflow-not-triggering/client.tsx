@@ -10,134 +10,10 @@ import {
   Twitter,
   BookOpen,
   Zap,
-  AlertTriangle,
-  Clock,
   Rocket,
-  CheckCircle2,
   Image as ImageIcon,
-  Target,
-  GitCompare,
-  BarChart3,
-  Layers,
-  Workflow,
-  Mailbox,
-  ListChecks,
-  ClipboardCheck,
-  Settings,
-  Users,
-  Calendar,
-  MessageCircle,
-  Phone,
-  Layout,
-  GitBranch,
-  Sparkles,
-  Award,
-  TrendingUp,
-  Star,
-  Server,
-  Globe,
-  CreditCard,
-  Smartphone,
-  Briefcase,
-  Compass,
-  Database,
-  DollarSign,
-  Users2,
-  Search,
-  XCircle,
-  HelpCircle,
-  FileQuestion,
-  AlertCircle,
-  Filter,
-  Eye,
-  RefreshCw,
-  PlayCircle,
-  PauseCircle,
-  ExternalLink,
-  FileText,
-  ListOrdered,
-  GitMerge,
-  Split,
-  Clock as ClockIcon,
-  CalendarClock,
-  SkipForward,
-  CheckSquare,
-  XSquare,
-  AlertOctagon,
-  Timer,
-  ArrowRightCircle,
-  Navigation,
-  Route,
-  MapPin,
-  Flag,
-  CircleDot,
-  StopCircle,
-  RotateCcw,
-  Repeat,
-  UserPlus,
-  UserCheck,
-  Ban,
-  ShieldQuestion,
-  GitPullRequest,
-  GitFork,
-  Ban as BanIcon,
-  CircleSlash,
-  AlertCircle as AlertCircleIcon,
-  Webhook,
-  Mail,
-  MessageSquare,
-  Phone as PhoneIcon,
-  Calendar as CalendarIcon,
-  Users as UsersIcon,
-  Target as TargetIcon,
-  BarChart3 as BarChart3Icon,
-  CalendarClock as CalendarClockIcon,
-  UserX,
-  UserCheck as UserCheckIcon,
-  Clock4,
-  Clock8,
-  Clock12,
-  CalendarCheck,
-  CalendarX,
-  CalendarOff,
-  CalendarRange,
-  CalendarSearch,
-  RefreshCw as RefreshCwIcon,
-  Replace,
-  Shuffle,
-  Timer as TimerIcon,
-  Hourglass,
-  Ban as BanIcon2,
-  UserMinus,
-  UserPlus as UserPlusIcon,
-  CircleDollarSign,
-  Trophy,
-  Award as AwardIcon,
-  BadgeCheck,
-  CircleHelp,
-  CircleAlert,
-  Clock as ClockIcon2,
-  TrendingDown,
-  TrendingUp as TrendingUpIcon,
-  MoveRight,
-  MoveLeft,
-  ArrowUpRight,
-  ArrowDownRight,
-  GitBranch as GitBranchIcon,
-  GitMerge as GitMergeIcon,
-  Network,
-  Boxes,
-  Box,
-  Package,
-  PackageCheck,
-  PackageX,
-  PackageOpen,
-  Archive,
-  ArchiveRestore,
-  History,
-  FileClock,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -146,9 +22,6 @@ export default function GoHighLevelOpportunityWorkflowNotTriggeringClient() {
   const [activeId, setActiveId] = useState<string>('');
   const [openBooking, setOpenBooking] = useState(false);
 
-  const handleOpenBooking = () => {
-    setOpenBooking(true);
-  };
 
   useEffect(() => {
     const handleScroll = () => {
@@ -233,7 +106,7 @@ export default function GoHighLevelOpportunityWorkflowNotTriggeringClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'quick-answer', title: 'Quick Answer' },
@@ -273,7 +146,7 @@ export default function GoHighLevelOpportunityWorkflowNotTriggeringClient() {
     { businessEvent: 'You need to react to a status outcome specifically (Won, Lost)', recommendedTrigger: 'Opportunity Changed', reason: 'Uses the appropriate Has Changed To operator for the status outcome' },
     { businessEvent: 'Deals are going quiet and need a nudge', recommendedTrigger: 'Stale Opportunities', reason: 'Watching for the absence of activity rather than a specific change' },
   ];
-  
+
   const ProjectHelpCard = () => (
     <div className="bg-[#0B1628] rounded-xl p-5 shadow-lg hover:shadow-xl transition-all duration-300 border border-[#2A3F5F]">
       <div className="text-xl font-bold text-white mb-2 flex justify-center">Project Help</div>
@@ -300,7 +173,7 @@ export default function GoHighLevelOpportunityWorkflowNotTriggeringClient() {
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
           <Link href="/blog" className="hover:text-[#0E9BF0] transition-colors">Blog</Link>
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
-          <span className="text-[#1A2236] font-medium">GoHighLevel Opportunity Workflow Not Triggering? Pipeline, Stage & Opportunity Fixes</span>
+          <span className="text-[#1A2236] font-medium">GoHighLevel Opportunity Workflow Not Triggering? Fixes</span>
         </div>
       </nav>
 
@@ -319,7 +192,7 @@ export default function GoHighLevelOpportunityWorkflowNotTriggeringClient() {
 
           <h1 className="text-[clamp(28px,6vw,46px)] font-extrabold leading-[1.2] md:leading-[1.15] text-white mb-4 md:mb-5 tracking-[-0.02em]">
             GoHighLevel Opportunity Workflow Not Triggering?<br />
-            <span className="text-[#F8D000]">Pipeline, Stage & Opportunity Fixes</span>
+            <span className="text-[#F8D000]">Fixes</span>
           </h1>
 
           <div className="flex items-center gap-3 mb-6">
@@ -731,6 +604,9 @@ export default function GoHighLevelOpportunityWorkflowNotTriggeringClient() {
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
               An opportunity event and a workflow enrollment are related but separate outcomes, connected by which of the four opportunity triggers the workflow actually uses, whether its pipeline, stage, and status filters match, and which contact the opportunity is genuinely associated with. Confirm the event happened, confirm the workflow is listening for that exact trigger and configuration, and check Enrollment History as the evidence for whether it actually worked. Once enrollment is confirmed, the opportunity trigger has done everything it's responsible for anything left to diagnose belongs to execution, not the trigger.
             </p>
+            <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
+              If you want the workflow architecture, trigger configuration, and pipeline logic built or audited properly rather than debugged by trial and error, our <Link href="/services/workflow-automation" className="text-[#0E9BF0] hover:underline">GoHighLevel workflow automation service</Link> covers the full build.
+            </p>
 
             {/* Section: FAQ */}
             <h2 id="faq" className="text-2xl md:text-3xl font-bold text-[#1C2E4A] mt-10 mb-6">
@@ -765,6 +641,7 @@ export default function GoHighLevelOpportunityWorkflowNotTriggeringClient() {
                 <Link href="/blog/gohighlevel-workflow-triggered-not-working" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Workflow Triggered but Not Working →</Link>
                 <Link href="/blog/gohighlevel-form-submitted-workflow-not-triggering" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Form Submitted Workflow Not Triggering →</Link>
                 <Link href="/blog/gohighlevel-appointment-workflow-not-triggering" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Appointment Workflow Not Triggering →</Link>
+                <Link href="/services/workflow-automation" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Workflow Automation Service →</Link>
               </div>
             </div>
 

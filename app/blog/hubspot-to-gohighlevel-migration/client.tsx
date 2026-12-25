@@ -17,7 +17,7 @@ import {
   Info,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
 import Image from 'next/image';
@@ -94,7 +94,7 @@ export default function HubSpotToGHLMigrationClient() {
     },
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'the-25-day-deadline', title: 'The 25-Day Deadline You Need to Know Before You Start' },
@@ -531,7 +531,7 @@ export default function HubSpotToGHLMigrationClient() {
             </h2>
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
               These figures run higher than a general GoHighLevel migration's baseline because of HubSpot's relational data structure rebuilding associations and deal history adds real time that a simpler platform migration wouldn't require. For how these compare across other source platforms, see the{' '}
-              <Link href="/blog/ghl-migration-timeline" className="text-[#0E9BF0] hover:underline">general GHL migration timeline guide</Link>.
+              <Link href="/blog/ghl-migration-timeline" className="text-[#0E9BF0] hover:underline">general GHL migration timeline guide</Link>. If you'd rather have the whole migration handled for you, see our <Link href="/hubspot-to-gohighlevel" className="text-[#0E9BF0] hover:underline">HubSpot to GoHighLevel migration service</Link>.
             </p>
 
             <div className="overflow-x-auto my-6">
@@ -623,7 +623,7 @@ export default function HubSpotToGHLMigrationClient() {
                 <Link href="/blog/gohighlevel-vs-hubspot" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel vs HubSpot: Honest 2026 Comparison →</Link>
                 <Link href="/blog/how-to-set-up-gohighlevel-workflow-automation" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Workflow Automation for Beginners →</Link>
                 <Link href="/blog/gohighlevel-pricing" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Pricing: All Plans Explained →</Link>
-                <Link href="/services/migration" className="text-sm text-[#0E9BF0] hover:underline">HubSpot to GoHighLevel Migration Service →</Link>
+                <Link href="/hubspot-to-gohighlevel" className="text-sm text-[#0E9BF0] hover:underline">HubSpot to GoHighLevel Migration Service →</Link>
                 <Link href="/services/crm-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel CRM Setup Service →</Link>
                 <Link href="/blog/ghl-migration-mistakes" className="text-sm text-[#0E9BF0] hover:underline">8 Common GHL Migration Mistakes →</Link>
                 <Link href="/blog/ghl-migration-timeline" className="text-sm text-[#0E9BF0] hover:underline">General GHL Migration Timeline Guide →</Link>

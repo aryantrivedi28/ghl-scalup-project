@@ -30,7 +30,7 @@ import {
   BarChart3,
   FileCheck
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function WorkflowAutomationClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -116,7 +116,7 @@ export default function WorkflowAutomationClient() {
     },
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-is-workflow', title: '1. What Is a GoHighLevel Workflow?' },

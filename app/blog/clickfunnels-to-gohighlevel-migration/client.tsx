@@ -14,16 +14,10 @@ import {
   AlertTriangle,
   Clock,
   Rocket,
-  Target,
-  Search,
-  FileCheck,
-  MessageCircle,
-  Phone,
-  Shield,
   CheckCircle2,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
 import Image from 'next/image';
@@ -99,7 +93,7 @@ export default function ClickFunnelsToGHLMigrationClient() {
     },
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-url-import-tool-does', title: 'What the URL Import Tool Actually Does (and Doesn\'t Do)' },
@@ -145,7 +139,7 @@ export default function ClickFunnelsToGHLMigrationClient() {
       <p className="text-[15px] text-white/60 leading-relaxed mb-4">Get quick guidance for your migration.</p>
       <Link
         // onClick={handleOpenBooking}
-        href="/book-a-call" 
+        href="/book-a-call"
         className="flex items-center justify-center gap-2 w-full bg-[#F8D000] text-[#0B1421] font-bold py-2.5 rounded-lg text-sm hover:bg-[#FFE44D] hover:shadow-lg transition-all duration-200">
         Book a 30 min Free Call
         <ArrowRight className="w-3 h-3" />
@@ -165,7 +159,7 @@ export default function ClickFunnelsToGHLMigrationClient() {
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
           <Link href="/blog" className="hover:text-[#0E9BF0] transition-colors">Blog</Link>
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
-          <span className="text-[#1A2236] font-medium">ClickFunnels to GoHighLevel Migration 2026</span>
+          <span className="text-[#1A2236] font-medium">ClickFunnels to GoHighLevel Migration: What Breaks</span>
         </div>
       </nav>
 
@@ -185,8 +179,8 @@ export default function ClickFunnelsToGHLMigrationClient() {
 
           {/* H1 Headline */}
           <h1 className="text-[clamp(28px,6vw,46px)] font-extrabold leading-[1.2] md:leading-[1.15] text-white mb-4 md:mb-5 tracking-[-0.02em]">
-            How to Migrate from ClickFunnels to GoHighLevel:<br />
-            <span className="text-[#F8D000]">What Breaks & How to Fix It</span>
+            ClickFunnels to GoHighLevel Migration:<br />
+            <span className="text-[#F8D000]">What Breaks</span>
           </h1>
 
           {/* Author Byline */}
@@ -582,6 +576,10 @@ export default function ClickFunnelsToGHLMigrationClient() {
               <Link href="/blog/gohighlevel-vs-clickfunnels" className="text-[#0E9BF0] hover:underline">GoHighLevel vs ClickFunnels comparison</Link>.
             </p>
 
+            <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
+              If you'd rather have the migration handled end to end funnel mapping, automation rebuild, payment reconnection, domain cutover, and 301 redirects our <Link href="/clickfunnels-to-gohighlevel" className="text-[#0E9BF0] hover:underline">ClickFunnels to GoHighLevel migration service</Link> covers the full migration.
+            </p>
+
             {/* Section: FAQ */}
             <h2 id="faq" className="text-2xl md:text-3xl font-bold text-[#1C2E4A] mt-10 mb-6">
               Frequently Asked Questions
@@ -614,6 +612,7 @@ export default function ClickFunnelsToGHLMigrationClient() {
                 <Link href="/blog/gohighlevel-migration-checklist" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Migration Checklist →</Link>
                 <Link href="/blog/ghl-migration-timeline" className="text-sm text-[#0E9BF0] hover:underline">GHL Migration Timeline Guide →</Link>
                 <Link href="/blog/ghl-migration-mistakes" className="text-sm text-[#0E9BF0] hover:underline">8 Common GHL Migration Mistakes →</Link>
+                <Link href="/clickfunnels-to-gohighlevel" className="text-sm text-[#0E9BF0] hover:underline">ClickFunnels to GoHighLevel Migration Service →</Link>
               </div>
             </div>
 

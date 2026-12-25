@@ -19,7 +19,7 @@ import {
   Users,
   FileText,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function CostToHireExpertClient() {
@@ -118,7 +118,7 @@ export default function CostToHireExpertClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'short-answer', title: 'Short answer: what decides the cost of hiring a GoHighLevel expert?' },

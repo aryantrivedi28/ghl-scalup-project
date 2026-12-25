@@ -32,7 +32,7 @@ import {
   FileCheck,
   Network,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function ConnectSendingDomainClient() {
@@ -128,7 +128,7 @@ export default function ConnectSendingDomainClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'introduction', title: 'Introduction and the Short Answer' },

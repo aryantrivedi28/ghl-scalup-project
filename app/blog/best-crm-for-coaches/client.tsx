@@ -78,7 +78,7 @@ import {
   Star,
   AlertTriangle
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function BestCRMForCoachesClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -225,7 +225,7 @@ export default function BestCRMForCoachesClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'quick-answer', title: 'Quick Answer: What Is the Best CRM for Coaches?' },
@@ -410,7 +410,7 @@ export default function BestCRMForCoachesClient() {
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
           <Link href="/blog" className="hover:text-[#0E9BF0] transition-colors">Blog</Link>
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
-          <span className="text-[#1A2236] font-medium">Best CRM for Coaches</span>
+          <span className="text-[#1A2236] font-medium">Best CRM for a Coaching Business: Buyer's Guide (2026)</span>
         </div>
       </nav>
 
@@ -430,8 +430,8 @@ export default function BestCRMForCoachesClient() {
 
           {/* H1 */}
           <h1 className="text-[clamp(28px,6vw,46px)] font-extrabold leading-[1.2] md:leading-[1.15] text-white mb-4 md:mb-5 tracking-[-0.02em]">
-            The Complete Guide to Choosing a CRM:<br />
-            <span className="text-[#F8D000]">For Coaching Businesses (2026)</span>
+            Best CRM for a Coaching Business:<br />
+            <span className="text-[#F8D000]">Buyer's Guide (2026)</span>
           </h1>
 
           {/* Author */}
@@ -475,7 +475,7 @@ export default function BestCRMForCoachesClient() {
       {/* MAIN LAYOUT - Sidebar on LEFT, Content on RIGHT */}
       <div className="max-w-[1280px] mx-auto px-4 md:px-6 py-10 md:py-16">
         <div className="grid lg:grid-cols-[280px_1fr] gap-8 md:gap-12 items-start">
-          
+
           {/* ==================== LEFT COLUMN: SIDEBAR ==================== */}
           <aside className="hidden lg:block lg:sticky lg:top-20 h-fit transition-all duration-300 ease-out order-1">
             {/* Project Help Card - At top of sidebar */}
@@ -1259,6 +1259,14 @@ export default function BestCRMForCoachesClient() {
               GHL Scale Up's positioning is relevant here because it focuses on GoHighLevel implementation, CRM setup, workflow automation, funnels, communication automation, AI systems and migration. Specialist implementation translates the coaching business model into a system the team can operate and improve.
             </p>
 
+            <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
+              For the CRM architecture that supports this system, our <Link href="/services/crm-setup" className="text-[#0E9BF0] hover:underline">GoHighLevel CRM setup</Link> service covers pipeline design, custom fields, workflows, forms, and reporting built around your actual coaching sales process.
+            </p>
+
+            <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
+              For a deeper look at GoHighLevel specifically for coaches, read <Link href="/blog/gohighlevel-for-coaches" className="text-[#0E9BF0] hover:underline">GoHighLevel for Coaches</Link>. For pricing detail, see <Link href="/blog/gohighlevel-pricing" className="text-[#0E9BF0] hover:underline">GoHighLevel pricing</Link>. For direct tool comparisons, see <Link href="/blog/gohighlevel-vs-hubspot" className="text-[#0E9BF0] hover:underline">GoHighLevel vs HubSpot</Link> and <Link href="/blog/gohighlevel-vs-clickfunnels" className="text-[#0E9BF0] hover:underline">GoHighLevel vs ClickFunnels</Link>. And for the platform overview, see <Link href="/blog/what-is-gohighlevel" className="text-[#0E9BF0] hover:underline">what GoHighLevel is</Link>.
+            </p>
+
             {/* CTA 4 - Before Verdict */}
             <div className="bg-[#0B1628] rounded-xl p-6 text-center my-6 text-white">
               <p className="text-sm font-medium mb-2">🎯 Need a CRM designed specifically for your coaching business?</p>
@@ -1365,6 +1373,21 @@ export default function BestCRMForCoachesClient() {
                 GHL Scale Up helps coaches and coaching businesses implement GoHighLevel systems designed around their actual sales process and customer journey. Our approach focuses on CRM setup, workflow automation, funnels, communication automation, AI systems and migration.
               </p>
               <Link href="/" className="text-[#0E9BF0] text-xs hover:underline mt-2 inline-block">ghlscaleup.com</Link>
+            </div>
+
+
+
+            {/* Related Articles */}
+            <div className="mt-8 pt-6 border-t border-[#DDE1E9]">
+              <h3 className="text-base font-bold text-[#1A2236] mb-4">Related Articles</h3>
+              <div className="flex flex-wrap gap-3">
+                <Link href="/blog/gohighlevel-for-coaches" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel for Coaches: Automate, Book Clients, Scale →</Link>
+                <Link href="/blog/gohighlevel-pricing" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Pricing: All Plans Explained →</Link>
+                <Link href="/blog/gohighlevel-vs-hubspot" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel vs HubSpot: Honest Comparison →</Link>
+                <Link href="/blog/gohighlevel-vs-clickfunnels" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel vs ClickFunnels →</Link>
+                <Link href="/blog/what-is-gohighlevel" className="text-sm text-[#0E9BF0] hover:underline">What Is GoHighLevel? Complete Guide →</Link>
+                <Link href="/services/crm-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel CRM Setup Service →</Link>
+              </div>
             </div>
           </main>
         </div>

@@ -15,7 +15,7 @@ import {
   Image as ImageIcon,
   Rocket,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function VoiceAIClient() {
@@ -127,7 +127,7 @@ export default function VoiceAIClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-is', title: 'What Is GoHighLevel Voice AI?' },

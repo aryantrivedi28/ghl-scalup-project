@@ -17,7 +17,7 @@ import {
 } from 'lucide-react';
 
 // Import existing FAQ schema hook
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 // FAQ data for the page
 const faqs = [
@@ -97,7 +97,7 @@ function FAQAccordion() {
 }
 
 export default function ClickFunnelsMigrationClient() {
-  useFaqSchema(faqs);
+
 
   const transferData = [
     { element: 'Contacts and leads', transfers: true, breaks: 'Tags and automation state do not transfer', how: 'Import CSV, rebuild tag structure in GHL' },

@@ -13,16 +13,10 @@ import {
   Star,
   AlertTriangle,
   Rocket,
-  Target,
-  HeartHandshake,
-  MessageCircle,
-  Phone,
-  Search,
   BarChart3,
   CheckCircle2,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
 import Image from 'next/image';
 
 export default function WhatIsA2P10DLCCLient() {
@@ -104,8 +98,6 @@ export default function WhatIsA2P10DLCCLient() {
     }
   ];
 
-  useFaqSchema(faqs);
-
   const tocItems = [
     { id: 'what-means', title: 'What Does A2P 10DLC Actually Mean?' },
     { id: 'why-exists', title: 'Why Does A2P 10DLC Exist?' },
@@ -163,7 +155,7 @@ export default function WhatIsA2P10DLCCLient() {
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
           <Link href="/blog" className="hover:text-[#0E9BF0] transition-colors">Blog</Link>
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
-          <span className="text-[#1A2236] font-medium">What Is A2P 10DLC</span>
+          <span className="text-[#1A2236] font-medium">What Is A2P 10DLC? A Guide for GoHighLevel Users</span>
         </div>
       </nav>
 
@@ -184,7 +176,7 @@ export default function WhatIsA2P10DLCCLient() {
           {/* H1 Headline */}
           <h1 className="text-[clamp(28px,6vw,46px)] font-extrabold leading-[1.2] md:leading-[1.15] text-white mb-4 md:mb-5 tracking-[-0.02em]">
             What Is A2P 10DLC?<br />
-            <span className="text-[#F8D000]">Complete Guide for GoHighLevel Users</span>
+            <span className="text-[#F8D000]">A Guide for GoHighLevel Users</span>
           </h1>
 
           {/* Author Byline */}
@@ -506,6 +498,10 @@ export default function WhatIsA2P10DLCCLient() {
               For the detailed comparison between toll free and A2P 10DLC, see <Link href="/blog/toll-free-vs-a2p-10dlc-gohighlevel" className="text-[#0E9BF0] hover:underline">Toll Free vs A2P 10DLC in GoHighLevel</Link>. For Canada specific rules, including current exemptions, see <Link href="/blog/a2p-10dlc-canadian-numbers" className="text-[#0E9BF0] hover:underline">A2P 10DLC for Canadian Numbers in GoHighLevel</Link>.
             </p>
 
+            <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-6">
+              If you want your CRM, forms, workflows, and A2P-compliant SMS configuration built correctly from day one, our <Link href="/services/crm-setup" className="text-[#0E9BF0] hover:underline">GoHighLevel CRM setup</Link> service covers the whole build.
+            </p>
+
             {/* Section 8: Does A2P 10DLC Cost Money */}
             <h2 id="cost" className="text-2xl md:text-3xl font-bold text-[#1C2E4A] mt-10 mb-4">
               Does A2P 10DLC Registration Cost Money?
@@ -573,6 +569,8 @@ export default function WhatIsA2P10DLCCLient() {
                 <Link href="/blog/a2p-10dlc-canadian-numbers" className="text-sm text-[#0E9BF0] hover:underline">A2P 10DLC for Canadian Numbers →</Link>
                 <Link href="/blog/a2p-10dlc-fees-explained" className="text-sm text-[#0E9BF0] hover:underline">A2P 10DLC Fees Explained →</Link>
                 <Link href="/blog/a2p-opt-in-language-templates" className="text-sm text-[#0E9BF0] hover:underline">A2P Opt In Language for GoHighLevel →</Link>
+                <Link href="/blog/a2p-registration-for-agencies" className="text-sm text-[#0E9BF0] hover:underline">A2P Registration for GoHighLevel Agencies →</Link>
+                <Link href="/services/crm-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel CRM Setup Service →</Link>
               </div>
             </div>
 

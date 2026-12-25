@@ -82,7 +82,7 @@ import {
   Ticket,
   TrendingDown
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function BestCRMForNonprofitsClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -190,7 +190,7 @@ export default function BestCRMForNonprofitsClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'quick-answer', title: 'Quick Answer: What Is the Best CRM for a Nonprofit?' },

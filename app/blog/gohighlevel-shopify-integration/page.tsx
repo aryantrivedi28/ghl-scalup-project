@@ -1,21 +1,32 @@
+// app/blog/gohighlevel-shopify-integration/page.tsx
 import { Metadata } from 'next';
 import GoHighLevelShopifyIntegrationClient from './client';
 
+const SLUG = 'gohighlevel-shopify-integration';
+const CANONICAL = `https://www.ghlscaleup.com/blog/${SLUG}`;
+const OG_IMAGE = `https://www.ghlscaleup.com/blog-images/gohighlevel-shopify-integration-og.jpg`;
+const TITLE = 'GoHighLevel Shopify Integration: What Syncs and How';
+const DESCRIPTION =
+  'What syncs when you connect Shopify to GoHighLevel: customers, orders and revenue, which Shopify events trigger workflows, and what stays in Shopify only.';
+
 export const metadata: Metadata = {
-  title: 'GoHighLevel Shopify Integration: What It Syncs & How It Works',
-  description: 'What actually syncs when you connect Shopify to GoHighLevel — customers, orders, revenue — how the connection works, which Shopify events trigger workflows, and what stays in Shopify only.',
-  keywords: 'GoHighLevel Shopify integration, connect Shopify to GoHighLevel, Shopify customer sync GoHighLevel, Shopify order sync GoHighLevel, Shopify GoHighLevel automation, Shopify abandoned checkout GoHighLevel, Shopify data sync GoHighLevel',
+  title: TITLE,
+  description: DESCRIPTION,
+  keywords:
+    'GoHighLevel Shopify integration, connect Shopify to GoHighLevel, Shopify customer sync GoHighLevel, Shopify order sync GoHighLevel, Shopify GoHighLevel automation, Shopify abandoned checkout GoHighLevel, Shopify data sync GoHighLevel',
+  authors: [{ name: 'GHL Scale Up Team' }],
+  category: 'GoHighLevel Ecommerce',
   openGraph: {
-    title: 'GoHighLevel Shopify Integration: What It Syncs & How It Works',
-    description: 'What actually syncs when you connect Shopify to GoHighLevel — customers, orders, revenue — how the connection works, which Shopify events trigger workflows, and what stays in Shopify only.',
-    url: 'https://www.ghlscaleup.com/blog/gohighlevel-shopify-integration',
+    title: TITLE,
+    description: DESCRIPTION,
+    url: CANONICAL,
     siteName: 'GHL Scale Up',
     images: [
       {
-        url: '/blog-images/gohighlevel-shopify-integration-og.jpg',
+        url: OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: 'GoHighLevel Shopify Integration: What It Syncs & How It Works',
+        alt: TITLE,
       },
     ],
     locale: 'en_US',
@@ -26,14 +37,14 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'GoHighLevel Shopify Integration: What It Syncs & How It Works',
-    description: 'What actually syncs when you connect Shopify to GoHighLevel — customers, orders, revenue — how the connection works, which Shopify events trigger workflows, and what stays in Shopify only.',
-    images: ['/blog-images/gohighlevel-shopify-integration-twitter.jpg'],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [OG_IMAGE],
     site: '@GHLScaleUp',
     creator: '@GHLScaleUp',
   },
   alternates: {
-    canonical: 'https://www.ghlscaleup.com/blog/gohighlevel-shopify-integration',
+    canonical: CANONICAL,
   },
   robots: {
     index: true,
@@ -46,172 +57,122 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
-  authors: [{ name: 'GHL Scale Up Team' }],
-  category: 'GoHighLevel Ecommerce',
 };
 
-// JSON-LD Schema for Article
-const articleSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'Article',
-  headline: 'GoHighLevel Shopify Integration: What It Syncs, How It Works & What You Can Automate',
-  description:
-    'What actually syncs when you connect Shopify to GoHighLevel — customers, orders, revenue — how the connection works, which Shopify events trigger workflows, and what stays in Shopify only.',
-  image: 'https://www.ghlscaleup.com/blog-images/gohighlevel-shopify-integration-og.jpg',
-  datePublished: '2026-10-01T00:00:00.000Z',
-  dateModified: '2026-10-01T00:00:00.000Z',
-  author: {
-    '@type': 'Organization',
-    name: 'GHL Scale Up Team',
-    url: 'https://www.ghlscaleup.com',
+const FAQS = [
+  {
+    q: 'Does GoHighLevel integrate with Shopify?',
+    a: 'Yes, natively, through a Shopify custom app and Admin API access token connected at the sub-account level.',
   },
-  publisher: {
-    '@type': 'Organization',
-    name: 'GHL Scale Up',
-    logo: {
-      '@type': 'ImageObject',
-      url: 'https://www.ghlscaleup.com/web-app-manifest-192x192.png',
-    },
+  {
+    q: 'Can Shopify customers sync to GoHighLevel?',
+    a: 'Yes. New and updated Shopify customers sync into GoHighLevel Contacts.',
   },
-  mainEntityOfPage: {
-    '@type': 'WebPage',
-    '@id': 'https://www.ghlscaleup.com/blog/gohighlevel-shopify-integration',
+  {
+    q: 'Can Shopify orders sync to GoHighLevel?',
+    a: 'Yes. Order details, value and products sync in, with optional mapping onto pipelines and opportunities.',
   },
-  about: {
-    '@type': 'Thing',
-    name: 'GoHighLevel Shopify Integration',
-    description: 'A comprehensive guide to the GoHighLevel Shopify integration',
+  {
+    q: 'Can GoHighLevel automate actions based on Shopify customers?',
+    a: 'Yes, once a Shopify customer exists as a contact, standard GoHighLevel workflows can act on them the same as any other contact.',
   },
-};
+  {
+    q: 'Can Shopify abandoned checkouts trigger GoHighLevel workflows?',
+    a: 'Yes, through the Abandoned Checkout trigger, filtered to Order Source: External and Sub-Source: Shopify. It requires a captured email address to identify the shopper.',
+  },
+  {
+    q: 'Does the integration sync Shopify products and collections?',
+    a: 'Not documented as ongoing sync in the standard integration. Product and collection import is described for the separate Shopify migration tool.',
+  },
+  {
+    q: 'Does GoHighLevel replace Shopify?',
+    a: "No. Connecting the two keeps Shopify as the storefront; GoHighLevel's own native Ecommerce Store is a separate, different architectural choice.",
+  },
+  {
+    q: 'Is the GoHighLevel Shopify integration two-way?',
+    a: 'Not documented as two-way. Treat it as Shopify data flowing into GoHighLevel, not GoHighLevel edits flowing back to Shopify.',
+  },
+  {
+    q: 'How long does Shopify data take to sync into GoHighLevel?',
+    a: "HighLevel's documentation doesn't publish an exact timing guarantee. Verify with a real test order rather than assuming a specific delay.",
+  },
+];
 
-// JSON-LD Schema for BreadcrumbList
-const breadcrumbSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'BreadcrumbList',
-  itemListElement: [
-    {
-      '@type': 'ListItem',
-      position: 1,
-      name: 'Home',
-      item: 'https://www.ghlscaleup.com',
+export default function GoHighLevelShopifyIntegrationPage() {
+  const articleSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: TITLE,
+    description: DESCRIPTION,
+    image: [OG_IMAGE],
+    datePublished: '2026-10-01T00:00:00.000Z',
+    dateModified: '2026-10-01T00:00:00.000Z',
+    author: {
+      '@type': 'Organization',
+      name: 'GHL Scale Up Team',
+      url: 'https://www.ghlscaleup.com',
     },
-    {
-      '@type': 'ListItem',
-      position: 2,
-      name: 'Blog',
-      item: 'https://www.ghlscaleup.com/blog',
+    publisher: {
+      '@type': 'Organization',
+      name: 'GHL Scale Up',
+      logo: {
+        '@type': 'ImageObject',
+        url: 'https://www.ghlscaleup.com/web-app-manifest-192x192.png',
+      },
     },
-    {
-      '@type': 'ListItem',
-      position: 3,
-      name: 'GoHighLevel Shopify Integration: What It Syncs & How It Works',
-      item: 'https://www.ghlscaleup.com/blog/gohighlevel-shopify-integration',
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': CANONICAL,
     },
-  ],
-};
+    about: {
+      '@type': 'Thing',
+      name: 'GoHighLevel Shopify Integration',
+      description: 'A comprehensive guide to the GoHighLevel Shopify integration',
+    },
+  };
 
-// JSON-LD Schema for FAQ
-const faqSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: [
-    {
-      '@type': 'Question',
-      name: 'Does GoHighLevel integrate with Shopify?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Yes, natively, through a Shopify custom app and Admin API access token connected at the sub-account level.',
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ghlscaleup.com' },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.ghlscaleup.com/blog' },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: TITLE,
+        item: CANONICAL,
       },
-    },
-    {
-      '@type': 'Question',
-      name: 'Can Shopify customers sync to GoHighLevel?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Yes. New and updated Shopify customers sync into GoHighLevel Contacts.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Can Shopify orders sync to GoHighLevel?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Yes. Order details, value and products sync in, with optional mapping onto pipelines and opportunities.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Can GoHighLevel automate actions based on Shopify customers?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Yes, once a Shopify customer exists as a contact, standard GoHighLevel workflows can act on them the same as any other contact.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Can Shopify abandoned checkouts trigger GoHighLevel workflows?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Yes, through the Abandoned Checkout trigger, filtered to Order Source: External and Sub-Source: Shopify. It requires a captured email address to identify the shopper.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Does the integration sync Shopify products and collections?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Not documented as ongoing sync in the standard integration. Product and collection import is described for the separate Shopify migration tool.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Does GoHighLevel replace Shopify?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'No. Connecting the two keeps Shopify as the storefront; GoHighLevel\'s own native Ecommerce Store is a separate, different architectural choice.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Is the GoHighLevel Shopify integration two-way?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Not documented as two-way. Treat it as Shopify data flowing into GoHighLevel, not GoHighLevel edits flowing back to Shopify.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'How long does Shopify data take to sync into GoHighLevel?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'HighLevel\'s documentation doesn\'t publish an exact timing guarantee. Verify with a real test order rather than assuming a specific delay.',
-      },
-    },
-  ],
-};
+    ],
+  };
 
-export default function Page() {
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: FAQS.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: f.a,
+      },
+    })),
+  };
+
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(articleSchema),
-        }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema).replace(/</g, '\\u003c') }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(breadcrumbSchema),
-        }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema).replace(/</g, '\\u003c') }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(faqSchema),
-        }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c') }}
       />
-
       <GoHighLevelShopifyIntegrationClient />
     </>
   );

@@ -16,7 +16,7 @@ import {
   CheckCircle2,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -130,7 +130,7 @@ export default function GoHighLevelVsClioGrowClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'short-answer', title: 'The Short Answer' },

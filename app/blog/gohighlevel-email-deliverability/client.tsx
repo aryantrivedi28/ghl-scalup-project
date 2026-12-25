@@ -10,38 +10,13 @@ import {
   Twitter,
   BookOpen,
   Zap,
-  Shield,
-  AlertTriangle,
   MessageCircle,
   Phone,
   Image as ImageIcon,
-  Mail,
-  Server,
-  Globe,
-  CheckCircle2,
-  XCircle,
-  AlertCircle,
   Rocket,
-  ListChecks,
-  Route,
-  Settings,
-  Search,
-  Filter,
-  Lock,
-  Clock,
-  Network,
-  Cloud,
-  BarChart3,
-  TrendingUp,
-  Gauge,
-  Thermometer,
-  ShieldCheck,
-  ShieldAlert,
-  Ban,
-  Repeat,
-  Inbox,
+
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function EmailDeliverabilityClient() {
@@ -147,7 +122,7 @@ export default function EmailDeliverabilityClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'why-not-reaching', title: 'Why Are My GoHighLevel Emails Not Reaching the Inbox?' },

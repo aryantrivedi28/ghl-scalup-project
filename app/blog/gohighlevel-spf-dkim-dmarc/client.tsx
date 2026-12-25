@@ -16,7 +16,7 @@ import {
   Mail,
   Rocket,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function GoHighLevelSpfDkimDmarcClient() {
@@ -124,7 +124,7 @@ export default function GoHighLevelSpfDkimDmarcClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'introduction', title: 'Introduction and Scope' },
@@ -813,6 +813,7 @@ export default function GoHighLevelSpfDkimDmarcClient() {
             </h2>
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-6">
               No. Authentication removes one common reason for rejection. HighLevel&apos;s authentication page says so directly: sender reputation, list quality and content still matter. Google&apos;s guidance says the same, and it also asks bulk senders to keep spam complaint rates low and to support one-click unsubscribe (Google). A basic DMARC record doesn&apos;t improve inbox placement by itself either. What it does is stop you failing a requirement and give you data about who is sending as you.
+              For the broader picture, see our guide to <Link href="/blog/gohighlevel-email-deliverability" className="text-[#0E9BF0] hover:underline">GoHighLevel email deliverability</Link>.
             </p>
 
             {/* Section: FAQ */}

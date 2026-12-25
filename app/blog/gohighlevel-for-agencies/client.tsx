@@ -22,7 +22,7 @@ import {
   Target,
   Search,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GoHighLevelForAgenciesClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -115,7 +115,7 @@ export default function GoHighLevelForAgenciesClient() {
     },
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'why-built-for-agencies', title: '1. Why Is GoHighLevel Built for Agencies (Not Generic Businesses)?' },
@@ -522,7 +522,7 @@ export default function GoHighLevelForAgenciesClient() {
                 → Workflow automation guide: <Link href="/blog/how-to-set-up-gohighlevel-workflow-automation" className="text-[#0E9BF0] hover:underline">GoHighLevel Workflow Automation for Beginners →</Link>
               </p>
               <p className="text-sm text-white/80 leading-relaxed mt-2">
-                → SaaS Mode setup: <Link href="/services/saas-setup" className="text-[#0E9BF0] hover:underline">GoHighLevel SaaS Mode Setup Service →</Link>
+                → SaaS Mode setup: <Link href="/services/gohighlevel-saas-mode" className="text-[#0E9BF0] hover:underline">GoHighLevel SaaS Mode Setup Service →</Link>
               </p>
             </div>
 

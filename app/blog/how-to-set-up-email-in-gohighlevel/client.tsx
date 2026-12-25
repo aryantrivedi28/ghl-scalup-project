@@ -29,7 +29,7 @@ import {
   Filter,
   Users,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function HowToSetUpEmailClient() {
@@ -117,7 +117,7 @@ export default function HowToSetUpEmailClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'introduction', title: 'Introduction and the Short Answer' },

@@ -10,20 +10,12 @@ import {
   Twitter,
   BookOpen,
   Zap,
-  Star,
   AlertTriangle,
-  Lightbulb,
   Rocket,
-  Target,
-  HeartHandshake,
-  MessageCircle,
-  Phone,
-  Shield,
   BarChart3,
   Workflow,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
 import Image from 'next/image';
 
 export default function ZohoToGoHighLevelMigrationClient() {
@@ -107,7 +99,6 @@ export default function ZohoToGoHighLevelMigrationClient() {
     }
   ];
 
-  useFaqSchema(faqs);
 
   const tocItems = [
     { id: 'why-migrate', title: 'Why Do Businesses Migrate From Zoho to GoHighLevel?' },

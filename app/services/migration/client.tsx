@@ -35,7 +35,7 @@ import {
 } from 'lucide-react';
 
 // Import existing FAQ schema hook
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 // Import CtaBand component
 import CtaBand from '@/components/sections/CtaBand';
@@ -115,7 +115,7 @@ function FAQAccordion() {
 
 export default function MigrationClient() {
   // Use existing FAQ schema hook
-  useFaqSchema(faqs);
+
 
   const platforms = [
     { name: 'HubSpot to GoHighLevel', icon: <TrendingUp size={24} />, type: 'CRM + automation platform', link: '/hubspot-to-gohighlevel', built: true, iconColor: 'text-[#FF5722]' },

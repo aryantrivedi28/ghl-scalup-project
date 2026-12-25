@@ -44,7 +44,7 @@ import {
   FileCheck,
   CheckCircle
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GHLSubAccountToOwnAccountClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -137,7 +137,7 @@ export default function GHLSubAccountToOwnAccountClient() {
     },
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'why-own-account', title: '1. Why Would You Want Your Own GHL Account Instead of a Sub-Account?' },

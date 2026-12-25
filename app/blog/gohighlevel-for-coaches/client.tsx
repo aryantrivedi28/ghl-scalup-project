@@ -29,7 +29,7 @@ import {
   RefreshCw,
   Search
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GoHighLevelForCoachesClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -127,7 +127,7 @@ export default function GoHighLevelForCoachesClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'short-answer', title: 'The Short Answer: Is GHL Good for Coaches?' },
@@ -304,7 +304,7 @@ export default function GoHighLevelForCoachesClient() {
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
           <Link href="/blog" className="hover:text-[#0E9BF0] transition-colors">Blog</Link>
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
-          <span className="text-[#1A2236] font-medium">GoHighLevel for Coaches: Automate, Book Clients & Scale (2026)</span>
+          <span className="text-[#1A2236] font-medium">GoHighLevel for Coaches: Automate, Book Clients, Scale</span>
         </div>
       </nav>
 
@@ -325,7 +325,7 @@ export default function GoHighLevelForCoachesClient() {
           {/* H1 Headline */}
           <h1 className="text-[clamp(28px,6vw,46px)] font-extrabold leading-[1.2] md:leading-[1.15] text-white mb-4 md:mb-5 tracking-[-0.02em]">
             GoHighLevel for Coaches:<br />
-            <span className="text-[#F8D000]">How to Automate Your Coaching Business, Manage Leads, Book Clients, and Scale</span>
+            <span className="text-[#F8D000]">Automate, Book Clients, Scale</span>
           </h1>
 
           {/* Author Byline */}
@@ -898,6 +898,9 @@ export default function GoHighLevelForCoachesClient() {
               coaching. If you'd rather have the system built correctly around your business than assemble it yourself, that's
               the conversation to have with us.
             </p>
+            <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
+              Our <Link href="/services/gohighlevel-for-coaches" className="text-[#0E9BF0] hover:underline">GoHighLevel for coaches</Link> service covers lead capture, instant follow-up, discovery-call booking, sales pipeline, client onboarding, and testimonial automation, built and tested before handover.
+            </p>
 
             {/* CTA 3 - Before FAQ */}
             <div className="bg-[#0B1628] rounded-xl p-6 text-center my-6 text-white">
@@ -969,6 +972,7 @@ export default function GoHighLevelForCoachesClient() {
             <div className="mt-8 pt-6 border-t border-[#DDE1E9]">
               <h3 className="text-base font-bold text-[#1A2236] mb-4">Related Reading and Services</h3>
               <div className="flex flex-wrap gap-3">
+                <Link href="/services/gohighlevel-for-coaches" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel for Coaches Service →</Link>
                 <Link href="/services/crm-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel CRM Setup →</Link>
                 <Link href="/services/workflow-automation" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Workflow & Marketing Automation →</Link>
                 <Link href="/blog/gohighlevel-pricing" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Pricing: All Plans Explained →</Link>

@@ -92,7 +92,7 @@ import {
   Target as TargetIcon,
   BarChart3 as BarChart3Icon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -192,7 +192,7 @@ export default function GoHighLevelWorkflowTriggeredNotWorkingClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'quick-answer', title: 'Quick Answer: Why a Workflow Triggers but Doesn\'t Finish' },

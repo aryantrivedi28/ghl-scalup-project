@@ -58,7 +58,7 @@ import {
   Tag,
   GitMerge
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function ConsolidateMarketingToolsClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -142,7 +142,7 @@ export default function ConsolidateMarketingToolsClient() {
     },
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'tool-fragmentation', title: '1. Why Does Tool Fragmentation Cost More Than Your Subscription Total?' },

@@ -70,7 +70,7 @@ export default async function ServicesPage() {
     { problem: 'Leads are coming in but falling through the cracks', solution: 'CRM + Lead Routing + Automated Nurturing', link: '/services/crm-setup' },
     { problem: 'I want more appointments', solution: 'Funnels + Forms + Calendar + Automation', link: '/services/funnel-development' },
     { problem: 'I want AI to handle conversations or calls', solution: 'AI Chatbot + AI Voice Agent', link: '/services/ai-chatbot' },
-    { problem: 'I want to sell GoHighLevel as SaaS', solution: 'SaaS Setup', link: '/services/saas-setup' },
+    { problem: 'I want to sell GoHighLevel as SaaS', solution: 'SaaS Setup', link: '/services/gohighlevel-saas-mode' },
     { problem: 'I need GoHighLevel connected to other software', solution: 'Integrations + API/Webhooks', link: '/services/integrations' },
     { problem: 'I already have GHL but it is messy or underused', solution: 'GHL Audit + Reconfiguration + Optimization', link: '/services/crm-setup' },
     { problem: 'I need someone to manage GHL for my team', solution: 'GHL Management / VA / Ongoing Support', link: '/services/virtual-assistant' },
@@ -94,7 +94,7 @@ export default async function ServicesPage() {
   ];
 
   const advancedSystems = [
-    { title: 'White-Label GoHighLevel SaaS Setup', description: 'Configure branded domains, snapshots, billing, sub-account provisioning, and the supporting infrastructure required for a branded SaaS offering.', icon: Layers, link: '/services/saas-setup' },
+    { title: 'White-Label GoHighLevel SaaS Setup', description: 'Configure branded domains, snapshots, billing, sub-account provisioning, and the supporting infrastructure required for a branded SaaS offering.', icon: Layers, link: '/services/gohighlevel-saas-mode' },
     { title: 'Reporting & Dashboards', description: 'Configure reporting around leads, opportunities, pipeline value, conversion activity, team performance, appointments, campaigns, and customer lifecycle activity.', icon: BarChart, link: '/services/reporting' },
     { title: 'Membership & Course Sites', description: 'Build relevant membership and course experiences, including gated content, drip delivery, payments, and lifecycle communication.', icon: GraduationCap, link: '/services/membership-sites' },
     { title: 'Reputation & Review Management', description: 'Configure review requests, monitoring, follow-up communication, and reputation-related workflows.', icon: Star, link: '/services/reputation-management' },

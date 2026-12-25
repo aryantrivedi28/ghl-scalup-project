@@ -26,7 +26,7 @@ import {
   Search,
   BarChart3,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GoHighLevelWhiteLabelClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -119,7 +119,7 @@ export default function GoHighLevelWhiteLabelClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-includes', title: '1. What Does GoHighLevel White Label Actually Include?' },
@@ -1023,7 +1023,7 @@ export default function GoHighLevelWhiteLabelClient() {
                 <Link href="/blog/gohighlevel-pricing" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Pricing: All Plans Explained →</Link>
                 <Link href="/blog/how-to-create-gohighlevel-snapshot" className="text-sm text-[#0E9BF0] hover:underline">How to Create a GoHighLevel Snapshot →</Link>
                 <Link href="/blog/how-to-set-up-gohighlevel-workflow-automation" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Workflow Automation Guide →</Link>
-                <Link href="/services/saas-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Setup Service →</Link>
+                <Link href="/services/gohighlevel-saas-mode" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Setup Service →</Link>
               </div>
             </div>
           </main>

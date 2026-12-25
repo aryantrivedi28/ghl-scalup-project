@@ -50,7 +50,7 @@ import {
   Search,
   XCircle,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -159,7 +159,7 @@ export default function GoHighLevelForSmallBusinessClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'is-gohighlevel-worth-it', title: 'Is GoHighLevel Worth It for a Small Business?' },

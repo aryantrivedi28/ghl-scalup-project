@@ -10,21 +10,11 @@ import {
   Twitter,
   BookOpen,
   Zap,
-  AlertTriangle,
-  Lightbulb,
   CheckCircle2,
   Rocket,
-  Target,
-  HeartHandshake,
-  MessageCircle,
-  Phone,
-  Search,
-  Shield,
-  FileCheck,
-  Info,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function A2PRegistrationForAgenciesClient() {
@@ -105,10 +95,10 @@ export default function A2PRegistrationForAgenciesClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
-    { id: 'what-means', title: 'What A2P Registration Means for an Agency' },
+    { id: 'what-means', title: 'A2P Registration at Agency Scope: Who Owns What' },
     { id: 'separate-registration', title: 'Does Each Client Need a Separate A2P Registration?' },
     { id: 'client-vs-agency', title: 'What Belongs to the Client and What Belongs to the Agency' },
     { id: 'collect-from-client', title: 'What to Collect From Each Client Before You Register' },
@@ -433,10 +423,12 @@ export default function A2PRegistrationForAgenciesClient() {
 
             {/* Section: What A2P Registration Means for an Agency */}
             <h2 id="what-means" className="text-2xl md:text-3xl font-bold text-[#1C2E4A] mt-8 mb-4">
-              What A2P Registration Means for an Agency
+              A2P Registration at Agency Scope: Who Owns What
             </h2>
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
-              A2P 10DLC is the carrier registration framework for business texts sent to US recipients from standard 10 digit local numbers. If the background is new, start with <Link href="/blog/what-is-a2p-10dlc" className="text-[#0E9BF0] hover:underline">what A2P 10DLC is</Link>. At agency scale the useful question is which entity owns what:
+              This page assumes you already know what A2P 10DLC is. If you need the definition, start with{' '}
+              <Link href="/blog/what-is-a2p-10dlc" className="text-[#0E9BF0] hover:underline">What Is A2P 10DLC?</Link>{' '}
+              — that guide owns the foundational explanation. At agency scale, the useful question is not what A2P is, but which entity owns which part of the registration:
             </p>
 
             <div className="overflow-x-auto my-6">

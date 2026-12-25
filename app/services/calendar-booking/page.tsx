@@ -16,7 +16,7 @@ import {
   Sparkles,
   Clock as ClockIcon
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import { generateFaqSchema } from '@/lib/faqSchema';
 
 export const metadata = {

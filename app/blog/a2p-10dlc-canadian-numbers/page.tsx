@@ -208,7 +208,8 @@ export default function A2P10DLCCanadianNumbersPage() {
         }}
       />
 
-      <A2P10DLCCanadianNumbersClient />      {/* Breadcrumb schema */}
+      <A2P10DLCCanadianNumbersClient />
+      {/* Breadcrumb schema */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

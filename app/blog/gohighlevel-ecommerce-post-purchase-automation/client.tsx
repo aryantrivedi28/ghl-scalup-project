@@ -12,7 +12,7 @@ import {
       Rocket,
       Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -104,7 +104,7 @@ export default function GoHighLevelEcommercePostPurchaseAutomationClient() {
             }
       ];
 
-      useFaqSchema(faqs);
+    
 
       const tocItems = [
             { id: 'what-is-post-purchase-automation', title: 'What Is Ecommerce Post Purchase Automation?' },

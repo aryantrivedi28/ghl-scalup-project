@@ -24,7 +24,7 @@ import {
   Trophy,
   BarChart3,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GoHighLevelReviewClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -113,7 +113,7 @@ export default function GoHighLevelReviewClient() {
     },
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-is-ghl', title: '1. What GoHighLevel Is (Quick Context)' },

@@ -32,7 +32,7 @@ import {
   XCircle,
   AlertCircle,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function DFYSaaSModeClient() {
@@ -142,7 +142,7 @@ export default function DFYSaaSModeClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-dfy-means', title: 'What Does a Done-For-You GoHighLevel SaaS Setup Actually Mean?' },
@@ -607,7 +607,7 @@ export default function DFYSaaSModeClient() {
               How GHL Scale Up Helps Agencies Launch Their SaaS Infrastructure
             </h2>
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
-              At GHL Scale Up, we help agencies with this implementation work. Based on our <Link href="/services/saas-setup" className="text-[#0E9BF0] hover:underline">SaaS setup service</Link>, the work can cover connecting Stripe, building the plans in the SaaS Configurator, preparing a snapshot for a specific niche, setting up your domain and branding, configuring rebilling, text registration, and onboarding and cancellation flows, plus guidance on pricing and margins. The exact scope for your agency is agreed up front, because every agency starts from a different place.
+              At GHL Scale Up, we help agencies with this implementation work. Based on our <Link href="/services/gohighlevel-saas-mode" className="text-[#0E9BF0] hover:underline">SaaS setup service</Link>, the work can cover connecting Stripe, building the plans in the SaaS Configurator, preparing a snapshot for a specific niche, setting up your domain and branding, configuring rebilling, text registration, and onboarding and cancellation flows, plus guidance on pricing and margins. The exact scope for your agency is agreed up front, because every agency starts from a different place.
             </p>
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
               Here's how a project usually runs:
@@ -623,7 +623,7 @@ export default function DFYSaaSModeClient() {
               We should be clear about what we don't do. We configure the infrastructure. We don't promise customers, revenue or a launch date. Those depend on your offer and your marketing.
             </p>
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-6">
-              If you'd like to see how this looks in practice, our <Link href="/services/saas-setup" className="text-[#0E9BF0] hover:underline">SaaS setup service page</Link> lays it out, and our <Link href="/blog/gohighlevel-saas-mode-setup" className="text-[#0E9BF0] hover:underline">step-by-step SaaS Mode guide</Link> shows the DIY route.
+              If you'd like to see how this looks in practice, our <Link href="/services/gohighlevel-saas-mode" className="text-[#0E9BF0] hover:underline">SaaS setup service page</Link> lays it out, and our <Link href="/blog/gohighlevel-saas-mode-setup" className="text-[#0E9BF0] hover:underline">step-by-step SaaS Mode guide</Link> shows the DIY route.
             </p>
 
             {/* Supporting Agencies */}

@@ -21,7 +21,7 @@ import {
   DollarSign,
   BarChart3,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function IsGoHighLevelSAASLegitClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -124,7 +124,7 @@ export default function IsGoHighLevelSAASLegitClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'legit-or-scam', title: '1. Is a GoHighLevel SaaS Business Actually Legit, or a Scam?' },
@@ -583,7 +583,7 @@ export default function IsGoHighLevelSAASLegitClient() {
                 <span className="text-sm font-bold text-[#0E9BF0]">RELATED</span>
               </div>
               <p className="text-sm text-[#1A2236] leading-relaxed">
-                If the technical side is your main worry, this is exactly what an implementation partner handles: <Link href="/services/saas-setup" className="text-[#0E9BF0] hover:underline">GoHighLevel SaaS Setup Service →</Link>
+                If the technical side is your main worry, this is exactly what an implementation partner handles: <Link href="/services/gohighlevel-saas-mode" className="text-[#0E9BF0] hover:underline">GoHighLevel SaaS Setup Service →</Link>
               </p>
             </div>
 
@@ -807,7 +807,7 @@ export default function IsGoHighLevelSAASLegitClient() {
                 <Link href="/blog/gohighlevel-saas-mode-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Mode Setup: The Complete Beginner-Friendly Guide →</Link>
                 <Link href="/blog/ghl-white-label-saas-guide" className="text-sm text-[#0E9BF0] hover:underline">White Label SaaS: The Complete 2026 Guide →</Link>
                 <Link href="/blog/gohighlevel-pricing" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Pricing: All Plans Explained →</Link>
-                <Link href="/services/saas-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Setup Service →</Link>
+                <Link href="/services/gohighlevel-saas-mode" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Setup Service →</Link>
               </div>
             </div>
 

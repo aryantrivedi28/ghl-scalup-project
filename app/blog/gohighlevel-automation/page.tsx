@@ -1,18 +1,26 @@
 import { Metadata } from 'next';
 import GoHighLevelAutomationClient from './client';
 
+const SLUG = 'gohighlevel-automation';
+const CANONICAL = `https://www.ghlscaleup.com/blog/${SLUG}`;
+const OG_IMAGE = `https://www.ghlscaleup.com/blog-images/gohighlevel-automation-og.jpg`;
+const TITLE = 'GoHighLevel Automation: Workflows to Build First';
+const DESCRIPTION =
+  'Learn which GoHighLevel automations to build first, from speed to lead and missed call recovery to sales follow up, nurture, onboarding, ROI, and QA.';
+
 export const metadata: Metadata = {
-  title: 'GoHighLevel Automation: Workflows to Build First | GHL Scale Up',
-  description: 'Learn which GoHighLevel automations to build first, from speed to lead and missed call recovery to sales follow up, nurture, onboarding, ROI, and QA.',
-  keywords: 'GoHighLevel workflows; GHL automation; GoHighLevel workflow automation; speed to lead; missed call recovery; appointment reminders; lead nurture; reactivation; client onboarding; automation ROI; workflow QA',
+  title: TITLE,
+  description: DESCRIPTION,
+  keywords:
+    'GoHighLevel workflows; GHL automation; GoHighLevel workflow automation; speed to lead; missed call recovery; appointment reminders; lead nurture; reactivation; client onboarding; automation ROI; workflow QA',
   openGraph: {
-    title: 'GoHighLevel Automation: Workflows to Build First | GHL Scale Up',
-    description: 'Learn which GoHighLevel automations to build first, from speed to lead and missed call recovery to sales follow up, nurture, onboarding, ROI, and QA.',
-    url: 'https://www.ghlscaleup.com/blog/gohighlevel-automation',
+    title: TITLE,
+    description: DESCRIPTION,
+    url: CANONICAL,
     siteName: 'GHL Scale Up',
     images: [
       {
-        url: '/blog-images/gohighlevel-automation-og.jpg',
+        url: OG_IMAGE,
         width: 1200,
         height: 630,
         alt: 'GoHighLevel Automation: Workflows Worth Building First',
@@ -26,14 +34,14 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'GoHighLevel Automation: Workflows Worth Building First',
-    description: 'Learn which GoHighLevel automations to build first, from speed to lead and missed call recovery to sales follow up, nurture, onboarding, ROI, and QA.',
+    title: TITLE,
+    description: DESCRIPTION,
     images: ['/blog-images/gohighlevel-automation-twitter.jpg'],
     site: '@GHLScaleUp',
     creator: '@GHLScaleUp',
   },
   alternates: {
-    canonical: 'https://www.ghlscaleup.com/blog/gohighlevel-automation',
+    canonical: CANONICAL,
   },
   robots: {
     index: true,
@@ -54,10 +62,9 @@ export const metadata: Metadata = {
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'GoHighLevel Automation: Workflows to Build First | GHL Scale Up',
-  description:
-    'Learn which GoHighLevel automations to build first, from speed to lead and missed call recovery to sales follow up, nurture, onboarding, ROI, and QA.',
-  image: 'https://www.ghlscaleup.com/blog-images/gohighlevel-automation-og.jpg',
+  headline: TITLE,
+  description: DESCRIPTION,
+  image: OG_IMAGE,
   datePublished: '2026-09-01T00:00:00.000Z',
   dateModified: '2026-09-01T00:00:00.000Z',
   author: {
@@ -75,7 +82,7 @@ const articleSchema = {
   },
   mainEntityOfPage: {
     '@type': 'WebPage',
-    '@id': 'https://www.ghlscaleup.com/blog/gohighlevel-automation',
+    '@id': CANONICAL,
   },
   about: {
     '@type': 'Thing',
@@ -104,8 +111,8 @@ const breadcrumbSchema = {
     {
       '@type': 'ListItem',
       position: 3,
-      name: 'GoHighLevel Automation: Workflows to Build First | GHL Scale Up',
-      item: 'https://www.ghlscaleup.com/blog/gohighlevel-automation',
+      name: TITLE,
+      item: CANONICAL,
     },
   ],
 };
@@ -196,19 +203,19 @@ export default function Page() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(articleSchema),
+          __html: JSON.stringify(articleSchema).replace(/</g, '\\u003c'),
         }}
       />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(breadcrumbSchema),
+          __html: JSON.stringify(breadcrumbSchema).replace(/</g, '\\u003c'),
         }}
       />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(faqSchema),
+          __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c'),
         }}
       />
 

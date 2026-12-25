@@ -77,7 +77,7 @@ const Services = () => {
       iconBg: 'yellow',
       title: 'White-Label SaaS & Agency Scaling',
       description: 'Full GHL SaaS mode configuration branded domains, reusable snapshots, automated sub-account provisioning, Stripe, Twilio, and Mailgun integration.',
-      link: '/services/saas-setup',
+      link: '/services/gohighlevel-saas-mode',
     },
   ]
 

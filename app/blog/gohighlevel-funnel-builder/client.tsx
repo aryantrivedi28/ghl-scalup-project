@@ -27,7 +27,7 @@ import {
   CreditCard as CreditCardIcon,
   Smartphone as SmartphoneIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GoHighLevelFunnelBuilderClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -115,7 +115,7 @@ export default function GoHighLevelFunnelBuilderClient() {
     },
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'funnel-vs-website', title: '1. What is the difference between a funnel and a website in GoHighLevel?' },

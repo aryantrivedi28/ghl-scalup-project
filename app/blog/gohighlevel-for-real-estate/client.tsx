@@ -19,68 +19,10 @@ import {
   RefreshCcw,
   Rocket,
   Target,
-  HeartHandshake,
   MessageCircle,
   Search,
-  Trophy,
-  Facebook,
-  AlertCircle,
-  Info,
-  Lightbulb,
-  FileText,
-  UserCheck,
-  UserX,
-  Compass,
-  FileCheck,
-  CheckCircle,
-  Layers,
-  PanelTop,
-  LayoutDashboard,
-  Settings,
-  Briefcase,
-  LifeBuoy,
-  Timer,
-  Trash2,
-  Download,
-  BarChart3,
-  PieChart,
-  Workflow,
-  Globe,
-  Database,
-  Cloud,
-  GitBranch as GitBranchIcon,
-  Sparkles,
-  GraduationCap,
-  Clock,
-  Shield,
-  Users,
-  Mail,
-  Tag,
-  GitMerge,
-  TrendingUp,
-  XCircle,
-  Server,
-  CreditCard,
-  Smartphone,
-  Layout,
-  Mailbox,
-  Headphones,
-  FileQuestion,
-  HelpCircle,
-  Boxes,
-  Combine,
-  Link2,
-  Webhook,
-  RefreshCw as RefreshIcon,
-  ListChecks,
-  ClipboardList,
-  Printer,
-  Video,
-  Ticket,
-  TrendingDown,
-  AlertTriangle
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GoHighLevelForRealEstateClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -169,7 +111,7 @@ export default function GoHighLevelForRealEstateClient() {
     },
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'why-use', title: '1. Why Do Real Estate Agents Use GoHighLevel?' },
@@ -299,7 +241,7 @@ export default function GoHighLevelForRealEstateClient() {
       {/* MAIN LAYOUT - Sidebar on LEFT, Content on RIGHT */}
       <div className="max-w-[1280px] mx-auto px-4 md:px-6 py-10 md:py-16">
         <div className="grid lg:grid-cols-[280px_1fr] gap-8 md:gap-12 items-start">
-          
+
           {/* ==================== LEFT COLUMN: SIDEBAR ==================== */}
           <aside className="hidden lg:block lg:sticky lg:top-20 h-fit transition-all duration-300 ease-out order-1">
             {/* Project Help Card - At top of sidebar */}
@@ -373,7 +315,7 @@ export default function GoHighLevelForRealEstateClient() {
             <div className="bg-[#F8F9FB] border border-[#DDE1E9] rounded-xl p-5 md:p-6 mb-8">
               <div className="flex items-center gap-2 mb-3">
                 <Zap className="w-5 h-5 text-[#F8D000]" />
-                <span className="text-xs font-bold uppercase tracking-wider text-[#5C6880]">Quick Answer — Read This First</span>
+                <span className="text-xs font-bold uppercase tracking-wider text-[#5C6880]">Quick Answer Read This First</span>
               </div>
               <p className="text-base md:text-lg font-semibold text-[#1A2236] mb-2">
                 GoHighLevel is an all-in-one CRM and marketing automation platform that real estate agents use to capture leads, follow up automatically, book showings, and collect reviews.
@@ -426,7 +368,7 @@ export default function GoHighLevelForRealEstateClient() {
                 <strong className="text-white">🏠 Ready to stop losing real estate leads to slow follow-up?</strong>
               </p>
               <p className="text-white/60 text-sm mb-4 max-w-lg mx-auto">
-                We build real estate systems that actually convert — CRM setup, follow-up automation, showing booking, lead source integrations, and review collection.
+                We build real estate systems that actually convert CRM setup, follow-up automation, showing booking, lead source integrations, and review collection.
               </p>
               <Link href="/contact" className="inline-flex items-center gap-2 bg-[#F8D000] text-[#0B1421] font-bold px-6 py-3 rounded-lg hover:bg-[#FFE44D] transition-all">
                 Book a Free Strategy Call
@@ -662,6 +604,10 @@ export default function GoHighLevelForRealEstateClient() {
               4 to 8 weeks, and frequently results in gaps in the automation that only become visible when live leads start falling through.
             </p>
 
+            <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
+              If you want the build handled end to end rather than self-built, our <Link href="/services/gohighlevel-for-real-estate" className="text-[#0E9BF0] hover:underline">GoHighLevel for real estate</Link> setup service covers pipeline design, follow-up automation, showing booking, lead source integrations, and review collection, configured and tested before handover.
+            </p>
+
             <div className="overflow-x-auto my-6">
               <table className="w-full border-collapse text-sm">
                 <thead>
@@ -717,8 +663,8 @@ export default function GoHighLevelForRealEstateClient() {
 
             {/* CTA 3 - Before FAQ */}
             <div className="bg-[#0B1628] rounded-xl p-6 text-center my-6 text-white">
-              <p className="text-sm font-medium mb-2">🏠 Want to stop losing real estate leads to slow follow-up?</p>
-              <p className="text-sm text-white/80 mb-4">We build real estate systems that actually convert — CRM setup, follow-up automation, showing booking, lead source integrations, and review collection.</p>
+              <p className="text-sm font-medium mb-2"> Want to stop losing real estate leads to slow follow-up?</p>
+              <p className="text-sm text-white/80 mb-4">We build real estate systems that actually convert CRM setup, follow-up automation, showing booking, lead source integrations, and review collection.</p>
               <Link href="/contact" className="inline-flex items-center gap-2 bg-[#F8D000] text-[#0B1421] font-bold px-6 py-3 rounded-lg hover:bg-[#FFE44D] transition-all">
                 <Rocket className="w-4 h-4" />
                 Get Your Real Estate Setup
@@ -773,6 +719,7 @@ export default function GoHighLevelForRealEstateClient() {
                 <Link href="/blog/how-to-create-gohighlevel-snapshot" className="text-sm text-[#0E9BF0] hover:underline">How to Create and Use a GoHighLevel Snapshot →</Link>
                 <Link href="/blog/gohighlevel-pricing" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Pricing: All Plans Explained →</Link>
                 <Link href="/services/crm-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel CRM Setup Service →</Link>
+                <Link href="/services/gohighlevel-for-real-estate" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel for Real Estate Setup Service →</Link>
               </div>
             </div>
 

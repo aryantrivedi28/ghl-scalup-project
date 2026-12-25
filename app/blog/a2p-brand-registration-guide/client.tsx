@@ -22,7 +22,7 @@ import {
   Shield,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function A2PBrandRegistrationGuideClient() {
@@ -99,7 +99,7 @@ export default function A2PBrandRegistrationGuideClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-is', title: 'What Is A2P Brand Registration in GoHighLevel?' },

@@ -1,5 +1,5 @@
+// app/blog/test-gohighlevel-snapshot-before-client-launch/page.tsx
 import { Metadata } from 'next';
-import Script from 'next/script';
 import TestSnapshotBeforeLaunchClient from './client';
 
 const SLUG = 'test-gohighlevel-snapshot-before-client-launch';
@@ -9,14 +9,14 @@ const OG_IMAGE = `https://www.ghlscaleup.com/images/blog/${SLUG}-og.jpg`;
 export const metadata: Metadata = {
   title: 'How to Test a GoHighLevel Snapshot Before Client Launch',
   description:
-    'Loaded a GoHighLevel snapshot? Test workflows, forms, calendars, email, SMS and integrations in a new sub-account before your client goes live. Checklist inside.',
+    'Loaded a GoHighLevel snapshot? Test workflows, forms, calendars, email, SMS and integrations in a new sub-account before your client goes live. Checklist.',
   keywords:
     'test a GoHighLevel snapshot, GoHighLevel snapshot testing checklist, import snapshot in GoHighLevel, GoHighLevel sub-account setup, GoHighLevel test workflow, GoHighLevel snapshot QA, GoHighLevel sandbox, GoHighLevel snapshot retry, fix GoHighLevel snapshot',
   authors: [{ name: 'Radhika Agrawal' }],
   openGraph: {
     title: 'How to Test a GoHighLevel Snapshot Before Client Launch',
     description:
-      'Loaded a GoHighLevel snapshot? Test workflows, forms, calendars, email, SMS and integrations in a new sub-account before your client goes live. Checklist inside.',
+      'Loaded a GoHighLevel snapshot? Test workflows, forms, calendars, email, SMS and integrations in a new sub-account before your client goes live. Checklist.',
     type: 'article',
     url: CANONICAL,
     publishedTime: '2026-12-03T00:00:00Z',
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     site: '@ghlscaleup',
     title: 'How to Test a GoHighLevel Snapshot Before Client Launch',
     description:
-      'Loaded a GoHighLevel snapshot? Test workflows, forms, calendars, email, SMS and integrations in a new sub-account before your client goes live. Checklist inside.',
+      'Loaded a GoHighLevel snapshot? Test workflows, forms, calendars, email, SMS and integrations in a new sub-account before your client goes live. Checklist.',
     images: [OG_IMAGE],
   },
   alternates: { canonical: CANONICAL },
@@ -86,85 +86,79 @@ const FAQS = [
 ];
 
 export default function TestSnapshotBeforeLaunchPage() {
+  const articleSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline:
+      'How to Test a GoHighLevel Snapshot in a New Sub-Account Before a Client Uses It',
+    description:
+      'Loaded a GoHighLevel snapshot? Test workflows, forms, calendars, email, SMS and integrations in a new sub-account before your client goes live. Checklist inside.',
+    image: OG_IMAGE,
+    datePublished: '2026-12-03',
+    dateModified: '2026-12-03',
+    author: {
+      '@type': 'Person',
+      name: 'Radhika Agrawal',
+      jobTitle: 'VP Growth and Marketing',
+      worksFor: {
+        '@type': 'Organization',
+        name: 'GHL Scale Up',
+        url: 'https://www.ghlscaleup.com',
+      },
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'GHL Scale Up',
+      logo: {
+        '@type': 'ImageObject',
+        url: 'https://www.ghlscaleup.com/web-app-manifest-192x192.png',
+      },
+    },
+    articleSection: 'Tutorial',
+    keywords: [
+      'test a GoHighLevel snapshot',
+      'GoHighLevel snapshot testing checklist',
+      'import snapshot in GoHighLevel',
+      'GoHighLevel sub-account setup',
+      'GoHighLevel test workflow',
+    ],
+    mainEntityOfPage: { '@type': 'WebPage', '@id': CANONICAL },
+  };
+
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ghlscaleup.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.ghlscaleup.com/blog' },
+      { '@type': 'ListItem', position: 3, name: 'Test a GoHighLevel Snapshot Before Client Launch', item: CANONICAL },
+    ],
+  };
+
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: FAQS.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  };
+
   return (
     <>
-      <Script
-        id="blogposting-schema"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'BlogPosting',
-            headline:
-              'How to Test a GoHighLevel Snapshot in a New Sub-Account Before a Client Uses It',
-            description:
-              'Loaded a GoHighLevel snapshot? Test workflows, forms, calendars, email, SMS and integrations in a new sub-account before your client goes live. Checklist inside.',
-            image: OG_IMAGE,
-            datePublished: '2026-12-03',
-            dateModified: '2026-12-03',
-            author: {
-              '@type': 'Person',
-              name: 'Radhika Agrawal',
-              jobTitle: 'VP Growth and Marketing',
-              worksFor: {
-                '@type': 'Organization',
-                name: 'GHL Scale Up',
-                url: 'https://www.ghlscaleup.com',
-              },
-            },
-            publisher: {
-              '@type': 'Organization',
-              name: 'GHL Scale Up',
-              logo: {
-                '@type': 'ImageObject',
-                url: 'https://www.ghlscaleup.com/web-app-manifest-192x192.png',
-              },
-            },
-            articleSection: 'Tutorial',
-            keywords: [
-              'test a GoHighLevel snapshot',
-              'GoHighLevel snapshot testing checklist',
-              'import snapshot in GoHighLevel',
-              'GoHighLevel sub-account setup',
-              'GoHighLevel test workflow',
-            ],
-            mainEntityOfPage: { '@type': 'WebPage', '@id': CANONICAL },
-          }),
-        }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema).replace(/</g, '\\u003c') }}
       />
-
-      <Script
-        id="breadcrumb-schema"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'BreadcrumbList',
-            itemListElement: [
-              { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ghlscaleup.com/' },
-              { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.ghlscaleup.com/blog' },
-              { '@type': 'ListItem', position: 3, name: 'Test a GoHighLevel Snapshot Before Client Launch', item: CANONICAL },
-            ],
-          }),
-        }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema).replace(/</g, '\\u003c') }}
       />
-
-      <Script
-        id="faq-schema"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            mainEntity: FAQS.map((f) => ({
-              '@type': 'Question',
-              name: f.q,
-              acceptedAnswer: { '@type': 'Answer', text: f.a },
-            })),
-          }),
-        }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c') }}
       />
-
       <TestSnapshotBeforeLaunchClient />
     </>
   );

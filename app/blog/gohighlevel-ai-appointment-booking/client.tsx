@@ -16,7 +16,7 @@ import {
       Rocket,
       CalendarClock,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function AIAppointmentBookingClient() {
@@ -119,7 +119,7 @@ export default function AIAppointmentBookingClient() {
             }
       ];
 
-      useFaqSchema(faqs);
+    
 
       const tocItems = [
             { id: 'what-does-what', title: 'What Does What' },

@@ -25,7 +25,7 @@ import {
   Trophy,
   Search
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GoHighLevelPricingClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -115,7 +115,7 @@ export default function GoHighLevelPricingClient() {
     },
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'plans-side-by-side', title: '1. The Three GoHighLevel Plans Side-by-Side' },
@@ -216,7 +216,7 @@ export default function GoHighLevelPricingClient() {
           {/* H1 Headline */}
           <h1 className="text-[clamp(28px,6vw,46px)] font-extrabold leading-[1.2] md:leading-[1.15] text-white mb-4 md:mb-5 tracking-[-0.02em]">
             GoHighLevel Pricing 2026:<br />
-            <span className="text-[#F8D000]">All Plans, Real Costs & Hidden Fees Explained</span>
+            <span className="text-[#F8D000]">All Plans and Real Costs</span>
           </h1>
 
           {/* Author Byline */}
@@ -574,6 +574,10 @@ export default function GoHighLevelPricingClient() {
               → Need help setting up SaaS Mode correctly? <Link href="/contact" className="text-[#0E9BF0] hover:underline">Book a free call with GHL Scale Up</Link> we've built 200+ GHL systems including SaaS Mode setups.
             </p>
 
+            <p className="text-sm text-[#5C6880] leading-relaxed mb-6">
+              → For the full white-label setup walkthrough, including <Link href="/blog/gohighlevel-white-label" className="text-[#0E9BF0] hover:underline">white label pricing</Link> and what it includes, see our complete guide.
+            </p>
+
             {/* Section 5: Annual vs Monthly */}
             <h2 id="annual-vs-monthly" className="text-2xl md:text-3xl font-bold text-[#1C2E4A] mt-10 mb-4">
               5. Annual vs Monthly Billing The Savings Breakdown
@@ -764,6 +768,10 @@ export default function GoHighLevelPricingClient() {
               </table>
             </div>
 
+            <p className="text-sm text-[#5C6880] leading-relaxed mb-6">
+              Choosing the right plan is only half the job. Getting the CRM pipelines, workflows, and automations configured properly is what turns the subscription into ROI. See our <Link href="/services/crm-setup" className="text-[#0E9BF0] hover:underline">GoHighLevel CRM setup</Link> service for what a production-ready build looks like.
+            </p>
+
             <div className="bg-gradient-to-br from-[#1C2E4A] to-[#111E30] rounded-xl p-5 my-6 text-white">
               <div className="flex items-center gap-2 mb-3">
                 <Star className="w-5 h-5 text-[#F8D000]" />
@@ -794,7 +802,7 @@ export default function GoHighLevelPricingClient() {
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </Link>
                 <Link
-                  href="/services/saas-setup"
+                  href="/services/gohighlevel-saas-mode"
                   className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm text-white font-semibold px-6 py-2.5 rounded-lg hover:bg-white/20 transition-all border border-white/20 text-sm"
                 >
                   <Trophy className="w-4 h-4" />
@@ -851,7 +859,7 @@ export default function GoHighLevelPricingClient() {
                 <Link href="/blog/how-to-create-gohighlevel-snapshot" className="text-sm text-[#0E9BF0] hover:underline">How to Create and Use a GoHighLevel Snapshot →</Link>
                 <Link href="/blog/best-ghl-expert-agency" className="text-sm text-[#0E9BF0] hover:underline">Best GHL Expert Agency to Hire in 2026 →</Link>
                 <Link href="/services/crm-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel CRM Setup Service →</Link>
-                <Link href="/services/saas-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Mode Setup Service →</Link>
+                <Link href="/services/gohighlevel-saas-mode" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Mode Setup Service →</Link>
               </div>
             </div>
 

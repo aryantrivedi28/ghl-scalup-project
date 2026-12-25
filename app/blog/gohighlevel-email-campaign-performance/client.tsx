@@ -45,7 +45,7 @@ import {
   FileSpreadsheet,
   CopyCheck,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function EmailCampaignPerformanceClient() {
@@ -154,7 +154,7 @@ export default function EmailCampaignPerformanceClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'track', title: 'How Do I Track Email Campaign Performance in GoHighLevel?' },

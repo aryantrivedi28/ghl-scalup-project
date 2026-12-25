@@ -38,7 +38,7 @@ import {
   XCircle,
   AlertCircle,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function SyncGHLGoogleSheetsClient() {
@@ -139,7 +139,7 @@ export default function SyncGHLGoogleSheetsClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'quick-answer', title: 'Quick Answer' },

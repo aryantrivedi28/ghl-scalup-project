@@ -31,7 +31,7 @@ import {
   XCircle,
   AlertCircle,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function LawFirmLeadFollowUpClient() {
@@ -135,7 +135,7 @@ export default function LawFirmLeadFollowUpClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'introduction', title: 'Introduction: The Problem and the Short Answer' },

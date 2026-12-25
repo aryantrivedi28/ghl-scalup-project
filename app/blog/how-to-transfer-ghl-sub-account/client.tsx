@@ -46,7 +46,7 @@ import {
   Compass,
   BarChart3,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function HowToTransferGHLSubAccountClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -130,7 +130,7 @@ export default function HowToTransferGHLSubAccountClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-is-transfer', title: '1. What is a GoHighLevel sub-account transfer?' },

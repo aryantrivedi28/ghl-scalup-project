@@ -21,7 +21,7 @@ import {
   XCircle,
   Search
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GoHighLevelForDentistsClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -108,7 +108,7 @@ export default function GoHighLevelForDentistsClient() {
     },
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'two-system-model', title: '1. How Does GoHighLevel Fit Into a Dental Practice? (The Two-System Model)' },
@@ -172,7 +172,7 @@ export default function GoHighLevelForDentistsClient() {
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
           <Link href="/blog" className="hover:text-[#0E9BF0] transition-colors">Blog</Link>
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
-          <span className="text-[#1A2236] font-medium">GoHighLevel for Dentists 2026</span>
+          <span className="text-[#1A2236] font-medium">GoHighLevel for Dentists: 2026 Guide for Dental Practices</span>
         </div>
       </nav>
 
@@ -193,7 +193,7 @@ export default function GoHighLevelForDentistsClient() {
           {/* H1 Headline */}
           <h1 className="text-[clamp(28px,6vw,46px)] font-extrabold leading-[1.2] md:leading-[1.15] text-white mb-4 md:mb-5 tracking-[-0.02em]">
             GoHighLevel for Dentists:<br />
-            <span className="text-[#F8D000]">Complete 2026 Guide for Dental Practices</span>
+            <span className="text-[#F8D000]">2026 Guide for Dental Practices</span>
           </h1>
 
           {/* Author Byline */}

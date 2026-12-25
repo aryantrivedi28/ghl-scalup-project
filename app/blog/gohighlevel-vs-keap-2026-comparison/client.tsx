@@ -24,7 +24,7 @@ import {
   Info,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function GoHighLevelVsKeapClient() {
@@ -103,7 +103,7 @@ export default function GoHighLevelVsKeapClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'business-type', title: '1. Which Platform Fits Your Business Type?' },

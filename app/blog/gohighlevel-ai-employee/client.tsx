@@ -33,7 +33,7 @@ import {
   Facebook,
   AlertCircle
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GoHighLevelAIEmployeeClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -170,7 +170,7 @@ export default function GoHighLevelAIEmployeeClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-is-ai-employee', title: '1. What Is GoHighLevel AI Employee?' },

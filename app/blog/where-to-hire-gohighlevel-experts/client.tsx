@@ -31,7 +31,6 @@ import {
   XCircle,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
 import Image from 'next/image';
 
 export default function WhereToHireGHLExpertsClient() {
@@ -132,7 +131,6 @@ export default function WhereToHireGHLExpertsClient() {
     }
   ];
 
-  useFaqSchema(faqs);
 
   const tocItems = [
     { id: 'what-expert-does', title: 'What a GoHighLevel Expert Actually Does' },
@@ -202,7 +200,7 @@ export default function WhereToHireGHLExpertsClient() {
     { need: 'Need migration', look: 'platform-specific migration experience and a no-downtime process.', link: '/services/migration', linkText: 'GoHighLevel migration' },
     { need: 'Need integrations', look: 'actual API and webhook work, not just "connects to Zapier."', link: '/services/integrations', linkText: 'integrations & API development' },
     { need: 'Need AI voice or chat', look: 'configured, live examples, not a generic capability claim.', link: '/services/ai-voice-agent', linkText: 'AI voice agent' },
-    { need: 'Need white-label SaaS', look: 'SaaS Mode, sub-account architecture and billing experience specifically, which is a narrower skill than general GHL setup.', link: '/services/saas-setup', linkText: 'white-label SaaS setup' }
+    { need: 'Need white-label SaaS', look: 'SaaS Mode, sub-account architecture and billing experience specifically, which is a narrower skill than general GHL setup.', link: '/services/gohighlevel-saas-mode', linkText: 'white-label SaaS setup' }
   ];
 
   const redFlags = [
@@ -653,7 +651,7 @@ export default function WhereToHireGHLExpertsClient() {
               When You Need a Full Implementation Team
             </h2>
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-6">
-              If what you actually need spans several of the areas above, CRM architecture plus automation plus AI or integrations, that points toward the agency side of the freelancer-vs-agency decision covered earlier, rather than piecing it together across several individual hires. That is the scope covered by <Link href="/services/hire-gohighlevel-experts" className="text-[#0E9BF0] hover:underline">hiring a GoHighLevel expert team</Link>, which walks through what a full engagement includes and how the process runs end to end.
+              If what you actually need spans several of the areas above, CRM architecture plus automation plus AI or integrations, that points toward the agency side of the freelancer-vs-agency decision covered earlier, rather than piecing it together across several individual hires. That is the scope covered by <Link href="/services/hire-gohighlevel-experts" className="text-[#0E9BF0] hover:underline">hire GoHighLevel experts</Link>, which walks through what a full engagement includes and how the process runs end to end.
             </p>
 
             {/* Section: FAQ */}
@@ -705,7 +703,7 @@ export default function WhereToHireGHLExpertsClient() {
                 <Link href="/blog/what-is-gohighlevel" className="text-sm text-[#0E9BF0] hover:underline">What Is GoHighLevel? Complete 2026 Guide →</Link>
                 <Link href="/services/crm-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel CRM Setup Service →</Link>
                 <Link href="/services/workflow-automation" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Workflow Automation Service →</Link>
-                <Link href="/services/saas-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Mode Setup Service →</Link>
+                <Link href="/services/gohighlevel-saas-mode" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Mode Setup Service →</Link>
               </div>
             </div>
 

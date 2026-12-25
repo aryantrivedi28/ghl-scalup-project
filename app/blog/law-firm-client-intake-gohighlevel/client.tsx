@@ -36,7 +36,7 @@ import {
   Bot,
   ListChecks,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function LawFirmClientIntakeClient() {
@@ -150,7 +150,7 @@ export default function LawFirmClientIntakeClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-is-lead-capture', title: 'What Is Lead Capture and Client Intake for a Law Firm?' },

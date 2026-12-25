@@ -78,7 +78,7 @@ import {
   Video,
   Ticket
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GoHighLevelSaaSModeSetupClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -164,7 +164,7 @@ export default function GoHighLevelSaaSModeSetupClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-is-saas-mode', title: '1. What Is GoHighLevel SaaS Mode, in Plain English?' },
@@ -634,7 +634,7 @@ export default function GoHighLevelSaaSModeSetupClient() {
               <p className="text-sm text-white/80 leading-relaxed mb-3">
                 GHL Scale Up sets up the whole thing, plan, Stripe, domain, snapshot, and the full SaaS Mode engine, in 5 to 7 business days.
               </p>
-              <Link href="/services/saas-setup" className="inline-flex items-center gap-2 bg-[#F8D000] text-[#0B1421] font-bold px-5 py-2.5 rounded-lg hover:bg-[#FFE44D] transition-all text-sm">
+              <Link href="/services/gohighlevel-saas-mode" className="inline-flex items-center gap-2 bg-[#F8D000] text-[#0B1421] font-bold px-5 py-2.5 rounded-lg hover:bg-[#FFE44D] transition-all text-sm">
                 See the SaaS Setup Service →
                 <ArrowRight className="w-4 h-4" />
               </Link>
@@ -793,7 +793,7 @@ export default function GoHighLevelSaaSModeSetupClient() {
               <p className="text-sm text-white/80 leading-relaxed mb-3">
                 GHL Scale Up builds the full 10-step GoHighLevel SaaS Mode setup and runs the test for you. Live in 5 to 7 business days.
               </p>
-              <Link href="/services/saas-setup" className="inline-flex items-center gap-2 bg-[#F8D000] text-[#0B1421] font-bold px-5 py-2.5 rounded-lg hover:bg-[#FFE44D] transition-all text-sm">
+              <Link href="/services/gohighlevel-saas-mode" className="inline-flex items-center gap-2 bg-[#F8D000] text-[#0B1421] font-bold px-5 py-2.5 rounded-lg hover:bg-[#FFE44D] transition-all text-sm">
                 See the SaaS Setup Service →
                 <ArrowRight className="w-4 h-4" />
               </Link>
@@ -1136,7 +1136,7 @@ export default function GoHighLevelSaaSModeSetupClient() {
                 <Link href="/blog/how-to-create-gohighlevel-snapshot" className="text-sm text-[#0E9BF0] hover:underline">How to Create a GoHighLevel Snapshot →</Link>
                 <Link href="/blog/gohighlevel-pricing" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Pricing: All Plans Explained →</Link>
                 <Link href="/blog/gohighlevel-for-agencies" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel for Agencies: The Complete 2026 Guide →</Link>
-                <Link href="/services/saas-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Setup Service →</Link>
+                <Link href="/services/gohighlevel-saas-mode" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Setup Service →</Link>
               </div>
             </div>
 

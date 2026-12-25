@@ -183,7 +183,7 @@ export default function WhatIsGoHighLevelClient() {
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
           <Link href="/blog" className="hover:text-[#0E9BF0] transition-colors">Blog</Link>
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
-          <span className="text-[#1A2236] font-medium">What Is GoHighLevel? Complete Guide 2026</span>
+          <span className="text-[#1A2236] font-medium">What Is GoHighLevel? Complete 2026 Guide for Agencies</span>
         </div>
       </nav>
 
@@ -203,7 +203,7 @@ export default function WhatIsGoHighLevelClient() {
           {/* H1 Headline */}
           <h1 className="text-[clamp(28px,6vw,46px)] font-extrabold leading-[1.2] md:leading-[1.15] text-white mb-4 md:mb-5 tracking-[-0.02em]">
             What Is GoHighLevel?<br />
-            <span className="text-[#F8D000]">The Complete Guide for 2026</span>
+            <span className="text-[#F8D000]">Complete 2026 Guide for Agencies</span>
           </h1>
 
           {/* Author Byline */}
@@ -597,6 +597,10 @@ export default function WhatIsGoHighLevelClient() {
               </p>
             </div>
 
+            <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-6">
+              If you want the CRM, pipelines, and automations configured correctly from day one rather than built ad hoc, our <Link href="/services/crm-setup" className="text-[#0E9BF0] hover:underline">GoHighLevel CRM setup</Link> service covers the whole build.
+            </p>
+
             {/* Section 5: GoHighLevel Pricing */}
             <h2 id="pricing" className="text-2xl md:text-3xl font-bold text-[#1C2E4A] mt-10 mb-4">
               5. GoHighLevel Pricing All 3 Plans
@@ -789,6 +793,7 @@ export default function WhatIsGoHighLevelClient() {
               <div className="flex flex-wrap gap-3">
                 <Link href="/blog/gohighlevel-pricing" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Pricing: All Plans Explained →</Link>
                 <Link href="/blog/gohighlevel-vs-hubspot" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel vs HubSpot: Honest Comparison →</Link>
+                <Link href="/services/crm-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel CRM Setup Service →</Link>
               </div>
             </div>
 

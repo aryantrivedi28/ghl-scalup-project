@@ -3,7 +3,7 @@ import Script from 'next/script';
 import CostToHireExpertClient from './client';
 
 export const metadata: Metadata = {
-  title: 'GoHighLevel Expert Cost in 2027: Pricing, Scope and Quotes',
+  title: 'GoHighLevel Expert Cost in 2026: Pricing, Scope and Quotes',
 
   description:
     'What decides the cost of hiring a GoHighLevel expert: pricing models, scope, extra costs and how to compare quotes. Prices checked November 2026.',
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   authors: [{ name: 'GHL Scale Up Team' }],
 
   openGraph: {
-    title: 'How Much Does It Cost to Hire a GoHighLevel Expert in 2027?',
+    title: 'How Much Does It Cost to Hire a GoHighLevel Expert in 2026?',
 
     description:
       'What decides the cost of hiring a GoHighLevel expert: pricing models, scope, extra costs and how to compare quotes. Prices checked November 2026.',
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
         url: 'https://www.ghlscaleup.com/images/blog/how-much-does-it-cost-to-hire-a-gohighlevel-expert-og.jpg',
         width: 1200,
         height: 630,
-        alt: 'How Much Does It Cost to Hire a GoHighLevel Expert in 2027?',
+        alt: 'How Much Does It Cost to Hire a GoHighLevel Expert in 2026?',
       },
     ],
   },
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
 
     site: '@ghlscaleup',
 
-    title: 'How Much Does It Cost to Hire a GoHighLevel Expert in 2027?',
+    title: 'How Much Does It Cost to Hire a GoHighLevel Expert in 2026?',
 
     description:
       'What decides the cost of hiring a GoHighLevel expert: pricing models, scope, extra costs and how to compare quotes. Prices checked November 2026.',
@@ -79,7 +79,7 @@ export default function CostToHireExpertPage() {
             '@type': 'Article',
 
             headline:
-              'How Much Does It Cost to Hire a GoHighLevel Expert in 2027?',
+              'How Much Does It Cost to Hire a GoHighLevel Expert in 2026?',
 
             description:
               'What decides the cost of hiring a GoHighLevel expert: pricing models, scope, extra costs and how to compare quotes. Prices checked November 2026.',
@@ -213,7 +213,8 @@ export default function CostToHireExpertPage() {
         }}
       />
 
-      <CostToHireExpertClient />      {/* Breadcrumb schema */}
+      <CostToHireExpertClient />
+      {/* Breadcrumb schema */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

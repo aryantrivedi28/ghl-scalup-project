@@ -13,7 +13,7 @@ import {
   Rocket,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -109,7 +109,7 @@ export default function GoHighLevelEcommerceReviewAutomationClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-review-means', title: 'What a "Review" Means in GoHighLevel: Three Requests Living in Two Systems' },

@@ -12,7 +12,7 @@ import {
   Rocket,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -110,7 +110,7 @@ export default function GoHighLevelAbandonedCheckoutClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-is-abandoned-checkout', title: 'What Is an Abandoned Checkout in GoHighLevel?' },
@@ -190,7 +190,7 @@ export default function GoHighLevelAbandonedCheckoutClient() {
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
           <Link href="/blog" className="hover:text-[#0E9BF0] transition-colors">Blog</Link>
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
-          <span className="text-[#1A2236] font-medium">GoHighLevel Abandoned Checkout Automation: Recover Ecommerce Sales</span>
+          <span className="text-[#1A2236] font-medium">GoHighLevel Abandoned Checkout Automation to Recover Sales</span>
         </div>
       </nav>
 
@@ -208,8 +208,8 @@ export default function GoHighLevelAbandonedCheckoutClient() {
           </div>
 
           <h1 className="text-[clamp(28px,6vw,46px)] font-extrabold leading-[1.2] md:leading-[1.15] text-white mb-4 md:mb-5 tracking-[-0.02em]">
-            GoHighLevel Abandoned Checkout Automation:<br />
-            <span className="text-[#F8D000]">How to Recover Ecommerce Sales</span>
+            GoHighLevel Abandoned Checkout Automation<br />
+            <span className="text-[#F8D000]">to Recover Sales</span>
           </h1>
 
           <div className="flex items-center gap-3 mb-6">
@@ -710,6 +710,10 @@ export default function GoHighLevelAbandonedCheckoutClient() {
               This setup tends to make sense when abandoned checkout recovery needs to connect to broader CRM and workflow activity already happening in GoHighLevel when the same contact's checkout abandonment should also update a pipeline, trigger a sales follow-up, or feed into segmentation the business already relies on GoHighLevel for. It also fits well when Shopify or the native Store is already the ecommerce source and the business wants recovery, CRM and other automation in one platform rather than a separate dedicated tool.
             </p>
 
+            <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
+              If you want the abandoned checkout workflow built correctly trigger configuration, Goal Event setup, duplicate prevention, and full QA our <Link href="/services/crm-setup" className="text-[#0E9BF0] hover:underline">GoHighLevel CRM setup</Link> service covers the whole build.
+            </p>
+
             {/* Section: When Not to Use */}
             <h2 id="when-not-to-use" className="text-2xl md:text-3xl font-bold text-[#1C2E4A] mt-10 mb-4">
               When You Might Not Need GoHighLevel for Abandoned Checkout Recovery
@@ -759,6 +763,7 @@ export default function GoHighLevelAbandonedCheckoutClient() {
                 <Link href="/blog/gohighlevel-enrollment-history-execution-logs" className="text-sm text-[#0E9BF0] hover:underline">Enrollment History and Execution Logs Guide →</Link>
                 <Link href="/blog/gohighlevel-workflow-triggered-not-working" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Workflow Triggered but Not Working →</Link>
                 <Link href="/blog/gohighlevel-workflow-reentry" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Workflow Re-Entry →</Link>
+                <Link href="/services/crm-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel CRM Setup Service →</Link>
               </div>
             </div>
 

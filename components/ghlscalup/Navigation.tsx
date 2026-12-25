@@ -77,7 +77,7 @@ const Navigation = () => {
     { icon: Phone, iconBg: 'blue', title: 'AI Voice Agent & Call Handling', desc: '24/7 AI receptionist, missed-call text-back', link: '/services/ai-voice-agent' },
     { icon: Calendar, iconBg: 'green', title: 'Calendar & Booking Setup', desc: 'Scheduling, reminders, round-robin', link: '/services/calendar-booking' },
     { icon: Star, iconBg: 'yellow', title: 'Reputation & Review Management', desc: 'Automated review requests, monitoring', link: '/services/reputation-management' },
-    { icon: Settings, iconBg: 'blue', title: 'White-Label SaaS Setup', desc: 'Branded domains, snapshots, billing', link: '/services/saas-setup' },
+    { icon: Settings, iconBg: 'blue', title: 'White-Label SaaS Setup', desc: 'Branded domains, snapshots, billing', link: '/services/gohighlevel-saas-mode' },
     { icon: LinkIcon, iconBg: 'green', title: 'Integrations & API Development', desc: 'Zapier, Make, Stripe, webhooks', link: '/services/integrations' },
     { icon: BarChart, iconBg: 'yellow', title: 'Reporting & Dashboards', desc: 'Custom analytics, pipeline tracking', link: '/services/reporting' },
     // { icon: GraduationCap, iconBg: 'green', title: 'Membership & Course Sites', desc: 'Online courses, gated content, drip', link: '/services/membership-sites' },

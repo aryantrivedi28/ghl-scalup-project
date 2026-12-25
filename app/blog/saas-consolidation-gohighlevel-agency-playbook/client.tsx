@@ -83,7 +83,7 @@ import {
   Search,
   Facebook
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function SaaSConsolidationPlaybookClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -163,7 +163,7 @@ export default function SaaSConsolidationPlaybookClient() {
     },
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'saas-sprawl', title: '1. What Is SaaS Sprawl, and Why Does It Matter for Agencies Specifically?' },
@@ -686,7 +686,7 @@ export default function SaaSConsolidationPlaybookClient() {
                 <Link href="/contact" className="text-[#0E9BF0] hover:underline ml-1">book a free strategy call at ghlscaleup.com/contact →</Link>
               </p>
               <p className="text-sm text-white/60 leading-relaxed mt-3">
-                Our full <Link href="/services/saas-setup" className="text-[#0E9BF0] hover:underline">GoHighLevel SaaS setup service →</Link> covers the technical build and the pricing strategy together.
+                Our full <Link href="/services/gohighlevel-saas-mode" className="text-[#0E9BF0] hover:underline">GoHighLevel SaaS setup service →</Link> covers the technical build and the pricing strategy together.
               </p>
             </div>
 
@@ -753,7 +753,7 @@ export default function SaaSConsolidationPlaybookClient() {
                 <Link href="/blog/gohighlevel-saas-mode-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Mode: Complete Setup Guide →</Link>
                 <Link href="/blog/ghl-white-label-saas-guide" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel White Label SaaS: Business Model Guide →</Link>
                 <Link href="/blog/gohighlevel-pricing" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Pricing: All Plans Explained →</Link>
-                <Link href="/services/saas-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Setup Service →</Link>
+                <Link href="/services/gohighlevel-saas-mode" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Setup Service →</Link>
               </div>
             </div>
 

@@ -11,52 +11,19 @@ import {
   Twitter,
   BookOpen,
   Zap,
-  Shield,
   DollarSign,
-  Users,
-  Building2,
-  Calendar,
   MessageCircle,
   Phone,
-  Layout,
-  GitBranch,
   Sparkles,
   Award,
-  TrendingUp,
   Star,
-  AlertTriangle,
-  Server,
-  Globe,
-  CreditCard,
-  Smartphone,
-  Briefcase,
   Rocket,
-  Cloud,
-  Database,
-  Clock,
-  Mail,
-  GraduationCap,
-  Heart,
   Target,
-  FileText,
-  Compass,
-  GitCompare,
   BarChart3,
-  Mailbox,
-  Stethoscope,
-  Activity,
-  CalendarDays,
   XCircle,
-  Layers,
   Workflow,
-  Headphones,
   HeartHandshake,
-  Search,
-  Trophy,
-  Timer,
-  GitMerge
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
 
 export default function WhyAgenciesSwitchingToGHLClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -133,7 +100,6 @@ export default function WhyAgenciesSwitchingToGHLClient() {
     },
   ];
 
-  useFaqSchema(faqs);
 
   const tocItems = [
     { id: 'tool-consolidation', title: '1. What Is the Tool Consolidation Problem Agencies Are Trying to Solve?' },

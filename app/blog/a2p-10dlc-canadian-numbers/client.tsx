@@ -79,7 +79,7 @@ import {
   TrendingDown,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function A2P10DLCCanadianNumbersClient() {
@@ -191,7 +191,7 @@ export default function A2P10DLCCanadianNumbersClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'quick-answer', title: 'Quick Answer' },

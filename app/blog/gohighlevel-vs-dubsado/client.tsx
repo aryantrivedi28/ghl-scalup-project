@@ -14,7 +14,7 @@ import {
       Image as ImageIcon,
       ExternalLink,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -122,7 +122,7 @@ export default function GoHighLevelVsDubsadoClient() {
             }
       ];
 
-      useFaqSchema(faqs);
+    
 
       const tocItems = [
             { id: 'short-answer', title: 'The Short Answer' },

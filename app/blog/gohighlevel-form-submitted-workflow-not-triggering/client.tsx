@@ -97,7 +97,7 @@ import {
   Send,
   Inbox,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -191,7 +191,7 @@ export default function GoHighLevelFormSubmittedWorkflowNotTriggeringClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'quick-answer', title: 'Quick Answer' },

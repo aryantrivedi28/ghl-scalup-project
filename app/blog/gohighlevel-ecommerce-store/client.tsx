@@ -17,7 +17,7 @@ import {
   Image as ImageIcon,
   Link2,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -134,7 +134,7 @@ export default function GoHighLevelEcommerceStoreClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-is-ecommerce-store', title: 'What Is the GoHighLevel Ecommerce Store?' },

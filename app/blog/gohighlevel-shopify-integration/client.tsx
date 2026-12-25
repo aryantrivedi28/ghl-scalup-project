@@ -12,7 +12,7 @@ import {
   Rocket,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -112,7 +112,7 @@ export default function GoHighLevelShopifyIntegrationClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-is-integration', title: 'What Is the GoHighLevel Shopify Integration?' },
@@ -189,7 +189,7 @@ export default function GoHighLevelShopifyIntegrationClient() {
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
           <Link href="/blog" className="hover:text-[#0E9BF0] transition-colors">Blog</Link>
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
-          <span className="text-[#1A2236] font-medium">GoHighLevel Shopify Integration: What It Syncs & How It Works</span>
+          <span className="text-[#1A2236] font-medium">GoHighLevel Shopify Integration: What Syncs and How</span>
         </div>
       </nav>
 
@@ -208,7 +208,7 @@ export default function GoHighLevelShopifyIntegrationClient() {
 
           <h1 className="text-[clamp(28px,6vw,46px)] font-extrabold leading-[1.2] md:leading-[1.15] text-white mb-4 md:mb-5 tracking-[-0.02em]">
             GoHighLevel Shopify Integration:<br />
-            <span className="text-[#F8D000]">What It Syncs, How It Works & What You Can Automate</span>
+            <span className="text-[#F8D000]">What Syncs and How</span>
           </h1>
 
           <div className="flex items-center gap-3 mb-6">

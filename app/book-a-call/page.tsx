@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: 'Book a Free GoHighLevel Strategy Call | GHL Scale Up',
   description:
-    'Book a free 45-minute GoHighLevel strategy call. Discuss your GHL setup, automation, or VA needs. Fixed price agreed before work starts. No commitment required.',
+    'Book a free 45-minute GoHighLevel strategy call. Discuss your GHL setup, automation, or VA needs. Fixed price agreed before work starts. No commitment needed.',
   alternates: {
     canonical: PAGE_URL,
   },

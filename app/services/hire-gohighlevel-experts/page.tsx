@@ -192,7 +192,7 @@ export default async function HireExpertsPage() {
       icon: Layers,
       title: 'Scale GHL into SaaS',
       description: 'Snapshots → SaaS Mode → billing → client provisioning.',
-      link: '/services/saas-setup',
+      link: '/services/gohighlevel-saas-mode',
     },
     {
       icon: Search,

@@ -60,7 +60,7 @@ import {
   AlertCircle,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function BestGHLAgencyClient() {
@@ -158,7 +158,7 @@ export default function BestGHLAgencyClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'methodology', title: 'How We Evaluated These Agencies' },

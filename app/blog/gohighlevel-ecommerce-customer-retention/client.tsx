@@ -12,7 +12,7 @@ import {
   Rocket,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -109,7 +109,7 @@ export default function GoHighLevelEcommerceCustomerRetentionClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-is-retention', title: 'What Is Ecommerce Customer Retention in GoHighLevel?' },

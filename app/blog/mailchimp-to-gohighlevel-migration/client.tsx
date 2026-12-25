@@ -23,7 +23,7 @@ import {
   Workflow,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function MailchimpToGoHighLevelMigrationClient() {
@@ -106,7 +106,7 @@ export default function MailchimpToGoHighLevelMigrationClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'why-migrate', title: 'Why Do Businesses Migrate From Mailchimp to GoHighLevel?' },

@@ -25,7 +25,7 @@ import {
   Info,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
 import Image from 'next/image';
@@ -108,7 +108,7 @@ export default function SalesforceToGoHighLevelMigrationClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'why-migrate', title: '1. Why Do Businesses Migrate from Salesforce to GoHighLevel?' },

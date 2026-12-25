@@ -81,7 +81,7 @@ import {
   TrendingDown,
   AlertTriangle
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GoHighLevelForNonprofitsClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -169,7 +169,7 @@ export default function GoHighLevelForNonprofitsClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'nonprofit-plan', title: '1. Does GoHighLevel have a nonprofit plan or discount?' },
@@ -228,7 +228,7 @@ export default function GoHighLevelForNonprofitsClient() {
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
           <Link href="/blog" className="hover:text-[#0E9BF0] transition-colors">Blog</Link>
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
-          <span className="text-[#1A2236] font-medium">GoHighLevel for Nonprofits</span>
+          <span className="text-[#1A2236] font-medium">GoHighLevel for Nonprofits: Donors and Fundraising (2026)</span>
         </div>
       </nav>
 
@@ -249,7 +249,7 @@ export default function GoHighLevelForNonprofitsClient() {
           {/* H1 Headline */}
           <h1 className="text-[clamp(28px,6vw,46px)] font-extrabold leading-[1.2] md:leading-[1.15] text-white mb-4 md:mb-5 tracking-[-0.02em]">
             GoHighLevel for Nonprofits:<br />
-            <span className="text-[#F8D000]">Donor Management and Fundraising Automation (2026)</span>
+            <span className="text-[#F8D000]">Donors and Fundraising (2026)</span>
           </h1>
 
           {/* Author Byline */}
@@ -402,7 +402,7 @@ export default function GoHighLevelForNonprofitsClient() {
                 <strong className="text-white">🌟 Ready to consolidate your nonprofit's tools into one system?</strong>
               </p>
               <p className="text-white/60 text-sm mb-4 max-w-lg mx-auto">
-                We build systems that let small teams do more — donor CRM, automated thank-you sequences, recurring donation setup, volunteer coordination, and campaign funnels.
+                We build systems that let small teams do more donor CRM, automated thank-you sequences, recurring donation setup, volunteer coordination, and campaign funnels.
               </p>
               <Link href="/contact" className="inline-flex items-center gap-2 bg-[#F8D000] text-[#0B1421] font-bold px-6 py-3 rounded-lg hover:bg-[#FFE44D] transition-all">
                 Book a Free Strategy Call

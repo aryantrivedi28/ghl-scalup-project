@@ -30,7 +30,7 @@ import {
   ExternalLink,
   MessagesSquare
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function ConversationAIDataStorageClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -100,7 +100,7 @@ export default function ConversationAIDataStorageClient() {
     },
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-it-does', title: '1. What GoHighLevel Conversation AI Does (and Doesn\'t) Save' },

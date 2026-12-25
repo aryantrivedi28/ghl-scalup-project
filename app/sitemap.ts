@@ -232,7 +232,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     // {
-    //   url: `${baseUrl}/services/saas-setup`,
+    //   url: `${baseUrl}/services/gohighlevel-saas-mode`,
     //   lastModified: currentDate,
     //   changeFrequency: 'monthly',
     //   priority: 0.8,

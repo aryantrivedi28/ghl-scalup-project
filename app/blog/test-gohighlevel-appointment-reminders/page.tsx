@@ -1,5 +1,5 @@
+// app/blog/test-gohighlevel-appointment-reminders/page.tsx
 import { Metadata } from 'next';
-import Script from 'next/script';
 import TestGHLAppointmentRemindersClient from './client';
 
 const SLUG = 'test-gohighlevel-appointment-reminders';
@@ -52,73 +52,56 @@ export const metadata: Metadata = {
 };
 
 export default function TestGHLAppointmentRemindersPage() {
+  const articleSchema = {
+    '@type': 'BlogPosting',
+    headline:
+      'How to Run a Test Booking in GoHighLevel and Check Reminders Reach the Right Contact',
+    description:
+      'Run a safe test booking in GoHighLevel, confirm the appointment is on the right contact, and prove each reminder was sent, accepted and received.',
+    url: CANONICAL,
+    mainEntityOfPage: CANONICAL,
+    datePublished: '2026-12-14',
+    dateModified: '2026-12-14',
+    author: {
+      '@type': 'Person',
+      name: 'Radhika Agrawal',
+      jobTitle: 'VP Growth and Marketing',
+      worksFor: {
+        '@type': 'Organization',
+        name: 'GHL Scale Up',
+        url: 'https://www.ghlscaleup.com/',
+      },
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'GHL Scale Up',
+      url: 'https://www.ghlscaleup.com/',
+      logo: { '@type': 'ImageObject', url: SITE_LOGO },
+    },
+    image: OG_IMAGE,
+    about: ['GoHighLevel', 'Appointment reminders', 'Workflow testing'],
+  };
+
+  const breadcrumbSchema = {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ghlscaleup.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.ghlscaleup.com/blog' },
+      { '@type': 'ListItem', position: 3, name: 'Test GoHighLevel Appointment Reminders', item: CANONICAL },
+    ],
+  };
+
   return (
     <>
-      {/* Part C @graph: BlogPosting + BreadcrumbList. No FAQPage, no HowTo, no ratings. */}
-      <Script
-        id="schema-graph"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             '@context': 'https://schema.org',
-            '@graph': [
-              {
-                '@type': 'BlogPosting',
-                headline:
-                  'How to Run a Test Booking in GoHighLevel and Check Reminders Reach the Right Contact',
-                description:
-                  'Run a safe test booking in GoHighLevel, confirm the appointment is on the right contact, and prove each reminder was sent, accepted and received.',
-                url: CANONICAL,
-                mainEntityOfPage: CANONICAL,
-                datePublished: '2026-12-14',
-                dateModified: '2026-12-14',
-                author: {
-                  '@type': 'Person',
-                  name: 'Radhika Agrawal',
-                  jobTitle: 'VP Growth and Marketing',
-                  worksFor: {
-                    '@type': 'Organization',
-                    name: 'GHL Scale Up',
-                    url: 'https://www.ghlscaleup.com/',
-                  },
-                },
-                publisher: {
-                  '@type': 'Organization',
-                  name: 'GHL Scale Up',
-                  url: 'https://www.ghlscaleup.com/',
-                  logo: { '@type': 'ImageObject', url: SITE_LOGO },
-                },
-                image: OG_IMAGE,
-                about: ['GoHighLevel', 'Appointment reminders', 'Workflow testing'],
-              },
-              {
-                '@type': 'BreadcrumbList',
-                itemListElement: [
-                  {
-                    '@type': 'ListItem',
-                    position: 1,
-                    name: 'Home',
-                    item: 'https://www.ghlscaleup.com/',
-                  },
-                  {
-                    '@type': 'ListItem',
-                    position: 2,
-                    name: 'Blog',
-                    item: 'https://www.ghlscaleup.com/blog',
-                  },
-                  {
-                    '@type': 'ListItem',
-                    position: 3,
-                    name: 'Test GoHighLevel Appointment Reminders',
-                    item: CANONICAL,
-                  },
-                ],
-              },
-            ],
-          }),
+            '@graph': [articleSchema, breadcrumbSchema],
+          }).replace(/</g, '\\u003c'),
         }}
       />
-
       <TestGHLAppointmentRemindersClient />
     </>
   );

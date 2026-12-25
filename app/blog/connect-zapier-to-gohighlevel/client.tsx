@@ -77,7 +77,7 @@ import {
   Info,
   Link as LinkIcon
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function ConnectZapierToGoHighLevelClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -163,7 +163,7 @@ export default function ConnectZapierToGoHighLevelClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'can-zapier-connect', title: 'Can Zapier Connect to GoHighLevel?' },
@@ -700,9 +700,7 @@ export default function ConnectZapierToGoHighLevelClient() {
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
               <strong className="text-[#1A2236]">Direct API integration.</strong> GoHighLevel's REST API gives programmatic access to contacts, opportunities, pipelines, and more, for teams building custom applications or handling data volume and logic complexity that a no-code tool isn't built for. This is meaningfully more technical — it requires developer resources — and it's the right call when the automation needs conditional logic, error handling, or data transformation beyond what Zapier's Paths and Filters features comfortably support.
             </p>
-            <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
-              If your team can build and maintain custom integrations, GHL Scale Up's <Link href="/services/integrations" className="text-[#0E9BF0] hover:underline">integrations and API service</Link> covers exactly this territory — connecting GoHighLevel to Zapier, Make, Stripe, and custom webhook-based systems for cases that outgrow a simple no-code Zap.
-            </p>
+            If your team can build and maintain custom integrations, GHL Scale Up's <Link href="/services/integrations" className="text-[#0E9BF0] hover:underline">GoHighLevel integration services</Link> covers exactly this territory — connecting GoHighLevel to Zapier, Make, Stripe, and custom webhook-based systems for cases that outgrow a simple no-code Zap.
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
               The practical rule: start with the native Zapier connector. Move to webhooks when you need real-time speed or hit a trigger Zapier doesn't support. Move to the API when you need logic a no-code tool genuinely can't express.
             </p>

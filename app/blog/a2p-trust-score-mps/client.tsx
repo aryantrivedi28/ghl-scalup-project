@@ -25,7 +25,7 @@ import {
   FileCheck,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function A2PTrustScoreMPSClient() {
@@ -141,7 +141,7 @@ export default function A2PTrustScoreMPSClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-is-trust-score', title: 'What Is an A2P Trust Score?' },

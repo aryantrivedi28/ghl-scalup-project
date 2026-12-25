@@ -42,7 +42,7 @@ import {
   Compass,
   Database,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -145,7 +145,7 @@ export default function ConnectClickUpToGoHighLevelClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'can-you-integrate', title: 'Can You Integrate ClickUp With GoHighLevel?' },

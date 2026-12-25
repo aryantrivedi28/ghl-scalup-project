@@ -18,7 +18,7 @@ import {
   Info,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function A2PCampaignRegistrationGuideClient() {
@@ -93,7 +93,7 @@ export default function A2PCampaignRegistrationGuideClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-is-campaign', title: 'What A2P Campaign Registration Is and How It Differs From Brand Registration' },

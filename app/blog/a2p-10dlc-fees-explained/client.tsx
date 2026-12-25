@@ -22,7 +22,7 @@ import {
   DollarSign,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function A2P10DLCFeesExplainedClient() {
@@ -96,7 +96,7 @@ export default function A2P10DLCFeesExplainedClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'how-structured', title: 'How A2P 10DLC Costs Are Structured' },

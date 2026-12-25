@@ -81,7 +81,7 @@ import {
       GitPullRequest,
       GitFork,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -174,7 +174,7 @@ export default function GoHighLevelWorkflowReentryClient() {
             }
       ];
 
-      useFaqSchema(faqs);
+    
 
       const tocItems = [
             { id: 'start-here', title: 'Start Here: Why Didn\'t the Contact Enter Again?' },

@@ -24,7 +24,7 @@ import {
   FileCheck,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function A2PErrorCodesExplainedClient() {
@@ -106,7 +106,7 @@ export default function A2PErrorCodesExplainedClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'how-to-use', title: 'How to Use This Guide' },

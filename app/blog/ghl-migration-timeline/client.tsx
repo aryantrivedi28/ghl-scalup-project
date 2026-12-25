@@ -96,7 +96,7 @@ export default function GHLMigrationTimelineClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-drives-timeline', title: 'What Actually Drives the Migration Timeline?' },

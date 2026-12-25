@@ -22,7 +22,6 @@ import {
   CheckCircle,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
 import Image from 'next/image';
 
 export default function TollFreeVsA2P10DLCClient() {
@@ -140,7 +139,6 @@ export default function TollFreeVsA2P10DLCClient() {
     }
   ];
 
-  useFaqSchema(faqs);
 
   const tocItems = [
     { id: 'at-a-glance', title: 'Toll-Free vs A2P 10DLC at a Glance' },

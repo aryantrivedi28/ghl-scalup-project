@@ -15,7 +15,7 @@ import {
   Info,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function GHLMigrationChecklistClient() {
@@ -84,7 +84,7 @@ export default function GHLMigrationChecklistClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'phase1', title: 'Phase 1: Pre-Migration Audit (Before You Touch Anything)' },

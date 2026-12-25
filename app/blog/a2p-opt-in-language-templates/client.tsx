@@ -25,7 +25,7 @@ import {
   FileCheck,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function A2POptInLanguageTemplatesClient() {
@@ -128,7 +128,7 @@ export default function A2POptInLanguageTemplatesClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'why-opt-in', title: 'Why Opt In Language Matters for A2P Registration' },

@@ -1,5 +1,5 @@
+// app/blog/gohighlevel-migration-cost/page.tsx
 import { Metadata } from 'next';
-import Script from 'next/script';
 import GHLMigrationCostClient from './client';
 
 const SLUG = 'gohighlevel-migration-cost';
@@ -7,14 +7,14 @@ const CANONICAL = `https://www.ghlscaleup.com/blog/${SLUG}`;
 const OG_IMAGE = `https://www.ghlscaleup.com/images/blog/${SLUG}-og.jpg`;
 
 export const metadata: Metadata = {
-  title: 'GoHighLevel Migration Cost: What Changes the Quote | GHL Scale Up',
+  title: 'GoHighLevel Migration Cost: What Changes the Quote',
   description:
     'What a GoHighLevel migration really costs, why published quotes run from $99 to $5,000+, and how data, workflows and integrations change the price.',
   keywords:
     'gohighlevel migration cost, crm data migration, crm migration cost, crm implementation cost, gohighlevel migration service, crm migration services, data migration cost, gohighlevel migration, workflow migration to gohighlevel, hubspot to gohighlevel migration, migrate clickfunnels to gohighlevel, ghl transfer subaccount, a2p registration cost, gohighlevel pricing',
   authors: [{ name: 'Radhika Agrawal' }],
   openGraph: {
-    title: 'GoHighLevel Migration Cost: What Changes the Quote | GHL Scale Up',
+    title: 'GoHighLevel Migration Cost: What Changes the Quote',
     description:
       'What a GoHighLevel migration really costs, why published quotes run from $99 to $5,000+, and how data, workflows and integrations change the price.',
     type: 'article',
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     site: '@ghlscaleup',
-    title: 'GoHighLevel Migration Cost: What Changes the Quote | GHL Scale Up',
+    title: 'GoHighLevel Migration Cost: What Changes the Quote',
     description:
       'What a GoHighLevel migration really costs, why published quotes run from $99 to $5,000+, and how data, workflows and integrations change the price.',
     images: [OG_IMAGE],
@@ -44,9 +44,13 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
-    'max-image-preview': 'large',
-    'max-snippet': -1,
-    'max-video-preview': -1,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
   },
 };
 
@@ -86,87 +90,81 @@ const FAQS = [
 ];
 
 export default function GHLMigrationCostPage() {
+  const blogPostingSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: 'GoHighLevel Migration Cost: What Changes the Quote',
+    description:
+      'What a GoHighLevel migration really costs, why published quotes run from $99 to $5,000+, and how data, workflows and integrations change the price.',
+    image: [OG_IMAGE],
+    datePublished: '2026-12-10',
+    dateModified: '2026-12-10',
+    author: {
+      '@type': 'Person',
+      name: 'Radhika Agrawal',
+      jobTitle: 'VP Growth and Marketing',
+      worksFor: {
+        '@type': 'Organization',
+        name: 'GHL Scale Up',
+        url: 'https://www.ghlscaleup.com',
+      },
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'GHL Scale Up',
+      logo: {
+        '@type': 'ImageObject',
+        url: 'https://www.ghlscaleup.com/web-app-manifest-192x192.png',
+      },
+    },
+    articleSection: 'Migration',
+    keywords: [
+      'gohighlevel migration cost',
+      'crm data migration',
+      'crm migration cost',
+      'gohighlevel migration service',
+      'workflow migration to gohighlevel',
+      'hubspot to gohighlevel migration',
+      'ghl transfer subaccount',
+      'a2p registration cost',
+    ],
+    mainEntityOfPage: { '@type': 'WebPage', '@id': CANONICAL },
+  };
+
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ghlscaleup.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.ghlscaleup.com/blog' },
+      { '@type': 'ListItem', position: 3, name: 'GoHighLevel Migration Cost: What Changes the Quote', item: CANONICAL },
+    ],
+  };
+
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: FAQS.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  };
+
   return (
     <>
-      <Script
-        id="blogposting-schema"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'BlogPosting',
-            headline: 'How Much Does a GoHighLevel Migration Cost? What Changes the Quote',
-            description:
-              'What a GoHighLevel migration really costs, why published quotes run from $99 to $5,000+, and how data, workflows and integrations change the price.',
-            image: OG_IMAGE,
-            datePublished: '2026-12-10',
-            dateModified: '2026-12-10',
-            author: {
-              '@type': 'Person',
-              name: 'Radhika Agrawal',
-              jobTitle: 'VP Growth and Marketing',
-              worksFor: {
-                '@type': 'Organization',
-                name: 'GHL Scale Up',
-                url: 'https://www.ghlscaleup.com',
-              },
-            },
-            publisher: {
-              '@type': 'Organization',
-              name: 'GHL Scale Up',
-              logo: {
-                '@type': 'ImageObject',
-                url: 'https://www.ghlscaleup.com/web-app-manifest-192x192.png',
-              },
-            },
-            articleSection: 'Migration',
-            keywords: [
-              'gohighlevel migration cost',
-              'crm data migration',
-              'crm migration cost',
-              'gohighlevel migration service',
-              'workflow migration to gohighlevel',
-              'hubspot to gohighlevel migration',
-              'ghl transfer subaccount',
-              'a2p registration cost',
-            ],
-            mainEntityOfPage: { '@type': 'WebPage', '@id': CANONICAL },
-          }),
-        }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(blogPostingSchema).replace(/</g, '\\u003c') }}
       />
-
-      <Script
-        id="breadcrumb-schema"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'BreadcrumbList',
-            itemListElement: [
-              { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ghlscaleup.com/' },
-              { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.ghlscaleup.com/blog' },
-              { '@type': 'ListItem', position: 3, name: 'GoHighLevel Migration Cost', item: CANONICAL },
-            ],
-          }),
-        }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema).replace(/</g, '\\u003c') }}
       />
-
-      <Script
-        id="faq-schema"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            mainEntity: FAQS.map((f) => ({
-              '@type': 'Question',
-              name: f.q,
-              acceptedAnswer: { '@type': 'Answer', text: f.a },
-            })),
-          }),
-        }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c') }}
       />
-
       <GHLMigrationCostClient />
     </>
   );

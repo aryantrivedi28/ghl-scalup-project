@@ -25,7 +25,7 @@ import {
   Info,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function KeapToGoHighLevelMigrationClient() {
@@ -102,7 +102,7 @@ export default function KeapToGoHighLevelMigrationClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'why-migrate', title: '1. Why Do Businesses Migrate from Keap to GoHighLevel?' },

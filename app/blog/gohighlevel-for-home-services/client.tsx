@@ -81,7 +81,7 @@ import {
   Ticket,
   TrendingDown
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GoHighLevelForHomeServicesClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -167,7 +167,7 @@ export default function GoHighLevelForHomeServicesClient() {
     },
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'why-lose-money', title: '1. Why Do Home Service Businesses Lose Money Even With Steady Demand?' },
@@ -239,7 +239,7 @@ export default function GoHighLevelForHomeServicesClient() {
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
           <Link href="/blog" className="hover:text-[#0E9BF0] transition-colors">Blog</Link>
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
-          <span className="text-[#1A2236] font-medium">GoHighLevel for Home Services 2026</span>
+          <span className="text-[#1A2236] font-medium">GoHighLevel for HVAC, Plumbers and Roofers: 2026 Guide</span>
         </div>
       </nav>
 
@@ -260,7 +260,7 @@ export default function GoHighLevelForHomeServicesClient() {
           {/* H1 Headline */}
           <h1 className="text-[clamp(28px,6vw,46px)] font-extrabold leading-[1.2] md:leading-[1.15] text-white mb-4 md:mb-5 tracking-[-0.02em]">
             GoHighLevel for HVAC, Plumbers and Roofers:<br />
-            <span className="text-[#F8D000]">Complete 2026 Guide</span>
+            <span className="text-[#F8D000]">2026 Guide</span>
           </h1>
 
           {/* Author Byline */}
@@ -280,10 +280,10 @@ export default function GoHighLevelForHomeServicesClient() {
 
           {/* Introductory Paragraph */}
           <p className="text-base md:text-lg text-white/65 leading-relaxed mb-6 max-w-6xl">
-            Most home service business owners do not have a lead problem. They have a follow-up problem. 
-            A water heater fails at 2 AM, a homeowner Googles 'emergency plumber near me,' calls three numbers, 
-            and books with whoever answers first or texts back fastest. 
-            <strong className="text-white"> GHL Scale Up</strong> has built GoHighLevel systems for HVAC companies, 
+            Most home service business owners do not have a lead problem. They have a follow-up problem.
+            A water heater fails at 2 AM, a homeowner Googles 'emergency plumber near me,' calls three numbers,
+            and books with whoever answers first or texts back fastest.
+            <strong className="text-white"> GHL Scale Up</strong> has built GoHighLevel systems for HVAC companies,
             plumbing businesses, and roofing contractors.
           </p>
         </div>
@@ -292,7 +292,7 @@ export default function GoHighLevelForHomeServicesClient() {
       {/* MAIN LAYOUT - Sidebar on LEFT, Content on RIGHT */}
       <div className="max-w-7xl mx-auto px-4 md:px-6 py-10 md:py-16">
         <div className="grid lg:grid-cols-[280px_1fr] gap-8 md:gap-12 items-start">
-          
+
           {/* ==================== LEFT COLUMN: SIDEBAR ==================== */}
           <aside className="hidden lg:block lg:sticky lg:top-20 h-fit transition-all duration-300 ease-out order-1">
             {/* Project Help Card - At top of sidebar */}
@@ -342,7 +342,7 @@ export default function GoHighLevelForHomeServicesClient() {
                 </div>
               </div>
               <p className="text-xs text-white/60 leading-relaxed mb-3">
-                5+ years GHL experience · 200+ systems built globally including home service automation builds across HVAC, plumbing, and 
+                5+ years GHL experience · 200+ systems built globally including home service automation builds across HVAC, plumbing, and
                 roofing in the US, UK, and Australia. All feature details and statistics verified as of June 2026.
               </p>
               <Link href="/" className="text-[#0E9BF0] text-xs hover:underline">ghlscaleup.com</Link>
@@ -372,9 +372,9 @@ export default function GoHighLevelForHomeServicesClient() {
                 Across multiple implementations, 30 to 45% of inbound calls are missed at home service businesses, especially during peak hours.
               </p>
               <p className="text-sm text-[#5C6880] leading-relaxed">
-                GoHighLevel closes that gap with instant missed-call text-back, AI-qualified emergency routing, automated booking, 
-                and review requests fired the moment a job is marked complete. The average home service business takes 47 hours to respond 
-                to a new lead. GHL responds in seconds. It does not replace your field management software (Jobber, ServiceTitan, Housecall Pro). 
+                GoHighLevel closes that gap with instant missed-call text-back, AI-qualified emergency routing, automated booking,
+                and review requests fired the moment a job is marked complete. The average home service business takes 47 hours to respond
+                to a new lead. GHL responds in seconds. It does not replace your field management software (Jobber, ServiceTitan, Housecall Pro).
                 It is the marketing and lead-response layer that runs alongside it.
               </p>
 
@@ -437,14 +437,14 @@ export default function GoHighLevelForHomeServicesClient() {
               The problem is rarely demand. It is speed and consistency.
             </p>
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
-              Across multiple implementations and real operational audits inside live CRM systems, the same issues appear repeatedly: 
-              30 to 45% of inbound calls are missed, especially during peak hours when a technician is on a job and cannot answer. 
-              The average home service business takes 47 hours to respond to a new lead. By which point the customer has already booked 
-              with whoever responded first. Review requests get forgotten in the rush of finishing one job and starting the next, even 
+              Across multiple implementations and real operational audits inside live CRM systems, the same issues appear repeatedly:
+              30 to 45% of inbound calls are missed, especially during peak hours when a technician is on a job and cannot answer.
+              The average home service business takes 47 hours to respond to a new lead. By which point the customer has already booked
+              with whoever responded first. Review requests get forgotten in the rush of finishing one job and starting the next, even
               though reviews are the cheapest local marketing available to any trade business.
             </p>
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed">
-              None of these are demand problems. They are systems problems. A trade business doing $15,000 a month in revenue with a 
+              None of these are demand problems. They are systems problems. A trade business doing $15,000 a month in revenue with a
               leaky follow-up process is leaving real money on the table every single week.
             </p>
 
@@ -456,8 +456,8 @@ export default function GoHighLevelForHomeServicesClient() {
               <strong className="text-[#1A2236]">GoHighLevel does not replace your field management software.</strong>
             </p>
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
-              Jobber, ServiceTitan, Housecall Pro, and AccuLynx were built specifically for managing the work you have already won: 
-              quoting on-site, converting quotes to invoices, scheduling and dispatching technicians, tracking who is where. They handle 
+              Jobber, ServiceTitan, Housecall Pro, and AccuLynx were built specifically for managing the work you have already won:
+              quoting on-site, converting quotes to invoices, scheduling and dispatching technicians, tracking who is where. They handle
               that operational workflow extremely well. GoHighLevel does not compete with this layer.
             </p>
 
@@ -488,8 +488,8 @@ export default function GoHighLevelForHomeServicesClient() {
                 <span className="text-sm font-bold text-[#0E9BF0]">THE INTEGRATION THAT CONNECTS THEM</span>
               </div>
               <p className="text-sm text-[#1A2236] leading-relaxed">
-                A native Housecall Pro integration launched in 2025 connects job-scheduled and job-completed events directly to GHL workflows. 
-                A job scheduled in Housecall Pro can fire a confirmation text and update the GHL CRM. A job marked complete can trigger an 
+                A native Housecall Pro integration launched in 2025 connects job-scheduled and job-completed events directly to GHL workflows.
+                A job scheduled in Housecall Pro can fire a confirmation text and update the GHL CRM. A job marked complete can trigger an
                 automatic review request. New web leads captured through GHL can flow into Housecall Pro as customer records.
               </p>
             </div>
@@ -518,25 +518,29 @@ export default function GoHighLevelForHomeServicesClient() {
 
             <div className="bg-[#E8F5FE] border border-[rgba(14,155,240,0.2)] rounded-xl p-4 my-4">
               <p className="text-sm text-[#1A2236] leading-relaxed mb-2">
-                → For the full setup guide on missed call text-back: 
+                → For the full setup guide on missed call text-back:
                 <Link href="/blog/gohighlevel-missed-call-text-back" className="text-[#0E9BF0] hover:underline ml-1">GoHighLevel Missed Call Text Back →</Link>
               </p>
               <p className="text-sm text-[#1A2236] leading-relaxed mb-2">
-                → AI Voice Agent service: 
+                → Need it set up without changing your existing phone number?
+                <Link href="/missed-call-text-back-setup" className="text-[#0E9BF0] hover:underline ml-1">Missed call text back setup service →</Link>
+              </p>
+              <p className="text-sm text-[#1A2236] leading-relaxed mb-2">
+                → AI Voice Agent service:
                 <Link href="/services/ai-voice-agent" className="text-[#0E9BF0] hover:underline ml-1">GoHighLevel AI Voice Agent service →</Link>
               </p>
               <p className="text-sm text-[#1A2236] leading-relaxed mb-2">
-                → Booking calendar setup: 
+                → Booking calendar setup:
                 <Link href="/services/calendar-booking" className="text-[#0E9BF0] hover:underline ml-1">GoHighLevel booking and calendar setup service →</Link>
               </p>
               <p className="text-sm text-[#1A2236] leading-relaxed">
-                → Review automation: 
+                → Review automation:
                 <Link href="/services/reputation-management" className="text-[#0E9BF0] hover:underline ml-1">GoHighLevel reputation management service →</Link>
               </p>
             </div>
 
             <p className="text-sm text-[#5C6880] leading-relaxed mb-6">
-              For the full guide on building these and other automations correctly: 
+              For the full guide on building these and other automations correctly:
               <Link href="/blog/how-to-set-up-gohighlevel-workflow-automation" className="text-[#0E9BF0] hover:underline ml-1">GoHighLevel Workflow Automation for Beginners →</Link>
             </p>
 
@@ -574,8 +578,8 @@ export default function GoHighLevelForHomeServicesClient() {
                 <span className="text-sm font-bold text-[#F8D000]">PRE-BUILT SNAPSHOTS EXIST FOR ALL THREE TRADES</span>
               </div>
               <p className="text-sm text-[#1A2236] leading-relaxed">
-                Trade-specific GHL Snapshots (pre-packaged copies of an entire working system) exist for HVAC, plumbing, and roofing. 
-                Installing one gives a working business platform in minutes instead of weeks, though every business still needs customisation 
+                Trade-specific GHL Snapshots (pre-packaged copies of an entire working system) exist for HVAC, plumbing, and roofing.
+                Installing one gives a working business platform in minutes instead of weeks, though every business still needs customisation
                 for branding, service area, and specific offers. A snapshot is a starting point, not a finished system.
               </p>
             </div>
@@ -611,15 +615,15 @@ export default function GoHighLevelForHomeServicesClient() {
                 <span className="text-sm font-bold text-[#F8D000]">FROM OUR HOME SERVICES BUILDS</span>
               </div>
               <p className="text-sm text-white/80 leading-relaxed mb-3">
-                The trade businesses that get the fastest return start with exactly two automations: missed call text-back and review requests 
+                The trade businesses that get the fastest return start with exactly two automations: missed call text-back and review requests
                 on job completion. Both are configured in a single day.
               </p>
               <p className="text-sm text-white/80 leading-relaxed mb-3">
-                See real results from service businesses using GHL: 
+                See real results from service businesses using GHL:
                 <Link href="/case-studies" className="text-[#0E9BF0] hover:underline ml-1">real GoHighLevel results and case studies →</Link>
               </p>
               <p className="text-sm text-white/80 leading-relaxed">
-                To discuss a setup for your trade: 
+                To discuss a setup for your trade:
                 <Link href="/contact" className="text-[#0E9BF0] hover:underline ml-1">book a free strategy call at ghlscaleup.com/contact →</Link>
               </p>
             </div>
@@ -695,7 +699,7 @@ export default function GoHighLevelForHomeServicesClient() {
               <div className="relative z-10">
                 <h3 className="text-xl md:text-2xl font-bold text-white mb-3">Tired of losing jobs to slow follow-up?</h3>
                 <p className="text-white/60 text-sm mb-6 max-w-md mx-auto">
-                  GHL Scale Up builds home service systems that book jobs on autopilot. Missed call text-back, AI call answering, 
+                  GHL Scale Up builds home service systems that book jobs on autopilot. Missed call text-back, AI call answering,
                   emergency routing, booking calendar, and review automation configured for HVAC, plumbing, or roofing in 5 to 7 business days.
                 </p>
                 <Link href="/contact" className="inline-flex items-center gap-2 bg-[#F8D000] text-[#0B1421] font-bold px-6 py-3 rounded-lg hover:bg-[#FFE44D] transition-all">

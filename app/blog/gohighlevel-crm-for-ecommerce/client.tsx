@@ -15,7 +15,7 @@ import {
       Image as ImageIcon,
       Link2,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -102,7 +102,7 @@ export default function GoHighLevelCRMForEcommerceClient() {
             }
       ];
 
-      useFaqSchema(faqs);
+    
 
       const tocItems = [
             { id: 'direct-answer', title: 'Direct Answer: Can GoHighLevel Work for Ecommerce?' },

@@ -22,7 +22,7 @@ import {
   CheckCircle2,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function GHLMigrationMistakesClient() {

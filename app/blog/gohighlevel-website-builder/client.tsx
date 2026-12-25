@@ -24,7 +24,7 @@ import {
   Sparkles,
   BarChart3,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GoHighLevelWebsiteBuilderClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -115,7 +115,7 @@ export default function GoHighLevelWebsiteBuilderClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-is', title: '1. What Is the GoHighLevel Website Builder?' },
@@ -517,7 +517,7 @@ export default function GoHighLevelWebsiteBuilderClient() {
                 <span className="text-sm font-bold text-[#0E9BF0]">BUILT-FOR-YOU SETUP</span>
               </div>
               <p className="text-sm text-[#1A2236] leading-relaxed">
-                If you want a niche-specific website built and connected to your CRM and calendar correctly the first time: <Link href="/services/saas-setup" className="text-[#0E9BF0] hover:underline">GHL SaaS Setup Service →</Link>
+                If you want a niche-specific website built and connected to your CRM and calendar correctly the first time: <Link href="/services/gohighlevel-saas-mode" className="text-[#0E9BF0] hover:underline">GHL SaaS Setup Service →</Link>
               </p>
             </div>
 
@@ -849,9 +849,8 @@ export default function GoHighLevelWebsiteBuilderClient() {
             <div className="mt-8 pt-6 border-t border-[#DDE1E9]">
               <h3 className="text-base font-bold text-[#1A2236] mb-4">Related Resources</h3>
               <div className="flex flex-wrap gap-3">
-                <Link href="/services/saas-setup" className="text-sm text-[#0E9BF0] hover:underline">GHL SaaS Setup Service →</Link>
-                <Link href="/blog/gohighlevel-calendar-booking" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Calendar & Booking: The Complete 2026 Guide →</Link>
                 <Link href="/services/gohighlevel-saas-mode" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Mode: The Complete 2026 Guide →</Link>
+                <Link href="/blog/gohighlevel-calendar-booking" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Calendar & Booking: The Complete 2026 Guide →</Link>
                 <Link href="/blog/gohighlevel-vs-keap-2026-comparison" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel vs Keap: Which CRM Should You Choose in 2026? →</Link>
                 <Link href="/blog/get-first-10-gohighlevel-saas-clients" className="text-sm text-[#0E9BF0] hover:underline">How to Get Your First 10 GoHighLevel SaaS Clients →</Link>
                 <Link href="/case-studies" className="text-sm text-[#0E9BF0] hover:underline">Real GoHighLevel Case Studies →</Link>

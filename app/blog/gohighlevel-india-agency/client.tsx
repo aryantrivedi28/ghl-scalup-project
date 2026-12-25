@@ -79,7 +79,7 @@ import {
   Ticket,
   TrendingDown
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GoHighLevelIndiaAgencyClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -162,7 +162,7 @@ export default function GoHighLevelIndiaAgencyClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'is-used', title: '1. Is GoHighLevel actually being used by Indian agencies in 2026?' },
@@ -668,7 +668,7 @@ export default function GoHighLevelIndiaAgencyClient() {
             </div>
 
             <p className="text-sm text-[#5C6880] leading-relaxed mb-6">
-              For the setup service: <Link href="/services/saas-setup" className="text-[#0E9BF0] hover:underline">GHL SaaS Setup Service →</Link>
+              For the setup service: <Link href="/services/gohighlevel-saas-mode" className="text-[#0E9BF0] hover:underline">GHL SaaS Setup Service →</Link>
             </p>
 
             {/* Section 7: Limitations */}
@@ -829,7 +829,7 @@ export default function GoHighLevelIndiaAgencyClient() {
                 <Link href="/blog/ghl-white-label-saas-guide" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel White Label SaaS: How SaaS Mode Works →</Link>
                 <Link href="/blog/gohighlevel-pricing" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Pricing: All Plans Explained (2026) →</Link>
                 <Link href="/blog/a2p-registration-for-agencies" className="text-sm text-[#0E9BF0] hover:underline">A2P Registration for GoHighLevel Agencies →</Link>
-                <Link href="/services/saas-setup" className="text-sm text-[#0E9BF0] hover:underline">GHL SaaS Setup Service →</Link>
+                <Link href="/services/gohighlevel-saas-mode" className="text-sm text-[#0E9BF0] hover:underline">GHL SaaS Setup Service →</Link>
                 <Link href="/services/migration" className="text-sm text-[#0E9BF0] hover:underline">GHL Migration Services →</Link>
                 <Link href="/case-studies" className="text-sm text-[#0E9BF0] hover:underline">Real GoHighLevel Results and Case Studies →</Link>
               </div>

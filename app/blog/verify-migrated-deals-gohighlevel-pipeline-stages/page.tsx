@@ -1,5 +1,5 @@
+// app/blog/verify-migrated-deals-gohighlevel-pipeline-stages/page.tsx
 import { Metadata } from 'next';
-import Script from 'next/script';
 import VerifyMigratedDealsClient from './client';
 
 const SLUG = 'verify-migrated-deals-gohighlevel-pipeline-stages';
@@ -82,87 +82,80 @@ const FAQS = [
 ];
 
 export default function VerifyMigratedDealsPage() {
+  const articleSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: 'How to Verify Migrated Deals Landed in the Right GoHighLevel Pipeline Stages',
+    description:
+      "After a GoHighLevel pipeline migration, check every deal's pipeline, stage, value, owner and status, find duplicates, and fix mapping errors safely.",
+    image: OG_IMAGE,
+    datePublished: '2026-12-19',
+    dateModified: '2026-12-19',
+    author: {
+      '@type': 'Organization',
+      name: 'GHL Scale Up Team',
+      url: 'https://www.ghlscaleup.com',
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'GHL Scale Up',
+      url: 'https://www.ghlscaleup.com/',
+      logo: {
+        '@type': 'ImageObject',
+        url: 'https://www.ghlscaleup.com/web-app-manifest-192x192.png',
+      },
+    },
+    articleSection: 'Migration',
+    keywords: [
+      'gohighlevel pipeline migration',
+      'gohighlevel opportunity import',
+      'gohighlevel pipeline stages',
+      'gohighlevel opportunity migration',
+      'gohighlevel data validation',
+      'gohighlevel duplicate opportunities',
+    ],
+    mainEntityOfPage: { '@type': 'WebPage', '@id': CANONICAL },
+  };
+
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ghlscaleup.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.ghlscaleup.com/blog' },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: 'Verify Migrated Deals in GoHighLevel Pipeline Stages',
+        item: CANONICAL,
+      },
+    ],
+  };
+
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: FAQS.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  };
+
   return (
     <>
-      <Script
-        id="blogposting-schema"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'BlogPosting',
-            headline:
-              'How to Verify Migrated Deals Landed in the Right GoHighLevel Pipeline Stages',
-            description:
-              "After a GoHighLevel pipeline migration, check every deal's pipeline, stage, value, owner and status, find duplicates, and fix mapping errors safely.",
-            image: OG_IMAGE,
-            datePublished: '2026-12-19',
-            dateModified: '2026-12-19',
-            author: {
-              '@type': 'Organization',
-              name: 'GHL Scale Up Team',
-              url: 'https://www.ghlscaleup.com',
-            },
-            publisher: {
-              '@type': 'Organization',
-              name: 'GHL Scale Up',
-              url: 'https://www.ghlscaleup.com/',
-              logo: {
-                '@type': 'ImageObject',
-                url: 'https://www.ghlscaleup.com/web-app-manifest-192x192.png',
-              },
-            },
-            articleSection: 'Migration',
-            keywords: [
-              'gohighlevel pipeline migration',
-              'gohighlevel opportunity import',
-              'gohighlevel pipeline stages',
-              'gohighlevel opportunity migration',
-              'gohighlevel data validation',
-              'gohighlevel duplicate opportunities',
-            ],
-            mainEntityOfPage: { '@type': 'WebPage', '@id': CANONICAL },
-          }),
-        }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema).replace(/</g, '\\u003c') }}
       />
-
-      <Script
-        id="breadcrumb-schema"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'BreadcrumbList',
-            itemListElement: [
-              { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ghlscaleup.com/' },
-              { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.ghlscaleup.com/blog' },
-              {
-                '@type': 'ListItem',
-                position: 3,
-                name: 'Verify Migrated Deals in GoHighLevel Pipeline Stages',
-                item: CANONICAL,
-              },
-            ],
-          }),
-        }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema).replace(/</g, '\\u003c') }}
       />
-
-      <Script
-        id="faq-schema"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            mainEntity: FAQS.map((f) => ({
-              '@type': 'Question',
-              name: f.q,
-              acceptedAnswer: { '@type': 'Answer', text: f.a },
-            })),
-          }),
-        }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c') }}
       />
-
       <VerifyMigratedDealsClient />
     </>
   );

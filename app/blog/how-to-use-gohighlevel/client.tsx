@@ -76,7 +76,7 @@ import {
   Headphones,
   Info
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function HowToUseGoHighLevelClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -160,7 +160,7 @@ export default function HowToUseGoHighLevelClient() {
     },
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'dashboard', title: '1. How Does the GoHighLevel Dashboard Work?' },
@@ -858,6 +858,8 @@ export default function HowToUseGoHighLevelClient() {
                 <Link href="/blog/gohighlevel-review" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Review 2026: Honest Verdict →</Link>
                 <Link href="/services/crm-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel CRM Setup Service →</Link>
                 <Link href="/case-studies" className="text-sm text-[#0E9BF0] hover:underline">Real GoHighLevel Results and Case Studies →</Link>
+                                <Link href="/blog/what-is-a2p-10dlc" className="text-sm text-[#0E9BF0] hover:underline">What Is A2P 10DLC? Complete 2026 Guide →</Link>
+                <Link href="/blog/gohighlevel-website-builder" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel Website Builder: Complete Guide →</Link>
               </div>
             </div>
 

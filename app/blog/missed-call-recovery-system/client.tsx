@@ -15,7 +15,7 @@ import {
   Image as ImageIcon,
   Rocket,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function MissedCallRecoveryClient() {
@@ -113,7 +113,7 @@ export default function MissedCallRecoveryClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'short-answer', title: 'Short Answer' },
@@ -880,6 +880,10 @@ export default function MissedCallRecoveryClient() {
             </ul>
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-6">
               If that sounds like you, it may be worth having a <Link href="/services/hire-gohighlevel-experts" className="text-[#0E9BF0] hover:underline">GoHighLevel expert to review your setup</Link> before you build more on top of it.
+            </p>
+
+            <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-6">
+              If you're not sure whether you need the full recovery system or just the native text-back, our <Link href="/missed-call-text-back-setup" className="text-[#0E9BF0] hover:underline">missed call text back setup service</Link> covers both: native text-back configuration, conditional call forwarding to keep your existing number, and the workflow version if you need more.
             </p>
 
             {/* Section: GHL Scale Up */}

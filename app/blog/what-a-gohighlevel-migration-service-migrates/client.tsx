@@ -29,7 +29,6 @@ import {
   ListChecks,
   ClipboardCheck,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -106,7 +105,6 @@ export default function WhatMigrationServiceMigratesClient() {
     },
   ];
 
-  useFaqSchema(faqs);
 
   const tocItems = [
     { id: 'data-assets-automation', title: 'Data, Assets, and Automation Are Three Different Problems' },

@@ -21,7 +21,7 @@ import {
   BarChart3,
   Settings,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function SellGHLToLocalBusinessesClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -127,7 +127,7 @@ export default function SellGHLToLocalBusinessesClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'can-you-build', title: 'Can you actually build a business around GoHighLevel?' },

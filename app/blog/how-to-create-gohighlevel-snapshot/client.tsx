@@ -82,7 +82,7 @@ import {
   Info,
   Star
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function CreateSnapshotClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -165,7 +165,7 @@ export default function CreateSnapshotClient() {
     },
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-is-snapshot', title: '1. What Is a GoHighLevel Snapshot?' },
@@ -293,7 +293,6 @@ export default function CreateSnapshotClient() {
           <h1 className="text-[clamp(28px,6vw,46px)] font-extrabold leading-[1.2] md:leading-[1.15] text-white mb-4 md:mb-5 tracking-[-0.02em]">
             How to Create and Use a GoHighLevel Snapshot to<br />
             <span className="text-[#F8D000]">Onboard Clients Faster (2026)</span>
-            <span className="text-sm text-white/50 block mt-2">(2026)</span>
           </h1>
 
           {/* Author Byline */}

@@ -16,7 +16,7 @@ import {
 } from 'lucide-react';
 
 // Import existing FAQ schema hook
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 // FAQ data for the page
 const faqs = [
@@ -92,7 +92,7 @@ function FAQAccordion() {
 }
 
 export default function ActiveCampaignMigrationClient() {
-  useFaqSchema(faqs);
+
 
   const transferData = [
     { element: 'Contacts (all fields)', status: '✓ CSV export, GHL import', breaks: 'Field names may differ', how: 'Full field mapping before import every column matched' },

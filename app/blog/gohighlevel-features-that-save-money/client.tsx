@@ -31,7 +31,7 @@ import {
   PieChart,
   Wallet,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function FeaturesSaveMoneyClient() {
@@ -132,7 +132,7 @@ export default function FeaturesSaveMoneyClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'hidden-cost', title: 'The Hidden Cost of Using Lots of Different Tools' },

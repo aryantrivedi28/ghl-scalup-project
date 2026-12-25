@@ -21,7 +21,6 @@ import {
   HeartHandshake,
   BarChart3
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
 
 export default function WhatHappensGHLSubAccountAgencyClosesClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -108,7 +107,6 @@ export default function WhatHappensGHLSubAccountAgencyClosesClient() {
     },
   ];
 
-  useFaqSchema(faqs);
 
   const tocItems = [
     { id: 'how-depends', title: '1. How Does a GHL Sub-Account Depend on the Agency Account?' },

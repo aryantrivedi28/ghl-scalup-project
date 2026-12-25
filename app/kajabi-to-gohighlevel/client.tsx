@@ -18,7 +18,7 @@ import {
 } from 'lucide-react';
 
 // Import existing FAQ schema hook
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 // FAQ data for the page
 const faqs = [
@@ -94,7 +94,7 @@ function FAQAccordion() {
 }
 
 export default function KajabiMigrationClient() {
-  useFaqSchema(faqs);
+
 
   const transferData = [
     { element: 'Courses modules and lessons', status: '✓ Via native Kajabi importer', breaks: 'Only published lessons transfer', how: 'Ensure all content is published before import; drafts documented separately' },

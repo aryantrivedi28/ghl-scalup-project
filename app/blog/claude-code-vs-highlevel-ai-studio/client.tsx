@@ -61,7 +61,7 @@ import {
   Eye,
   PenTool,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -162,7 +162,7 @@ export default function ClaudeCodeVsHighLevelAIStudioClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-is-the-difference', title: 'What Is the Difference Between Claude Code and HighLevel AI Studio?' },

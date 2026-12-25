@@ -2,12 +2,12 @@ import { Metadata } from 'next';
 import GoHighLevelFormSubmittedWorkflowNotTriggeringClient from './client';
 
 export const metadata: Metadata = {
-  title: 'GoHighLevel Form Submitted Workflow Not Triggering? Causes and Fixes',
-  description: 'A visitor submitted your GoHighLevel form but the workflow never started. Learn the real difference between form submission and workflow enrollment, and how to fix it.',
+  title: 'GoHighLevel Form Submitted Workflow Not Triggering? Fixes',
+  description: 'A visitor submitted your GoHighLevel form but the workflow never started. Learn the difference between a submission and an enrollment, and how to fix it.',
   keywords: 'GoHighLevel form submitted workflow not triggering, GoHighLevel form trigger not working, GoHighLevel workflow not enrolling from form, GoHighLevel Form Submitted trigger, GoHighLevel form filter, GoHighLevel workflow not triggering after form submission, GoHighLevel form submission not starting workflow, GoHighLevel form survey trigger difference',
   openGraph: {
-    title: 'GoHighLevel Form Submitted Workflow Not Triggering? Causes and Fixes',
-    description: 'A visitor submitted your GoHighLevel form but the workflow never started. Learn the real difference between form submission and workflow enrollment, and how to fix it.',
+    title: 'GoHighLevel Form Submitted Workflow Not Triggering? Fixes',
+    description: 'A visitor submitted your GoHighLevel form but the workflow never started. Learn the difference between a submission and an enrollment, and how to fix it.',
     url: 'https://www.ghlscaleup.com/blog/gohighlevel-form-submitted-workflow-not-triggering',
     siteName: 'GHL Scale Up',
     images: [
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
         url: '/blog-images/gohighlevel-form-submitted-workflow-not-triggering-og.jpg',
         width: 1200,
         height: 630,
-        alt: 'GoHighLevel Form Submitted Workflow Not Triggering? Causes and Fixes',
+        alt: 'GoHighLevel Form Submitted Workflow Not Triggering? Fixes',
       },
     ],
     locale: 'en_US',
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'GoHighLevel Form Submitted Workflow Not Triggering? Causes and Fixes',
-    description: 'A visitor submitted your GoHighLevel form but the workflow never started. Learn the real difference between form submission and workflow enrollment, and how to fix it.',
+    title: 'GoHighLevel Form Submitted Workflow Not Triggering? Fixes',
+    description: 'A visitor submitted your GoHighLevel form but the workflow never started. Learn the difference between a submission and an enrollment, and how to fix it.',
     images: ['/blog-images/gohighlevel-form-submitted-workflow-not-triggering-twitter.jpg'],
     site: '@GHLScaleUp',
     creator: '@GHLScaleUp',
@@ -54,9 +54,9 @@ export const metadata: Metadata = {
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'GoHighLevel Form Submitted Workflow Not Triggering? Causes and Fixes',
+  headline: 'GoHighLevel Form Submitted Workflow Not Triggering? Fixes',
   description:
-    'A visitor submitted your GoHighLevel form but the workflow never started. Learn the real difference between form submission and workflow enrollment, and how to fix it.',
+    'A visitor submitted your GoHighLevel form but the workflow never started. Learn the difference between a submission and an enrollment, and how to fix it.',
   image: 'https://www.ghlscaleup.com/blog-images/gohighlevel-form-submitted-workflow-not-triggering-og.jpg',
   datePublished: '2026-09-23T00:00:00.000Z',
   dateModified: '2026-09-23T00:00:00.000Z',
@@ -104,7 +104,7 @@ const breadcrumbSchema = {
     {
       '@type': 'ListItem',
       position: 3,
-      name: 'GoHighLevel Form Submitted Workflow Not Triggering? Causes and Fixes',
+      name: 'GoHighLevel Form Submitted Workflow Not Triggering? Fixes',
       item: 'https://www.ghlscaleup.com/blog/gohighlevel-form-submitted-workflow-not-triggering',
     },
   ],

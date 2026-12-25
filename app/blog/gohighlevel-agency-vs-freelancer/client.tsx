@@ -61,7 +61,7 @@ import {
   Star,
   Filter
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GoHighLevelAgencyVsFreelancerClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -378,7 +378,7 @@ export default function GoHighLevelAgencyVsFreelancerClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   // Reusable Project Help Card Component
   const ProjectHelpCard = () => (

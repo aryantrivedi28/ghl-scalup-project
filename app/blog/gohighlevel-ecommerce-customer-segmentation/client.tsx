@@ -16,7 +16,7 @@ import {
   CheckCircle2,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -119,7 +119,7 @@ export default function GoHighLevelEcommerceCustomerSegmentationClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-segmentation-means', title: 'What Ecommerce Customer Segmentation Means in GoHighLevel' },

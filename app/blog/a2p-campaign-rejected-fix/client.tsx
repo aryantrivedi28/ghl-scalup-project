@@ -23,7 +23,7 @@ import {
   Shield,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function A2PCampaignRejectedFixClient() {
@@ -107,7 +107,7 @@ export default function A2PCampaignRejectedFixClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-mean', title: 'What Does A2P Campaign Rejected Mean?' },

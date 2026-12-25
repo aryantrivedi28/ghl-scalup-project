@@ -13,7 +13,7 @@ import {
   Rocket,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -121,7 +121,7 @@ export default function GoHighLevelEcommerceUpsellCrossSellAutomationClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'upselling-vs-cross-selling', title: 'Upselling vs Cross-Selling: Why the Difference Changes the Workflow' },
@@ -1021,7 +1021,7 @@ export default function GoHighLevelEcommerceUpsellCrossSellAutomationClient() {
               How GHL Scale Up Can Help With Ecommerce Automation
             </h2>
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
-              Straightforward rule-based offers are often manageable in-house once the data is verified. Help is worth considering when the offer depends on product data that is not reaching your workflows, when purchases arrive from more than one system, or when a Shopify store and HighLevel need to share purchase history that neither stores in the form you need. GHL Scale Up's <Link href="/services/integrations" className="text-[#0E9BF0] hover:underline">integration work</Link> covers webhooks and API connections between GoHighLevel and other tools. If you want a second opinion on your data or eligibility rules before building, that is a reasonable first conversation.
+              Straightforward rule-based offers are often manageable in-house once the data is verified. Help is worth considering when the offer depends on product data that is not reaching your workflows, when purchases arrive from more than one system, or when a Shopify store and HighLevel need to share purchase history that neither stores in the form you need. GHL Scale Up's <Link href="/services/integrations" className="text-[#0E9BF0] hover:underline">GoHighLevel integration services</Link> covers webhooks and API connections between GoHighLevel and other tools. If you want a second opinion on your data or eligibility rules before building, that is a reasonable first conversation.
             </p>
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
               <em>Note for editors: the live /services/integrations page contains unsourced statistics and does not list Shopify in its service list, only in its FAQ. Fix or confirm those before publishing this link prominently.</em>

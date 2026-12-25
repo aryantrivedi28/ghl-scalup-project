@@ -4,79 +4,15 @@ import Link from 'next/link';
 import { useState, useEffect } from 'react';
 import {
   ArrowRight,
-  CheckCircle2,
   ChevronDown,
   Copy,
   Linkedin,
   Twitter,
   BookOpen,
   Zap,
-  Shield,
-  DollarSign,
-  Users,
-  Building2,
-  Calendar,
-  MessageCircle,
-  Phone,
-  Layout,
-  GitBranch,
-  Sparkles,
-  Award,
-  TrendingUp,
-  Star,
-  AlertTriangle,
-  Server,
-  Globe,
-  CreditCard,
-  Smartphone,
-  Briefcase,
   Rocket,
-  Cloud,
-  Database,
-  Clock,
-  Mail,
-  GraduationCap,
-  Heart,
-  Target,
-  FileText,
-  Compass,
-  GitCompare,
-  BarChart3,
-  Mailbox,
-  XCircle,
-  Layers,
-  Workflow,
-  Headphones,
-  FileQuestion,
-  HelpCircle,
-  Boxes,
-  Combine,
-  Settings,
-  Link2,
-  Webhook,
-  RefreshCw,
-  ListChecks,
-  ClipboardList,
-  Download,
-  Printer,
-  Video,
-  Ticket,
-  Lightbulb,
-  UserCheck,
-  UserX,
-  PanelTop,
-  LayoutDashboard,
-  LifeBuoy,
-  Timer,
-  Trash2,
-  PieChart,
-  GitMerge,
-  TrendingDown,
-  FileCheck,
-  Search,
-  Info
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GoHighLevelAutomationClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -178,7 +114,7 @@ export default function GoHighLevelAutomationClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'quick-answer', title: 'Quick Answer: Which Automations Should You Build First?' },
@@ -291,7 +227,7 @@ export default function GoHighLevelAutomationClient() {
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
           <Link href="/blog" className="hover:text-[#0E9BF0] transition-colors">Blog</Link>
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
-          <span className="text-[#1A2236] font-medium">GoHighLevel Automation: The Workflows Worth Building First</span>
+          <span className="text-[#1A2236] font-medium">GoHighLevel Automation: Workflows to Build First</span>
         </div>
       </nav>
 
@@ -307,10 +243,9 @@ export default function GoHighLevelAutomationClient() {
             <span className="bg-[rgba(37,201,125,0.15)] text-[#25C97D] text-[11px] font-semibold px-2.5 py-1 rounded-full">Workflows</span>
             <span className="bg-[rgba(14,155,240,0.15)] text-[#0E9BF0] text-[11px] font-semibold px-2.5 py-1 rounded-full">2026</span>
           </div>
-
           <h1 className="text-[clamp(28px,6vw,46px)] font-extrabold leading-[1.2] md:leading-[1.15] text-white mb-4 md:mb-5 tracking-[-0.02em]">
             GoHighLevel Automation:<br />
-            <span className="text-[#F8D000]">The Workflows Worth Building First</span>
+            <span className="text-[#F8D000]">Workflows to Build First</span>
           </h1>
 
           <div className="flex items-center gap-3 mb-6">

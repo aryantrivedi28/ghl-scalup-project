@@ -26,7 +26,7 @@ import {
   Layers,
   Handshake,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function ReduceChurnClient() {
@@ -134,7 +134,7 @@ export default function ReduceChurnClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-is-churn', title: 'What Is Churn in a GoHighLevel SaaS Business?' },
@@ -763,7 +763,7 @@ export default function ReduceChurnClient() {
               Your SaaS customers shouldn't have to figure everything out on their own. A well-planned GoHighLevel setup can help you guide them from sign-up to onboarding, active use and ongoing support.
             </p>
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
-              GHL Scale Up is a GoHighLevel implementation and automation partner. Our <Link href="/services/saas-setup" className="text-[#0E9BF0] hover:underline">SaaS setup service</Link> covers areas such as the SaaS Configurator and plans, snapshots, onboarding and cancellation flows, and rebilling, and we also offer <Link href="/services/workflow-automation" className="text-[#0E9BF0] hover:underline">workflow automation</Link>, <Link href="/services/crm-setup" className="text-[#0E9BF0] hover:underline">CRM setup</Link>, <Link href="/services/reporting" className="text-[#0E9BF0] hover:underline">reporting</Link> and integration work. What's included in a project is agreed up front, because every agency starts from a different place.
+              GHL Scale Up is a GoHighLevel implementation and automation partner. Our <Link href="/services/gohighlevel-saas-mode" className="text-[#0E9BF0] hover:underline">SaaS setup service</Link> covers areas such as the SaaS Configurator and plans, snapshots, onboarding and cancellation flows, and rebilling, and we also offer <Link href="/services/workflow-automation" className="text-[#0E9BF0] hover:underline">workflow automation</Link>, <Link href="/services/crm-setup" className="text-[#0E9BF0] hover:underline">CRM setup</Link>, <Link href="/services/reporting" className="text-[#0E9BF0] hover:underline">reporting</Link> and integration work. What's included in a project is agreed up front, because every agency starts from a different place.
             </p>
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
               We can't promise lower churn, and software settings alone won't keep a customer. What we can do is help build the technical systems behind a better customer experience, such as onboarding workflows, tracking fields, alerts and cancellation handling, so your team can spend its time on the human parts.
@@ -825,7 +825,7 @@ export default function ReduceChurnClient() {
               <h3 className="text-base font-bold text-[#1A2236] mb-4">Related Articles in This Series</h3>
               <div className="flex flex-wrap gap-3">
                 <Link href="/blog/gohighlevel-saas-mode-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Mode Setup Guide →</Link>
-                <Link href="/services/saas-setup" className="text-sm text-[#0E9BF0] hover:underline">SaaS Setup Service →</Link>
+                <Link href="/services/gohighlevel-saas-mode" className="text-sm text-[#0E9BF0] hover:underline">SaaS Setup Service →</Link>
                 <Link href="/blog/ghl-white-label-saas-guide" className="text-sm text-[#0E9BF0] hover:underline">White-Label SaaS Guide →</Link>
                 <Link href="/blog/how-to-set-up-gohighlevel-workflow-automation" className="text-sm text-[#0E9BF0] hover:underline">Workflow Automation Basics →</Link>
                 <Link href="/services/reporting" className="text-sm text-[#0E9BF0] hover:underline">Reporting Setup →</Link>

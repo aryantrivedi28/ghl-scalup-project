@@ -23,7 +23,7 @@ import {
   Shield,
   BarChart3,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function HowToChooseGHLSAASNicheClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -128,7 +128,7 @@ export default function HowToChooseGHLSAASNicheClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'how-to-choose', title: '1. How Do You Choose a Niche for a GoHighLevel SaaS Business?' },
@@ -930,7 +930,7 @@ export default function HowToChooseGHLSAASNicheClient() {
                 <Link href="/blog/is-gohighlevel-saas-business-legit" className="text-sm text-[#0E9BF0] hover:underline">Is a GoHighLevel SaaS Business Legit? An Honest 2026 Answer →</Link>
                 <Link href="/blog/gohighlevel-saas-mode-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Mode Setup: The Complete Beginner-Friendly Guide →</Link>
                 <Link href="/blog/how-to-create-gohighlevel-snapshot" className="text-sm text-[#0E9BF0] hover:underline">How to Create a GoHighLevel Snapshot →</Link>
-                <Link href="/services/saas-setup" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Setup Service →</Link>
+                <Link href="/services/gohighlevel-saas-mode" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Setup Service →</Link>
               </div>
             </div>
 

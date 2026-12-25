@@ -14,7 +14,7 @@ import {
   AlertTriangle,
   Lightbulb,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GoHighLevelCalendarBookingClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -99,7 +99,7 @@ export default function GoHighLevelCalendarBookingClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'calendar-types', title: '1. What Calendar Types Does GoHighLevel Offer, and How Are They Different?' },
@@ -177,7 +177,7 @@ export default function GoHighLevelCalendarBookingClient() {
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
           <Link href="/blog" className="hover:text-[#0E9BF0] transition-colors">Blog</Link>
           <ArrowRight className="w-3 h-3 text-[#96A0B5]" />
-          <span className="text-[#1A2236] font-medium">GoHighLevel Calendar & Booking</span>
+          <span className="text-[#1A2236] font-medium">GoHighLevel Calendar & Booking: Setup Guide (2026)</span>
         </div>
       </nav>
 
@@ -198,7 +198,7 @@ export default function GoHighLevelCalendarBookingClient() {
           {/* H1 */}
           <h1 className="text-[clamp(28px,6vw,46px)] font-extrabold leading-[1.2] md:leading-[1.15] text-white mb-4 md:mb-5 tracking-[-0.02em]">
             GoHighLevel Calendar & Booking:<br />
-            <span className="text-[#F8D000]">Complete Setup Guide + Calendly Comparison (2026)</span>
+            <span className="text-[#F8D000]">Setup Guide (2026)</span>
           </h1>
 
           {/* Author */}

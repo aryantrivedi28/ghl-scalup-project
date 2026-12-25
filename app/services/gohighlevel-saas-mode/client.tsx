@@ -19,7 +19,7 @@ import {
   ChevronDown,
   ImageDown
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function GoHighLevelSaaSModeClient() {
@@ -101,7 +101,7 @@ export default function GoHighLevelSaaSModeClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-is-saas-mode', title: '1. What Is GoHighLevel SaaS Mode?' },

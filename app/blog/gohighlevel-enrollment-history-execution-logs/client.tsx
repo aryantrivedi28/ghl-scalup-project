@@ -73,7 +73,7 @@ import {
   CircleDot,
   StopCircle,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -163,7 +163,7 @@ export default function GoHighLevelEnrollmentHistoryExecutionLogsClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'start-here', title: 'Start Here: Determine Where the Workflow Failed' },

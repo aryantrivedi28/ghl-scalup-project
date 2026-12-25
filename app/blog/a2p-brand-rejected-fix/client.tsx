@@ -23,7 +23,7 @@ import {
   FileCheck,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function A2PBrandRejectedFixClient() {
@@ -103,7 +103,7 @@ export default function A2PBrandRejectedFixClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-mean', title: 'What Does A2P Brand Rejected Mean?' },
@@ -367,7 +367,7 @@ export default function A2PBrandRejectedFixClient() {
               What Does A2P Brand Rejected Mean?
             </h2>
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
-              A2P Brand Registration answers one question: <strong className="text-[#1A2236]">who is sending the messages?</strong> A rejected or failed Brand means the business details in that submission could not be verified or did not meet the Brand requirements. HighLevel submits your details to TCR, and the verification decision comes from TCR and its partners, not from HighLevel itself. The background on why this system exists is in our explainer on <Link href="/blog/what-is-a2p-10dlc" className="text-[#0E9BF0] hover:underline">what A2P 10DLC is</Link>, and the original submission steps are in the <Link href="/blog/a2p-brand-registration-guide" className="text-[#0E9BF0] hover:underline">A2P Brand Registration guide</Link>.
+              A2P Brand Registration answers one question: <strong className="text-[#1A2236]">who is sending the messages?</strong> A rejected or failed Brand means the business details in that submission could not be verified or did not meet the Brand requirements. HighLevel submits your details to TCR, and the verification decision comes from TCR and its partners, not from HighLevel itself. The background on why this system exists is in our explainer on <Link href="/blog/what-is-a2p-10dlc" className="text-[#0E9BF0] hover:underline">A2P 10DLC explained</Link>, and the original submission steps are in the <Link href="/blog/a2p-brand-registration-guide" className="text-[#0E9BF0] hover:underline">A2P Brand Registration guide</Link>.
             </p>
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-6">
               Status wording depends on where you look. HighLevel's documentation refers to messages such as a failed brand registration, an Unverified state for certain errors, and a "Maximum 3 tries exhausted" error. Twilio, which documents the underlying process, uses the statuses PENDING, IN_REVIEW, APPROVED, FAILED and SUSPENDED. Treat Twilio's list as background, not as a map of what HighLevel shows on screen, and go by the wording in your own Trust Center.

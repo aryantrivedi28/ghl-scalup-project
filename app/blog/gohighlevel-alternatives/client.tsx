@@ -14,7 +14,7 @@ import {
       Award,
       AlertTriangle,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GoHighLevelAlternativesClient() {
       const [activeId, setActiveId] = useState<string>('');
@@ -81,7 +81,7 @@ export default function GoHighLevelAlternativesClient() {
             },
       ];
 
-      useFaqSchema(faqs);
+    
 
       const tocItems = [
             { id: 'what-makes-ghl-different', title: '1. What Makes GoHighLevel Different from These Alternatives?' },

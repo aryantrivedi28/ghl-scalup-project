@@ -38,7 +38,7 @@ import {
   AlertCircle,
   ClipboardList,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function ClickUpTaskFromTemplateClient() {
@@ -138,7 +138,7 @@ export default function ClickUpTaskFromTemplateClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'native-limit', title: 'Can GoHighLevel Create a ClickUp Task From a Template?' },

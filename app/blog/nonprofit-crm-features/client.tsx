@@ -14,7 +14,7 @@ import {
   Share2,
   XCircle
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function NonprofitCRMFeaturesClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -117,7 +117,7 @@ export default function NonprofitCRMFeaturesClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'centralized-constituent-management', title: '1. Centralized Donor and Constituent Management' },

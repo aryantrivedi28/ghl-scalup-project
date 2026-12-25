@@ -80,7 +80,7 @@ import {
   TrendingDown,
   Code
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GHLFunnelBuilderClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -181,7 +181,7 @@ export default function GHLFunnelBuilderClient() {
     },
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'template-library', title: '1. Template Library' },

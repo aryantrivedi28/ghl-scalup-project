@@ -23,7 +23,7 @@ import {
   Search,
   HeartHandshake
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GoHighLevelVsKartraClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -99,7 +99,7 @@ export default function GoHighLevelVsKartraClient() {
     },
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-built-for', title: '1. What Is Each Platform Actually Built For?' },

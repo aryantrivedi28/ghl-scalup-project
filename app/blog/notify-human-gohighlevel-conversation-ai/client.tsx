@@ -16,7 +16,7 @@ import {
   CheckCircle2,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -121,7 +121,7 @@ export default function NotifyHumanGoHighLevelConversationAIClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'why-ai-may-stop', title: 'Why GoHighLevel Conversation AI May Stop After Human Handover' },

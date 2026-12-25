@@ -56,7 +56,7 @@ import {
   Calendar,
   Mail
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function GetFirst10GHLSAASClientsClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -149,7 +149,7 @@ export default function GetFirst10GHLSAASClientsClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'entry-path', title: '1. Which Entry Path Should You Choose?' },
@@ -461,7 +461,7 @@ export default function GetFirst10GHLSAASClientsClient() {
                 <span className="text-sm font-bold text-[#0E9BF0]">FEATURED READ</span>
               </div>
               <p className="text-sm text-[#1A2236] leading-relaxed">
-                If you want a done-for-you SaaS Mode setup that includes niche snapshot, Stripe billing, rebilling, and cancellation flow, see our <Link href="/services/saas-setup" className="text-[#0E9BF0] hover:underline">GHL SaaS Setup Service →</Link>
+                If you want a done-for-you SaaS Mode setup that includes niche snapshot, Stripe billing, rebilling, and cancellation flow, see our <Link href="/services/gohighlevel-saas-mode" className="text-[#0E9BF0] hover:underline">GHL SaaS Setup Service →</Link>
               </p>
             </div>
 
@@ -1015,8 +1015,7 @@ export default function GetFirst10GHLSAASClientsClient() {
             <div className="mt-8 pt-6 border-t border-[#DDE1E9]">
               <h3 className="text-base font-bold text-[#1A2236] mb-4">Related Resources</h3>
               <div className="flex flex-wrap gap-3">
-                <Link href="/services/gohighlevel-saas-mode" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Mode: The Complete 2026 Guide →</Link>
-                <Link href="/services/saas-setup" className="text-sm text-[#0E9BF0] hover:underline">GHL SaaS Setup Service →</Link>
+                <Link href="/services/gohighlevel-saas-mode" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel SaaS Mode Setup Service →</Link>
                 <Link href="/blog/gohighlevel-vs-keap-2026-comparison" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel vs Keap: Honest 2026 Comparison →</Link>
                 <Link href="/blog/ghl-white-label-saas-guide" className="text-sm text-[#0E9BF0] hover:underline">GoHighLevel White Label SaaS Guide →</Link>
                 <Link href="/case-studies" className="text-sm text-[#0E9BF0] hover:underline">Real GoHighLevel Case Studies →</Link>

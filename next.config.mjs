@@ -94,6 +94,11 @@ const nextConfig = {
         destination: "/blog/keap-to-gohighlevel-migration",
         permanent: true,
       },
+      {
+        source: "/blog/gohighlevel-funnel-builder-features",
+        destination: "/blog/gohighlevel-funnel-builder",
+        permanent: true,
+      },
     ];
   },
 };

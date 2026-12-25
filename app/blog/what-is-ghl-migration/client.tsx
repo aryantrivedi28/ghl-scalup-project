@@ -12,7 +12,7 @@ import {
   Rocket,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function WhatIsGHLMigrationClient() {
@@ -89,7 +89,7 @@ export default function WhatIsGHLMigrationClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'data-vs-system', title: 'What Migration Actually Means: Data vs. System' },

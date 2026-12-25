@@ -32,7 +32,7 @@ import {
       Mail,
       Search,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function MissedCallTextBackClient() {
       const [activeId, setActiveId] = useState<string>('');
@@ -114,7 +114,7 @@ export default function MissedCallTextBackClient() {
             },
       ];
 
-      useFaqSchema(faqs);
+
 
       const tocItems = [
             { id: 'what-is-missed-call-text-back', title: '1. What Is GoHighLevel Missed Call Text Back?' },
@@ -178,19 +178,19 @@ export default function MissedCallTextBackClient() {
       ];
 
       // Reusable Project Help Card Component
-  const ProjectHelpCard = () => (
-    <div className="bg-[#0B1628] rounded-xl p-5 shadow-lg hover:shadow-xl transition-all duration-300 border border-[#2A3F5F]">
-      <div className="text-xl font-bold text-white mb-2 flex justify-center">Project Help</div>
-      <p className="text-[15px] text-white/60 leading-relaxed mb-4">Get quick guidance for your migration.</p>
-      <Link
-        // onClick={handleOpenBooking}
-        href="/book-a-call"
-        className="flex items-center justify-center gap-2 w-full bg-[#F8D000] text-[#0B1421] font-bold py-2.5 rounded-lg text-sm hover:bg-[#FFE44D] hover:shadow-lg transition-all duration-200">
-        Book a 30 min Free Call
-        <ArrowRight className="w-3 h-3" />
-      </Link>
-    </div>
-  );
+      const ProjectHelpCard = () => (
+            <div className="bg-[#0B1628] rounded-xl p-5 shadow-lg hover:shadow-xl transition-all duration-300 border border-[#2A3F5F]">
+                  <div className="text-xl font-bold text-white mb-2 flex justify-center">Project Help</div>
+                  <p className="text-[15px] text-white/60 leading-relaxed mb-4">Get quick guidance for your migration.</p>
+                  <Link
+                        // onClick={handleOpenBooking}
+                        href="/book-a-call"
+                        className="flex items-center justify-center gap-2 w-full bg-[#F8D000] text-[#0B1421] font-bold py-2.5 rounded-lg text-sm hover:bg-[#FFE44D] hover:shadow-lg transition-all duration-200">
+                        Book a 30 min Free Call
+                        <ArrowRight className="w-3 h-3" />
+                  </Link>
+            </div>
+      );
 
       return (
             <>
@@ -672,8 +672,11 @@ export default function MissedCallTextBackClient() {
                                           </p>
                                     </div>
 
-                                    <p className="text-sm text-[#5C6880] leading-relaxed mb-6">
+                                    <p className="text-sm text-[#5C6880] leading-relaxed mb-4">
                                           → Want to understand GHL workflows more broadly first? Read: <Link href="/blog/how-to-set-up-gohighlevel-workflow-automation" className="text-[#0E9BF0] hover:underline">How to Set Up GoHighLevel Workflow Automation for Beginners</Link>
+                                    </p>
+                                    <p className="text-sm text-[#5C6880] leading-relaxed mb-6">
+                                          → Don't want to configure it yourself? Our <Link href="/missed-call-text-back-setup" className="text-[#0E9BF0] hover:underline">missed call text back setup service</Link> handles configuration, testing, and the workflow version for you.
                                     </p>
 
                                     {/* CTA Button 6: After Workflow Section */}

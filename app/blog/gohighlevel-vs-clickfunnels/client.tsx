@@ -23,7 +23,7 @@ import {
   Shield,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
 import Image from 'next/image';
@@ -99,7 +99,7 @@ export default function GoHighLevelVsClickFunnelsClient() {
     },
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'what-built-for', title: 'What Each Platform Is Actually Built For' },

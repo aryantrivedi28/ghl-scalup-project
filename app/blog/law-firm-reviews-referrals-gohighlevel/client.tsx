@@ -31,7 +31,7 @@ import {
   FileCheck,
   Route,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function LawFirmReviewsReferralsClient() {
@@ -130,7 +130,7 @@ export default function LawFirmReviewsReferralsClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'introduction', title: 'Introduction: The Problem and the Short Answer' },

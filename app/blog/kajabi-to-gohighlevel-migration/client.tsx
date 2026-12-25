@@ -16,7 +16,7 @@ import {
       CheckCircle2,
       Image as ImageIcon,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
 import { Button } from '../../../components/ui/button';
@@ -92,7 +92,7 @@ export default function KajabiToGHLMigrationClient() {
             },
       ];
 
-      useFaqSchema(faqs);
+
 
       const tocItems = [
             { id: 'kajabi-course-importer', title: 'The Kajabi Course Importer: What It Actually Does' },
@@ -198,7 +198,7 @@ export default function KajabiToGHLMigrationClient() {
                               {/* H1 Headline */}
                               <h1 className="text-[clamp(28px,6vw,46px)] font-extrabold leading-[1.2] md:leading-[1.15] text-white mb-4 md:mb-5 tracking-[-0.02em]">
                                     Kajabi to GoHighLevel Migration:<br />
-                                    <span className="text-[#F8D000]">What Actually Transfers (and What Doesn't)</span>
+                                    <span className="text-[#F8D000]">What Transfers & Breaks</span>
                               </h1>
 
                               {/* Author Byline */}

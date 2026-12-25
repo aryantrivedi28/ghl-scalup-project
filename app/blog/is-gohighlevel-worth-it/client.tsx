@@ -20,7 +20,7 @@ import {
   BarChart3,
   HeartHandshake,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 export default function IsGoHighLevelWorthItClient() {
   const [activeId, setActiveId] = useState<string>('');
@@ -122,7 +122,7 @@ export default function IsGoHighLevelWorthItClient() {
     }
   ];
 
-  useFaqSchema(faqs);
+
 
   const tocItems = [
     { id: 'short-answer', title: 'The Short Answer: Is GoHighLevel Worth It?' },
@@ -611,7 +611,7 @@ export default function IsGoHighLevelWorthItClient() {
               But SaaS Mode does not create a SaaS business for you. It provides infrastructure. You still need a niche, positioning, acquisition strategy, onboarding, support, retention, pricing and a reason customers should keep paying.
             </p>
             <p className="text-sm md:text-base text-[#5C6880] leading-relaxed mb-4">
-              If this is your use case, see the <Link href="/blog/gohighlevel-saas-mode-setup" className="text-[#0E9BF0] hover:underline">GoHighLevel SaaS Mode setup guide</Link> and the <Link href="/services/saas-setup" className="text-[#0E9BF0] hover:underline">white label SaaS setup service</Link>.
+              If this is your use case, see the <Link href="/blog/gohighlevel-saas-mode-setup" className="text-[#0E9BF0] hover:underline">GoHighLevel SaaS Mode setup guide</Link> and the <Link href="/services/gohighlevel-saas-mode" className="text-[#0E9BF0] hover:underline">white label SaaS setup service</Link>.
             </p>
 
             {/* CTA Button 4: After SaaS Section */}

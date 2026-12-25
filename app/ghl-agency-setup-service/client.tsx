@@ -29,7 +29,7 @@ import {
 } from '@/lib/schemas';
 
 // Import existing FAQ schema hook
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 
 // FAQ data
 const faqs = [
@@ -127,7 +127,7 @@ function WebPageSchema() {
 }
 
 export default function ClientPage() {
-  useFaqSchema(faqs);
+
 
   const transferData = [
     { element: 'Contacts and contact records', transfers: true, breaks: false, needsFresh: false },

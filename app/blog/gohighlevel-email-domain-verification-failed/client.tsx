@@ -16,7 +16,7 @@ import {
       Mail,
       Rocket,
 } from 'lucide-react';
-import { useFaqSchema } from '@/hooks/useFaqSchema';
+
 import Image from 'next/image';
 
 export default function GoHighLevelEmailDomainNotVerifyingClient() {
@@ -121,7 +121,7 @@ export default function GoHighLevelEmailDomainNotVerifyingClient() {
             }
       ];
 
-      useFaqSchema(faqs);
+    
 
       const tocItems = [
             { id: 'introduction', title: 'Introduction: What This Covers' },
