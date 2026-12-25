@@ -14,6 +14,17 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
       {
+            icon: 'Settings',
+            tag: 'SaaS Mode',
+            title: 'How to Test That a New GoHighLevel SaaS Signup Gets the Correct Snapshot and Account Access',
+            excerpt: 'Test a GoHighLevel SaaS signup end to end: check payment, sub-account, snapshot, login and permissions separately before real customers buy. Checklist inside.',
+            slug: 'test-gohighlevel-saas-signup',
+            date: 'December 25, 2026',
+            readTime: '32 min read',
+            featured: true,
+            image: '/blog/gohighlevel-saas-signup-test-journey.png',
+      },
+      {
             icon: 'ListChecks',
             tag: 'Checklist',
             title: 'GoHighLevel Setup Checklist: What to Test in a New Client Account Before the First Lead Arrives',
