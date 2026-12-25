@@ -103,7 +103,6 @@ export default function GHLMigrationMistakesClient() {
     }
   ];
 
-  useFaqSchema(faqs);
 
   const tocItems = [
     { id: 'mistake-1', title: '1. Importing Data Before Cleaning and Mapping It' },
