@@ -2,11 +2,11 @@ import { Metadata } from 'next';
 import GoHighLevelAppointmentWorkflowNotTriggeringClient from './client';
 
 export const metadata: Metadata = {
-  title: 'GoHighLevel Appointment Workflow Not Triggering? Troubleshooting Guide',
+  title: 'GoHighLevel Appointment Workflow Not Triggering? Fixes',
   description: 'An appointment was booked, rescheduled, or cancelled in GoHighLevel, but the workflow didn\'t start. Learn exactly which trigger, status, and filter to check.',
   keywords: 'GoHighLevel appointment workflow not triggering, GoHighLevel appointment trigger not working, GoHighLevel Appointment Status trigger, GoHighLevel Customer Booked Appointment, GoHighLevel Service Booking trigger, GoHighLevel appointment workflow troubleshooting, GoHighLevel calendar filter, GoHighLevel appointment status filter, GoHighLevel Modified By filter, GoHighLevel reschedule workflow, GoHighLevel cancellation workflow',
   openGraph: {
-    title: 'GoHighLevel Appointment Workflow Not Triggering? Troubleshooting Guide',
+    title: 'GoHighLevel Appointment Workflow Not Triggering? Fixes',
     description: 'An appointment was booked, rescheduled, or cancelled in GoHighLevel, but the workflow didn\'t start. Learn exactly which trigger, status, and filter to check.',
     url: 'https://www.ghlscaleup.com/blog/gohighlevel-appointment-workflow-not-triggering',
     siteName: 'GHL Scale Up',
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'GoHighLevel Appointment Workflow Not Triggering? Troubleshooting Guide',
+    title: 'GoHighLevel Appointment Workflow Not Triggering? Fixes',
     description: 'An appointment was booked, rescheduled, or cancelled in GoHighLevel, but the workflow didn\'t start. Learn exactly which trigger, status, and filter to check.',
     images: ['/blog-images/gohighlevel-appointment-workflow-not-triggering-twitter.jpg'],
     site: '@GHLScaleUp',
@@ -54,7 +54,8 @@ export const metadata: Metadata = {
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'GoHighLevel Appointment Workflow Not Triggering? How to Troubleshoot Appointment Triggers',
+  // articleSchema.headline — optional
+  headline: 'GoHighLevel Appointment Workflow Not Triggering? Fixes',
   description:
     'An appointment was booked, rescheduled, or cancelled in GoHighLevel, but the workflow didn\'t start. Learn exactly which trigger, status, and filter to check.',
   image: 'https://www.ghlscaleup.com/blog-images/gohighlevel-appointment-workflow-not-triggering-og.jpg',

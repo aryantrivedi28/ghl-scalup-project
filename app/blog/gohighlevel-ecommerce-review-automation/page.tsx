@@ -3,11 +3,10 @@ import GoHighLevelEcommerceReviewAutomationClient from './client';
 
 export const metadata: Metadata = {
   title: 'GoHighLevel Ecommerce Review Automation: When to Ask',
-  description: 'How to time review requests for an ecommerce store in GoHighLevel: product reviews vs business reviews, what to trigger, how to handle feedback, and where a dedicated review tool fits better.',
-  keywords: 'GoHighLevel ecommerce review automation, GoHighLevel review request workflow, GoHighLevel product reviews, GoHighLevel Shopify review request, Product Review Submitted trigger GoHighLevel, GoHighLevel review request timing, ecommerce review request automation',
+description: 'How to time ecommerce review requests in GoHighLevel: product vs business reviews, what to trigger, handling feedback and when a review tool fits better.',  keywords: 'GoHighLevel ecommerce review automation, GoHighLevel review request workflow, GoHighLevel product reviews, GoHighLevel Shopify review request, Product Review Submitted trigger GoHighLevel, GoHighLevel review request timing, ecommerce review request automation',
   openGraph: {
     title: 'GoHighLevel Ecommerce Review Automation: When to Ask',
-    description: 'How to time review requests for an ecommerce store in GoHighLevel: product reviews vs business reviews, what to trigger, how to handle feedback, and where a dedicated review tool fits better.',
+    description: 'How to time ecommerce review requests in GoHighLevel: product vs business reviews, what to trigger, handling feedback and when a review tool fits better.',
     url: 'https://www.ghlscaleup.com/blog/gohighlevel-ecommerce-review-automation',
     siteName: 'GHL Scale Up',
     images: [
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'GoHighLevel Ecommerce Review Automation: When to Ask',
-    description: 'How to time review requests for an ecommerce store in GoHighLevel: product reviews vs business reviews, what to trigger, how to handle feedback, and where a dedicated review tool fits better.',
+    description: 'How to time ecommerce review requests in GoHighLevel: product vs business reviews, what to trigger, handling feedback and when a review tool fits better.',
     images: ['/blog-images/gohighlevel-ecommerce-review-automation-twitter.jpg'],
     site: '@GHLScaleUp',
     creator: '@GHLScaleUp',
@@ -56,7 +55,7 @@ const articleSchema = {
   '@type': 'Article',
   headline: 'GoHighLevel Ecommerce Review Automation: When to Ask, What to Trigger and What to Do With the Answer',
   description:
-    'How to time review requests for an ecommerce store in GoHighLevel: product reviews vs business reviews, what to trigger, how to handle feedback, and where a dedicated review tool fits better.',
+    'How to time ecommerce review requests in GoHighLevel: product vs business reviews, what to trigger, handling feedback and when a review tool fits better.',
   image: 'https://www.ghlscaleup.com/blog-images/gohighlevel-ecommerce-review-automation-og.jpg',
   datePublished: '2026-10-06T00:00:00.000Z',
   dateModified: '2026-10-06T00:00:00.000Z',

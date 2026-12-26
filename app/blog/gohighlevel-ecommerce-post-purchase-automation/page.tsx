@@ -3,12 +3,10 @@ import GoHighLevelEcommercePostPurchaseAutomationClient from './client';
 
 export const metadata: Metadata = {
   title: 'GoHighLevel Post Purchase Automation: Workflows & Examples',
-  description: 'What should happen after an ecommerce customer buys, and how GoHighLevel can automate it — confirmation, fulfillment, education, reviews and upsells, built around real triggers, not a generic checklist.',
-  keywords: 'GoHighLevel post purchase automation, GoHighLevel post purchase workflow, GoHighLevel ecommerce workflow, GoHighLevel order fulfilled workflow, GoHighLevel review automation, GoHighLevel upsell automation, GoHighLevel customer follow up after purchase, Shopify post purchase automation GoHighLevel',
+description: 'What should happen after an ecommerce purchase, and how GoHighLevel automates it: confirmation, fulfillment, education, reviews and upsells.',  keywords: 'GoHighLevel post purchase automation, GoHighLevel post purchase workflow, GoHighLevel ecommerce workflow, GoHighLevel order fulfilled workflow, GoHighLevel review automation, GoHighLevel upsell automation, GoHighLevel customer follow up after purchase, Shopify post purchase automation GoHighLevel',
   openGraph: {
     title: 'GoHighLevel Post Purchase Automation: Workflows & Examples',
-    description: 'What should happen after an ecommerce customer buys, and how GoHighLevel can automate it — confirmation, fulfillment, education, reviews and upsells, built around real triggers, not a generic checklist.',
-    url: 'https://www.ghlscaleup.com/blog/gohighlevel-ecommerce-post-purchase-automation',
+description: 'What should happen after an ecommerce purchase, and how GoHighLevel automates it: confirmation, fulfillment, education, reviews and upsells.',    url: 'https://www.ghlscaleup.com/blog/gohighlevel-ecommerce-post-purchase-automation',
     siteName: 'GHL Scale Up',
     images: [
       {
@@ -27,8 +25,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'GoHighLevel Post Purchase Automation: Workflows & Examples',
-    description: 'What should happen after an ecommerce customer buys, and how GoHighLevel can automate it — confirmation, fulfillment, education, reviews and upsells, built around real triggers, not a generic checklist.',
-    images: ['/blog-images/gohighlevel-ecommerce-post-purchase-automation-twitter.jpg'],
+    description: 'What should happen after an ecommerce purchase, and how GoHighLevel automates it: confirmation, fulfillment, education, reviews and upsells.',  images: ['/blog-images/gohighlevel-ecommerce-post-purchase-automation-twitter.jpg'],
     site: '@GHLScaleUp',
     creator: '@GHLScaleUp',
   },
@@ -56,8 +53,7 @@ const articleSchema = {
   '@type': 'Article',
   headline: 'GoHighLevel Ecommerce Post Purchase Automation: Workflows, Triggers & Examples',
   description:
-    'What should happen after an ecommerce customer buys, and how GoHighLevel can automate it — confirmation, fulfillment, education, reviews and upsells, built around real triggers, not a generic checklist.',
-  image: 'https://www.ghlscaleup.com/blog-images/gohighlevel-ecommerce-post-purchase-automation-og.jpg',
+    'What should happen after an ecommerce purchase, and how GoHighLevel automates it: confirmation, fulfillment, education, reviews and upsells.',  image: 'https://www.ghlscaleup.com/blog-images/gohighlevel-ecommerce-post-purchase-automation-og.jpg',
   datePublished: '2026-10-02T00:00:00.000Z',
   dateModified: '2026-10-02T00:00:00.000Z',
   author: {

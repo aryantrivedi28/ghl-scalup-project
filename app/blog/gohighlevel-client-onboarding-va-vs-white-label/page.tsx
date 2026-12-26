@@ -1,5 +1,5 @@
+// app/blog/gohighlevel-client-onboarding-va-vs-white-label/page.tsx
 import { Metadata } from 'next';
-import Script from 'next/script';
 import GHLClientOnboardingClient from './client';
 
 const SLUG = 'gohighlevel-client-onboarding-va-vs-white-label';
@@ -7,16 +7,16 @@ const CANONICAL = `https://www.ghlscaleup.com/blog/${SLUG}`;
 const OG_IMAGE = `https://www.ghlscaleup.com/images/blog/${SLUG}-og.jpg`;
 
 export const metadata: Metadata = {
-  title: 'GoHighLevel Client Onboarding: VA, Per Client or White-Label?',
+  title: 'GoHighLevel Client Onboarding: VA, Per-Client, White-Label',
   description:
-    'Compare a GoHighLevel VA, pay-per-onboarding specialists and white-label teams on real cost per client, owner time and capacity at 2, 5, 10 and 20 clients a month.',
+    'Compare a GoHighLevel VA, pay-per-onboarding specialists and white-label teams on cost per client, owner time and capacity at 2 to 20 clients a month.',
   keywords:
     'gohighlevel client onboarding, gohighlevel onboarding, ghl va, white label fulfillment, agency fulfillment, dedicated GoHighLevel VA, ghl onboarding, white-label GoHighLevel team, cost per onboarding, snapshot, sub-account, A2P 10DLC, LC Phone, Agency Trust Center, Account-type user',
   authors: [{ name: 'Radhika Agrawal' }],
   openGraph: {
-    title: 'GoHighLevel Client Onboarding: VA, Per Client or White-Label?',
+    title: 'GoHighLevel Client Onboarding: VA, Per-Client, White-Label',
     description:
-      'Compare a GoHighLevel VA, pay-per-onboarding specialists and white-label teams on real cost per client, owner time and capacity at 2, 5, 10 and 20 clients a month.',
+      'Compare a GoHighLevel VA, pay-per-onboarding specialists and white-label teams on cost per client, owner time and capacity at 2 to 20 clients a month.',
     type: 'article',
     url: CANONICAL,
     publishedTime: '2026-12-17T00:00:00Z',
@@ -35,9 +35,9 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     site: '@ghlscaleup',
-    title: 'GoHighLevel Client Onboarding: VA, Per Client or White-Label?',
+    title: 'GoHighLevel Client Onboarding: VA, Per-Client, White-Label',
     description:
-      'Compare a GoHighLevel VA, pay-per-onboarding specialists and white-label teams on real cost per client, owner time and capacity at 2, 5, 10 and 20 clients a month.',
+      'Compare a GoHighLevel VA, pay-per-onboarding specialists and white-label teams on cost per client, owner time and capacity at 2 to 20 clients a month.',
     images: [OG_IMAGE],
   },
   alternates: { canonical: CANONICAL },
@@ -82,92 +82,86 @@ const FAQS = [
 ];
 
 export default function GHLClientOnboardingPage() {
+  const articleSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline:
+      'GoHighLevel Client Onboarding: Hire a VA, Pay Per Onboarding or Use a White-Label Team?',
+    description:
+      'Compare a GoHighLevel VA, pay-per-onboarding specialists and white-label teams on cost per client, owner time and capacity at 2 to 20 clients a month.',
+    image: OG_IMAGE,
+    datePublished: '2026-12-17',
+    dateModified: '2026-12-17',
+    author: {
+      '@type': 'Person',
+      name: 'Radhika Agrawal',
+      jobTitle: 'VP Growth & Marketing',
+      worksFor: {
+        '@type': 'Organization',
+        name: 'GHL Scale Up',
+        url: 'https://www.ghlscaleup.com',
+      },
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'GHL Scale Up',
+      url: 'https://www.ghlscaleup.com/',
+      logo: {
+        '@type': 'ImageObject',
+        url: 'https://www.ghlscaleup.com/web-app-manifest-192x192.png',
+      },
+    },
+    articleSection: 'Hire Guide',
+    keywords: [
+      'gohighlevel client onboarding',
+      'gohighlevel onboarding',
+      'ghl va',
+      'white label fulfillment',
+      'agency fulfillment',
+      'dedicated GoHighLevel VA',
+    ],
+    mainEntityOfPage: { '@type': 'WebPage', '@id': CANONICAL },
+  };
+
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ghlscaleup.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.ghlscaleup.com/blog' },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: 'GoHighLevel Client Onboarding: VA, Per-Client, White-Label',
+        item: CANONICAL,
+      },
+    ],
+  };
+
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: FAQS.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  };
+
   return (
     <>
-      <Script
-        id="blogposting-schema"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'BlogPosting',
-            headline:
-              'GoHighLevel Client Onboarding: Hire a VA, Pay Per Onboarding or Use a White-Label Team?',
-            description:
-              'Compare a GoHighLevel VA, pay-per-onboarding specialists and white-label teams on real cost per client, owner time and capacity at 2, 5, 10 and 20 clients a month.',
-            image: OG_IMAGE,
-            datePublished: '2026-12-17',
-            dateModified: '2026-12-17',
-            author: {
-              '@type': 'Person',
-              name: 'Radhika Agrawal',
-              jobTitle: 'VP Growth & Marketing',
-              worksFor: {
-                '@type': 'Organization',
-                name: 'GHL Scale Up',
-                url: 'https://www.ghlscaleup.com',
-              },
-            },
-            publisher: {
-              '@type': 'Organization',
-              name: 'GHL Scale Up',
-              url: 'https://www.ghlscaleup.com/',
-              logo: {
-                '@type': 'ImageObject',
-                url: 'https://www.ghlscaleup.com/web-app-manifest-192x192.png',
-              },
-            },
-            articleSection: 'Hire Guide',
-            keywords: [
-              'gohighlevel client onboarding',
-              'gohighlevel onboarding',
-              'ghl va',
-              'white label fulfillment',
-              'agency fulfillment',
-              'dedicated GoHighLevel VA',
-            ],
-            mainEntityOfPage: { '@type': 'WebPage', '@id': CANONICAL },
-          }),
-        }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema).replace(/</g, '\\u003c') }}
       />
-
-      <Script
-        id="breadcrumb-schema"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'BreadcrumbList',
-            itemListElement: [
-              { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ghlscaleup.com/' },
-              { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.ghlscaleup.com/blog' },
-              {
-                '@type': 'ListItem',
-                position: 3,
-                name: 'GoHighLevel Client Onboarding',
-                item: CANONICAL,
-              },
-            ],
-          }),
-        }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema).replace(/</g, '\\u003c') }}
       />
-
-      <Script
-        id="faq-schema"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            mainEntity: FAQS.map((f) => ({
-              '@type': 'Question',
-              name: f.q,
-              acceptedAnswer: { '@type': 'Answer', text: f.a },
-            })),
-          }),
-        }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c') }}
       />
-
       <GHLClientOnboardingClient />
     </>
   );

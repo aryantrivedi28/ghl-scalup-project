@@ -3,12 +3,10 @@ import GoHighLevelCRMForEcommerceClient from './client';
 
 export const metadata: Metadata = {
   title: 'GoHighLevel CRM for Ecommerce: What It Can and Can\'t Do',
-  description: 'Can GoHighLevel work as an ecommerce CRM? Here\'s what it actually automates for Shopify and WooCommerce stores, what stays native to your ecommerce platform, and where it falls short.',
-  keywords: 'GoHighLevel CRM for ecommerce, GoHighLevel Shopify integration, GoHighLevel WooCommerce, GoHighLevel ecommerce automation, GoHighLevel Klaviyo comparison, Shopify CRM, WooCommerce CRM, GoHighLevel abandoned cart recovery, GoHighLevel ecommerce',
+  description: 'Can GoHighLevel work as an ecommerce CRM? What it automates for Shopify and WooCommerce stores, what stays in your ecommerce platform, and its limits.', keywords: 'GoHighLevel CRM for ecommerce, GoHighLevel Shopify integration, GoHighLevel WooCommerce, GoHighLevel ecommerce automation, GoHighLevel Klaviyo comparison, Shopify CRM, WooCommerce CRM, GoHighLevel abandoned cart recovery, GoHighLevel ecommerce',
   openGraph: {
     title: 'GoHighLevel CRM for Ecommerce: What It Can and Can\'t Do',
-    description: 'Can GoHighLevel work as an ecommerce CRM? Here\'s what it actually automates for Shopify and WooCommerce stores, what stays native to your ecommerce platform, and where it falls short.',
-    url: 'https://www.ghlscaleup.com/blog/gohighlevel-crm-for-ecommerce',
+    description: 'Can GoHighLevel work as an ecommerce CRM? What it automates for Shopify and WooCommerce stores, what stays in your ecommerce platform, and its limits.', url: 'https://www.ghlscaleup.com/blog/gohighlevel-crm-for-ecommerce',
     siteName: 'GHL Scale Up',
     images: [
       {
@@ -27,8 +25,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'GoHighLevel CRM for Ecommerce: What It Can and Can\'t Do',
-    description: 'Can GoHighLevel work as an ecommerce CRM? Here\'s what it actually automates for Shopify and WooCommerce stores, what stays native to your ecommerce platform, and where it falls short.',
-    images: ['/blog-images/gohighlevel-crm-for-ecommerce-twitter.jpg'],
+    description: 'Can GoHighLevel work as an ecommerce CRM? What it automates for Shopify and WooCommerce stores, what stays in your ecommerce platform, and its limits.', images: ['/blog-images/gohighlevel-crm-for-ecommerce-twitter.jpg'],
     site: '@GHLScaleUp',
     creator: '@GHLScaleUp',
   },
@@ -55,8 +52,7 @@ const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
   headline: 'GoHighLevel CRM for Ecommerce Businesses: What It Can and Can\'t Do',
-  description:
-    'Can GoHighLevel work as an ecommerce CRM? Here\'s what it actually automates for Shopify and WooCommerce stores, what stays native to your ecommerce platform, and where it falls short.',
+  description: 'Can GoHighLevel work as an ecommerce CRM? What it automates for Shopify and WooCommerce stores, what stays in your ecommerce platform, and its limits.',
   image: 'https://www.ghlscaleup.com/blog-images/gohighlevel-crm-for-ecommerce-og.jpg',
   datePublished: '2026-09-26T00:00:00.000Z',
   dateModified: '2026-09-26T00:00:00.000Z',

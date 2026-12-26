@@ -18,7 +18,6 @@ import {
 
 import Image from 'next/image';
 import BookingModal from '@/components/BookingModal';
-import { Button } from '../../../components/ui/button';
 
 export default function GoHighLevelCRMForEcommerceClient() {
       const [activeId, setActiveId] = useState<string>('');

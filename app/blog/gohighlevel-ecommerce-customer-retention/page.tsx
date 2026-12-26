@@ -3,11 +3,11 @@ import GoHighLevelEcommerceCustomerRetentionClient from './client';
 
 export const metadata: Metadata = {
   title: 'GoHighLevel Customer Retention & Winback Automation Guide',
-  description: 'How to decide when an ecommerce customer is actually inactive, what data should drive a GoHighLevel winback workflow, and how to build it — since GoHighLevel has no built-in inactivity trigger.',
+  description: 'How to tell when an ecommerce customer is inactive and build a GoHighLevel winback workflow, since GoHighLevel has no built-in inactivity trigger.',
   keywords: 'GoHighLevel customer retention, GoHighLevel winback automation, GoHighLevel ecommerce winback, GoHighLevel repeat purchase automation, GoHighLevel customer reactivation, inactive customer automation GoHighLevel, Shopify customer retention GoHighLevel',
   openGraph: {
     title: 'GoHighLevel Customer Retention & Winback Automation Guide',
-    description: 'How to decide when an ecommerce customer is actually inactive, what data should drive a GoHighLevel winback workflow, and how to build it — since GoHighLevel has no built-in inactivity trigger.',
+    description: 'How to tell when an ecommerce customer is inactive and build a GoHighLevel winback workflow, since GoHighLevel has no built-in inactivity trigger.',
     url: 'https://www.ghlscaleup.com/blog/gohighlevel-ecommerce-customer-retention',
     siteName: 'GHL Scale Up',
     images: [
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'GoHighLevel Customer Retention & Winback Automation Guide',
-    description: 'How to decide when an ecommerce customer is actually inactive, what data should drive a GoHighLevel winback workflow, and how to build it — since GoHighLevel has no built-in inactivity trigger.',
+    description: 'How to tell when an ecommerce customer is inactive and build a GoHighLevel winback workflow, since GoHighLevel has no built-in inactivity trigger.',
     images: ['/blog-images/gohighlevel-ecommerce-customer-retention-twitter.jpg'],
     site: '@GHLScaleUp',
     creator: '@GHLScaleUp',
@@ -56,7 +56,7 @@ const articleSchema = {
   '@type': 'Article',
   headline: 'GoHighLevel Ecommerce Customer Retention: Winback, Repeat Purchases & Lifecycle Automation',
   description:
-    'How to decide when an ecommerce customer is actually inactive, what data should drive a GoHighLevel winback workflow, and how to build it — since GoHighLevel has no built-in inactivity trigger.',
+    'How to tell when an ecommerce customer is inactive and build a GoHighLevel winback workflow, since GoHighLevel has no built-in inactivity trigger.',
   image: 'https://www.ghlscaleup.com/blog-images/gohighlevel-ecommerce-customer-retention-og.jpg',
   datePublished: '2026-10-02T00:00:00.000Z',
   dateModified: '2026-10-02T00:00:00.000Z',
